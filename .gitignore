@@ -1,0 +1,9 @@
+.DS_Store
+.claude/
+.vercel
+.env*
+# eski tek dosyalık sürüm
+at-yarisi-ajan-konseyi.html
+# büyük sentetik veri (veri/uret_sentetik.py ile yeniden üretilir)
+veri/*.csv
+veri/*.json

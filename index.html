@@ -1,0 +1,2339 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beygir Mühendisi · At Yarışı Ajan Konseyi</title>
+<link rel="icon" type="image/jpeg" href="logo.jpg">
+<style>
+/* ============================================================
+   TOKENS — yarış programı: krem kağıt + pist yeşili + altın
+   ============================================================ */
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/barlow-400-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/barlow-400-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/barlow-500-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/barlow-500-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/barlow-600-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/barlow-600-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/barlow-700-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/barlow-700-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Barlow Condensed'; font-style: italic; font-weight: 700; font-display: swap; src: url(fonts/barlow-condensed-700i-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Barlow Condensed'; font-style: italic; font-weight: 700; font-display: swap; src: url(fonts/barlow-condensed-700i-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/barlow-condensed-600-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/barlow-condensed-600-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/barlow-condensed-700-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/barlow-condensed-700-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+:root{
+  color-scheme: dark;
+  --plane:#0a1712; --surface:#10221b; --surface-2:#152b22; --surface-3:#1d382c;
+  --ink:#f1ead8; --ink-2:#a9b5a6; --grid:#244034; --axis:#3d5c4d;
+  --ring:rgba(232,214,160,0.16);
+  --s1:#2f9e69; --s2:#dd6b2f; --s3:#4b82e0; --s4:#c99416;
+  --s5:#d6508a; --s6:#1f9db5; --s7:#8f72e6; --s8:#de4f4f;
+  --good:#46c97f; --warn:#e8b53a; --serious:#f09a5f; --crit:#ee5d55;
+  --seq-0:#173a2b; --seq-1:#1b4a35; --seq-2:#1f5a3f; --seq-3:#246a4a;
+  --seq-4:#2b7d57; --seq-5:#369266; --seq-6:#55a87b; --seq-7:#7bbd97;
+  --seq-8:#a3d1b5; --seq-9:#c5e2cf; --seq-10:#e3f1e7;
+  --turf:#082a1c; --turf-2:#0d3b28; --gold:#d9ae4c; --gold-ink:#1d1503; --cream:#f7f0dc;
+  --r:4px;
+  --sans: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --disp: "Barlow Condensed", "Arial Narrow", var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+:root[data-theme="light"]{
+  color-scheme: light;
+  --plane:#f1ead9; --surface:#fffcf3; --surface-2:#f7f1e0; --surface-3:#ede4cc;
+  --ink:#17211b; --ink-2:#5c665c; --grid:#e4dac0; --axis:#bfb394;
+  --ring:rgba(58,44,12,0.17);
+  --s1:#0d6b45; --s2:#c2500f; --s3:#1f56c4; --s4:#94690a;
+  --s5:#a8245f; --s6:#0b7186; --s7:#6639c4; --s8:#b4232a;
+  --good:#13804a; --warn:#96690a; --serious:#b4501a; --crit:#b4232a;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--plane); color:var(--ink);
+  font-family:var(--sans); font-size:15px; line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+body[data-present="1"]{font-size:17px}
+h1,h2,h3{margin:0;font-weight:650;letter-spacing:-0.01em}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+
+/* ---------- chrome ---------- */
+header.top{
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  padding:14px 20px;background:var(--surface);
+  border-bottom:1px solid var(--ring);position:sticky;top:0;z-index:40;
+}
+.brand{display:flex;align-items:center;gap:11px;margin-right:auto}
+.brand .mark{
+  width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(145deg,var(--s1),var(--s7));font-size:18px;flex:none;
+}
+.brand h1{font-size:17px}
+.brand .sub{font-size:12px;color:var(--ink-2);margin-top:-2px}
+.badge{
+  font-size:11px;letter-spacing:.04em;text-transform:uppercase;
+  padding:4px 9px;border-radius:999px;border:1px solid var(--ring);
+  color:var(--ink-2);background:var(--surface-2);white-space:nowrap;
+}
+.badge.live{color:var(--good);border-color:color-mix(in srgb,var(--good) 45%,transparent)}
+.badge.demo{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 45%,transparent)}
+
+button{
+  background:var(--surface-2);border:1px solid var(--ring);color:var(--ink);
+  padding:8px 13px;border-radius:9px;cursor:pointer;transition:.14s;
+}
+button:hover{background:var(--surface-3)}
+button.primary{
+  background:var(--s1);border-color:transparent;color:#fff;font-weight:600;
+}
+button.primary:hover{filter:brightness(1.1)}
+button.primary:disabled{opacity:.45;cursor:not-allowed;filter:none}
+button.ghost{background:transparent}
+button.sm{padding:5px 9px;font-size:13px;border-radius:7px}
+button.danger{color:var(--crit)}
+
+/* ---------- bülten listesi ---------- */
+.bl{display:grid;gap:6px}
+.bl button{display:grid;grid-template-columns:78px 52px minmax(0,1fr) auto;gap:10px;align-items:center;text-align:left;padding:8px 10px;border-radius:8px;background:var(--surface-2);border:1px solid var(--ring)}
+.bl button[aria-pressed="true"]{border-color:var(--s1);background:var(--surface-3)}
+.bl .k{font-weight:600}.bl .t{color:var(--ink-2);font-variant-numeric:tabular-nums}
+.bl .s{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bl .f{color:var(--ink-2);font-size:12px;white-space:nowrap}
+details.paste summary{cursor:pointer;color:var(--ink-2);font-size:13px}
+
+/* ---------- pixel sims ---------- */
+.px{image-rendering:pixelated;shape-rendering:crispEdges;vertical-align:middle;display:inline-block;flex:none}
+.pxh{display:flex;align-items:center;gap:4px}.pxh b{font-family:var(--mono);font-size:12px}
+.node .ic .px,.ac .ic .px{display:block;margin:0 auto}
+h1,.badge{letter-spacing:.01em}
+dialog#keyDlg{width:min(560px,94vw);max-height:90vh;overflow:auto;padding:18px;border:2px solid var(--s1);border-radius:14px;background:var(--surface);color:var(--ink)}
+dialog#keyDlg::backdrop{background:rgba(0,0,0,.65)}
+dialog#keyDlg h3{margin:0 0 6px}dialog#keyDlg ol{padding-left:20px;line-height:1.6;font-size:13.5px}
+dialog#keyDlg a{color:var(--s1)}
+#kStatus{min-height:20px;font-size:13px;margin-top:8px}
+
+/* ---------- tahmin tablosu ---------- */
+.pt{width:100%;border-collapse:collapse;font-size:12px;margin-top:6px}
+.pt th,.pt td{padding:5px 6px;border-bottom:1px solid var(--ring);text-align:left}
+.pt th{color:var(--ink-2);font-weight:500}
+.pt .m{color:var(--ink-2)}
+#predBox .lbl2{margin-top:14px;font-size:12px;font-weight:600}
+
+/* ---------- prompt sürümü ---------- */
+.pd-log{padding:10px 16px;border-bottom:1px solid var(--ring);background:var(--surface);font-size:12px;color:var(--ink-2)}
+.pd-log b{color:var(--ink)}
+.pd-log ul{margin:6px 0 0;padding-left:18px;line-height:1.55}
+.pd-log li .v{font-family:var(--mono);color:var(--s1);margin-right:6px}
+.pd-item .stale{font-size:11px;color:var(--serious);font-weight:400}
+#promptBtn .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--warn);margin-left:6px;vertical-align:middle}
+
+/* ---------- prompt editörü ---------- */
+dialog#promptDlg{width:min(980px,94vw);max-height:90vh;padding:0;border:1px solid var(--ring);border-radius:14px;background:var(--surface);color:var(--ink);overflow:hidden}
+dialog#promptDlg[open]{display:flex;flex-direction:column}
+dialog#promptDlg::backdrop{background:rgba(0,0,0,.6)}
+.pd-head,.pd-foot{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--surface-2)}
+.pd-head{border-bottom:1px solid var(--ring)}.pd-foot{border-top:1px solid var(--ring)}
+.pd-note{flex:1;color:var(--ink-2);font-size:12px}
+.pd-body{overflow:auto;padding:14px 16px;display:grid;gap:14px}
+.pd-item{border:1px solid var(--ring);border-radius:10px;padding:12px;background:var(--surface-2)}
+.pd-item h3{margin:0 0 8px;font-size:14px;display:flex;align-items:center;gap:8px}
+.pd-item h3 .sp{flex:1}
+.pd-item label{display:block;font-size:12px;color:var(--ink-2);margin:8px 0 3px}
+.pd-item textarea{width:100%;min-height:96px}
+.pd-item textarea.foc{min-height:40px}
+.pd-item .modtag{font-size:11px;color:var(--warn);font-weight:400}
+
+/* ---------- layout ---------- */
+.layout{display:grid;grid-template-columns:352px minmax(0,1fr);gap:18px;padding:18px;align-items:start}
+body[data-present="1"] .layout{grid-template-columns:minmax(0,1fr)}
+body[data-present="1"] aside.config{display:none}
+@media(max-width:1080px){.layout{grid-template-columns:minmax(0,1fr)}}
+
+.card{
+  background:var(--surface);border:1px solid var(--ring);
+  border-radius:14px;padding:16px;margin-bottom:18px;
+}
+.card>h2{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);margin-bottom:12px}
+.card>h2 .n{color:var(--ink);font-weight:700}
+
+aside.config{position:sticky;top:76px;max-height:calc(100vh - 94px);overflow:auto;padding-right:2px}
+aside.config::-webkit-scrollbar{width:8px}
+aside.config::-webkit-scrollbar-thumb{background:var(--surface-3);border-radius:8px}
+
+label.f{display:block;margin-bottom:11px}
+label.f > span{display:block;font-size:12px;color:var(--ink-2);margin-bottom:4px}
+input[type=text],input[type=password],input[type=number],select,textarea{
+  width:100%;background:var(--surface-2);border:1px solid var(--ring);
+  border-radius:8px;padding:8px 10px;
+}
+textarea{resize:vertical;min-height:58px;font-family:var(--mono);font-size:12px}
+.row{display:flex;gap:8px}
+.row>*{flex:1;min-width:0}
+.chk{display:flex;align-items:center;gap:8px;font-size:13px;margin:7px 0;cursor:pointer}
+.chk input{accent-color:var(--s1);width:15px;height:15px}
+.hint{font-size:11.5px;color:var(--ink-2);margin-top:6px;line-height:1.45}
+
+.seg{display:flex;background:var(--surface-2);border:1px solid var(--ring);border-radius:9px;padding:3px;gap:3px}
+.seg button{flex:1;background:transparent;border:0;padding:6px 8px;border-radius:7px;font-size:13px;color:var(--ink-2)}
+.seg button[aria-pressed="true"]{background:var(--s1);color:#fff;font-weight:600}
+
+/* ---------- notice ---------- */
+.notice{
+  display:flex;gap:10px;align-items:flex-start;font-size:12.5px;line-height:1.5;
+  background:color-mix(in srgb,var(--warn) 10%,var(--surface));
+  border:1px solid color-mix(in srgb,var(--warn) 40%,transparent);
+  border-radius:10px;padding:10px 12px;color:var(--ink);
+}
+.notice .ic{color:var(--warn);font-size:14px;line-height:1.2}
+
+/* ---------- horses table ---------- */
+.tablewrap{overflow-x:auto;border:1px solid var(--ring);border-radius:10px}
+table.horses{border-collapse:separate;border-spacing:0;width:100%;font-size:13px;min-width:720px}
+table.horses th{
+  text-align:left;font-size:11px;letter-spacing:.05em;text-transform:uppercase;
+  color:var(--ink-2);font-weight:600;padding:9px 8px;background:var(--surface-2);
+  border-bottom:1px solid var(--ring);white-space:nowrap;position:sticky;top:0;
+}
+table.horses td{padding:4px 5px;border-bottom:1px solid var(--grid);vertical-align:middle}
+table.horses tr:last-child td{border-bottom:0}
+table.horses input{background:transparent;border:1px solid transparent;border-radius:6px;padding:5px 6px}
+table.horses input:hover{border-color:var(--grid)}
+table.horses input:focus{background:var(--surface-2);border-color:var(--s1)}
+td.no{text-align:center;font-family:var(--mono);color:var(--ink-2);width:34px}
+.silk{width:22px;height:22px;border-radius:6px;display:grid;place-items:center;font-size:11px;font-weight:700;color:#fff;font-family:var(--mono)}
+
+/* ---------- pipeline ---------- */
+.pipe{position:relative;padding:4px 0}
+#wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+#wires path{fill:none;stroke:var(--axis);stroke-width:2}
+#wires path.on{stroke:var(--s1);stroke-dasharray:7 7;animation:flow .7s linear infinite}
+#wires path.done{stroke:color-mix(in srgb,var(--good) 65%,transparent)}
+@keyframes flow{to{stroke-dashoffset:-14}}
+
+.pipegrid{
+  position:relative;z-index:2;display:grid;
+  grid-template-columns:150px minmax(0,1fr) 170px 150px;gap:26px;align-items:center;
+}
+@media(max-width:900px){.pipegrid{grid-template-columns:1fr;gap:14px}#wires{display:none}}
+.agentcol{display:flex;flex-direction:column;gap:9px}
+
+.node{
+  background:var(--surface-2);border:1px solid var(--ring);border-radius:11px;
+  padding:10px 12px;display:flex;gap:10px;align-items:center;position:relative;overflow:hidden;
+}
+.node .ic{font-size:17px;flex:none;width:26px;text-align:center}
+.node .nm{font-size:13px;font-weight:600;line-height:1.25}
+.node .st{font-size:11px;color:var(--ink-2);font-family:var(--mono);margin-top:1px}
+.node[data-state="run"]{border-color:var(--s1);box-shadow:0 0 0 1px var(--s1) inset}
+.node[data-state="run"]::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--s1),transparent);
+  animation:scan 1.1s linear infinite;
+}
+@keyframes scan{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+.node[data-state="ok"]{border-color:color-mix(in srgb,var(--good) 50%,transparent)}
+.node[data-state="err"]{border-color:var(--crit)}
+.node[data-state="off"]{opacity:.38}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--axis);margin-left:auto;flex:none}
+.node[data-state="run"] .dot{background:var(--s1);animation:pulse 1s ease-in-out infinite}
+.node[data-state="ok"] .dot{background:var(--good)}
+.node[data-state="err"] .dot{background:var(--crit)}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.5)}}
+.node.big{padding:16px 14px;flex-direction:column;align-items:flex-start;gap:4px}
+.node.big .ic{font-size:24px;width:auto}
+
+/* ---------- hero ---------- */
+.heroGrid{display:grid;grid-template-columns:minmax(260px,320px) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:860px){.heroGrid{grid-template-columns:1fr}}
+.hero{
+  background:linear-gradient(160deg,color-mix(in srgb,var(--s1) 16%,var(--surface)),var(--surface));
+  border:1px solid color-mix(in srgb,var(--s1) 35%,transparent);
+  border-radius:12px;padding:18px;
+}
+.hero .lab{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.hero .name{font-size:30px;font-weight:700;letter-spacing:-0.02em;margin:4px 0 2px;line-height:1.1}
+.hero .pct{font-size:44px;font-weight:700;letter-spacing:-0.03em;line-height:1}
+.hero .why{font-size:13px;color:var(--ink-2);margin-top:10px;line-height:1.5}
+.kpis{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.kpi{background:var(--surface-2);border:1px solid var(--ring);border-radius:9px;padding:8px 10px;flex:1;min-width:92px}
+.kpi .k{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-2)}
+.kpi .v{font-size:15px;font-weight:650;margin-top:2px}
+
+/* ---------- bar chart ---------- */
+.bars{display:flex;flex-direction:column;gap:9px}
+.bar{display:grid;grid-template-columns:150px minmax(0,1fr) 58px;gap:11px;align-items:center}
+@media(max-width:620px){.bar{grid-template-columns:110px minmax(0,1fr) 50px;gap:8px}}
+.bar .lbl{font-size:13px;display:flex;align-items:center;gap:7px;min-width:0}
+.bar .lbl span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.track{height:20px;background:var(--surface-2);border-radius:4px;overflow:hidden}
+.fill{
+  height:100%;border-radius:0 4px 4px 0;background:var(--s1);
+  transition:width .7s cubic-bezier(.22,1,.36,1);min-width:2px;
+}
+.bar.top .fill{background:var(--s1)}
+.bar:not(.top) .fill{background:color-mix(in srgb,var(--s1) 55%,var(--surface-3))}
+.bar .val{font-size:13px;font-weight:650;text-align:right;font-variant-numeric:tabular-nums}
+
+/* ---------- heatmap ---------- */
+.hm{overflow-x:auto}
+table.hmt{border-collapse:separate;border-spacing:2px;font-size:12px}
+table.hmt th{
+  font-size:11px;font-weight:600;color:var(--ink-2);padding:4px 6px;white-space:nowrap;text-align:left;
+}
+table.hmt th.col{text-align:center;max-width:92px;white-space:normal;line-height:1.25}
+table.hmt td{
+  width:62px;height:34px;text-align:center;border-radius:4px;
+  font-variant-numeric:tabular-nums;font-weight:600;cursor:default;
+}
+table.hmt td.empty{background:var(--surface-2);color:var(--ink-2);font-weight:400}
+.legend{display:flex;align-items:center;gap:9px;margin-top:10px;font-size:11.5px;color:var(--ink-2)}
+.legend .scale{display:flex;height:10px;border-radius:3px;overflow:hidden;width:150px}
+.legend .scale i{flex:1}
+
+/* ---------- agent cards ---------- */
+.agentgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
+.ac{background:var(--surface-2);border:1px solid var(--ring);border-radius:12px;padding:13px;display:flex;flex-direction:column}
+.ac header{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+.ac .ic{font-size:17px}
+.ac .t{font-size:13.5px;font-weight:650;line-height:1.2}
+.ac .m{font-size:11px;color:var(--ink-2);font-family:var(--mono)}
+.ac .sum{font-size:12.5px;color:var(--ink);line-height:1.5;margin-bottom:9px}
+.mini{display:flex;flex-direction:column;gap:5px;margin-bottom:8px}
+.mini .r{display:grid;grid-template-columns:96px minmax(0,1fr) 30px;gap:7px;align-items:center;font-size:11.5px}
+.mini .r span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink-2)}
+.mini .tr{height:7px;background:var(--surface-3);border-radius:3px;overflow:hidden}
+.mini .fl{height:100%;border-radius:0 3px 3px 0;transition:width .6s cubic-bezier(.22,1,.36,1)}
+.mini .r b{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.ac details{margin-top:auto}
+.ac summary{font-size:11.5px;color:var(--ink-2);cursor:pointer;padding:5px 0;list-style:none}
+.ac summary::-webkit-details-marker{display:none}
+.ac summary::before{content:"▸ ";display:inline-block;transition:.15s}
+.ac details[open] summary::before{transform:rotate(90deg)}
+.ac pre{
+  background:var(--surface);border:1px solid var(--ring);border-radius:8px;padding:9px;
+  font-family:var(--mono);font-size:10.5px;line-height:1.5;max-height:230px;overflow:auto;white-space:pre-wrap;word-break:break-word;margin:4px 0 0;
+}
+.risk{font-size:11.5px;color:var(--serious);margin-top:4px}
+.ac .lbl{font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2);margin:6px 0 4px}
+.ac .chips{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px}
+.ac .chips span{font-size:10.5px;padding:2px 8px;border-radius:99px;background:var(--surface-3);color:var(--ink)}
+.ac ol.steps,.ac ul.steps{margin:0 0 8px;padding-left:18px;font-size:11.5px;line-height:1.5;color:var(--ink-2)}
+.ac ul.steps{list-style:none;padding-left:0}
+.ac ul.steps li{margin:3px 0}
+.ac ul.steps li .ts{font-family:var(--mono);font-size:10.5px;margin-right:6px;color:var(--ink-2)}
+.ac ul.steps li.cur{color:var(--ink)}
+.ac ul.steps li.cur::after{content:" …";animation:pulse 1s infinite}
+.ac .why .w{font-size:11.5px;line-height:1.45;margin:5px 0;color:var(--ink-2)}
+.ac .why .w b{color:var(--ink);font-weight:600}
+
+/* ---------- log ---------- */
+#log{
+  font-family:var(--mono);font-size:11.5px;line-height:1.65;max-height:230px;overflow:auto;
+  background:var(--surface-2);border:1px solid var(--ring);border-radius:10px;padding:10px;
+}
+#log div{display:flex;gap:9px}
+#log .ts{color:var(--ink-2);flex:none}
+#log .i-ok{color:var(--good)} #log .i-err{color:var(--crit)}
+#log .i-run{color:var(--s1)} #log .i-sys{color:var(--ink-2)}
+
+.tip{
+  position:fixed;z-index:99;pointer-events:none;opacity:0;transition:opacity .12s;
+  background:var(--surface);border:1px solid var(--ring);border-radius:8px;
+  padding:7px 10px;font-size:12px;box-shadow:0 8px 24px rgba(0,0,0,.4);max-width:260px;
+}
+.tip.on{opacity:1}
+.tip .tt{font-weight:650;margin-bottom:2px}
+.tip .td{color:var(--ink-2);font-size:11.5px}
+.empty-state{color:var(--ink-2);font-size:13px;padding:16px 0;text-align:center}
+.srow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.srow .sp{margin-left:auto}
+table.dt{border-collapse:collapse;width:100%;font-size:12.5px;margin-top:10px}
+table.dt th,table.dt td{border:1px solid var(--grid);padding:6px 9px;text-align:left}
+table.dt th{background:var(--surface-2);font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-2)}
+table.dt td{font-variant-numeric:tabular-nums}
+
+/* ============================================================
+   YARIŞ PROGRAMI GÖRÜNÜMÜ
+   ============================================================ */
+body{font-size:15.5px;font-variant-numeric:tabular-nums}
+h1,h2,h3{font-family:var(--disp)}
+
+/* başlık (her iki temada pist yeşili) */
+header.top{background:linear-gradient(180deg,var(--turf-2),var(--turf));color:var(--cream);border-bottom:4px solid var(--gold);box-shadow:0 2px 0 var(--turf),0 6px 18px rgba(0,0,0,.18);padding:11px 20px}
+.brand .mark{background:var(--gold);color:var(--turf);border-radius:50%;width:42px;height:42px;box-shadow:0 0 0 2px var(--turf),0 0 0 3px var(--gold)}
+.brand h1{font-size:30px;font-style:italic;font-weight:700;text-transform:uppercase;letter-spacing:.02em;line-height:1}
+.brand .sub{color:#b9ccbf;font-size:12.5px;margin-top:2px}
+header.top button{font-family:var(--disp);text-transform:uppercase;letter-spacing:.06em;font-weight:600;font-size:14px;color:var(--cream)}
+header.top button.ghost{border-color:rgba(247,240,220,.28)}
+header.top button.ghost:hover{background:rgba(247,240,220,.12)}
+header.top button.primary{background:var(--gold);color:var(--gold-ink)}
+header.top .badge{background:rgba(0,0,0,.25);border-color:rgba(247,240,220,.25);color:#cdd9cf}
+header.top .badge.live{color:#6fe0a0;border-color:#6fe0a0}
+header.top .badge.demo{color:#f0c765;border-color:#f0c765}
+.badge{font-family:var(--disp);font-size:12.5px;font-weight:600;border-radius:3px;letter-spacing:.08em}
+
+/* bölüm kartları: yeşil şerit başlık */
+.card{border-radius:6px;box-shadow:0 1px 2px rgba(40,30,5,.08)}
+.card>h2{font-size:18px;font-weight:700;letter-spacing:.07em;color:var(--cream);background:var(--turf-2);border-bottom:2px solid var(--gold);margin:-16px -16px 14px;padding:8px 16px;border-radius:5px 5px 0 0;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.card>h2 .n{color:var(--gold);font-size:15px;letter-spacing:.04em}
+aside.config .card>h2{font-size:15.5px}
+
+/* düğme ve alanlar */
+button{border-radius:var(--r)}
+button.primary,button.sm,.seg button{font-family:var(--disp);text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+button.primary{font-size:16px}
+button.sm{font-size:14px}
+button.primary.sm{font-size:14.5px}
+.seg,.seg button{border-radius:var(--r)}
+.seg button{font-size:14px}
+input[type=text],input[type=password],input[type=number],input[type=date],select,textarea{border-radius:var(--r)}
+input[type=date]{width:100%;background:var(--surface-2);border:1px solid var(--ring);padding:7px 10px;font:inherit;color:inherit}
+:root[data-theme="light"] button.primary{color:#fff}
+header.top button.primary,:root[data-theme="light"] header.top button.primary{color:var(--gold-ink)}
+
+/* bülten: koşu programı satırları */
+.bl{gap:0;border:1px solid var(--ring);border-radius:var(--r);overflow:hidden}
+.bl button{border:0;border-bottom:1px solid var(--grid);border-radius:0;background:var(--surface);border-left:4px solid transparent}
+.bl button:last-child{border-bottom:0}
+.bl button:nth-child(even){background:var(--surface-2)}
+.bl button:hover{background:var(--surface-3)}
+.bl button[aria-pressed="true"]{border-left-color:var(--gold);background:color-mix(in srgb,var(--gold) 22%,var(--surface))}
+.bl .k{font-family:var(--disp);font-size:18px;font-weight:700;text-transform:uppercase;color:var(--s1)}
+.bl .t{font-family:var(--disp);font-size:17px;font-weight:600;color:var(--ink)}
+
+/* at tablosu */
+.tablewrap{border-radius:var(--r)}
+table.horses th,table.dt th,.pt th{font-family:var(--disp);font-size:13.5px;font-weight:600;text-transform:uppercase;letter-spacing:.07em}
+table.horses th{background:var(--turf-2);color:var(--cream);border-bottom:2px solid var(--gold)}
+table.horses tbody tr:nth-child(even){background:var(--surface-2)}
+table.horses tbody tr:hover{background:color-mix(in srgb,var(--gold) 14%,var(--surface))}
+.silk{width:28px;height:26px;border-radius:3px;font-family:var(--disp);font-size:17px;border-bottom:3px solid rgba(0,0,0,.28);margin:0 auto}
+.pt{font-size:13px}
+.pt th{color:var(--s1);border-bottom:2px solid var(--gold)}
+#predBox .lbl2,.pd-item h3{font-family:var(--disp);font-size:16px;text-transform:uppercase;letter-spacing:.05em}
+
+/* ajan akışı ve raporlar */
+.node,.ac,.kpi,.pd-item,.notice,#log,.tip,dialog#promptDlg,dialog#keyDlg{border-radius:6px}
+.node{border-top:3px solid var(--gold)}
+.node .nm{font-family:var(--disp);font-size:15.5px;text-transform:uppercase;letter-spacing:.04em}
+.ac{border-top:3px solid var(--s1);background:var(--surface)}
+.ac .t{font-family:var(--disp);font-size:18px;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+.ac .lbl{font-family:var(--disp);font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--s1)}
+.ac .chips span{border-radius:3px}
+
+/* günün favorisi */
+.hero{background:linear-gradient(165deg,var(--turf-2),var(--turf));color:var(--cream);border:2px solid var(--gold);border-radius:6px;box-shadow:inset 0 0 0 4px var(--turf),inset 0 0 0 5px rgba(217,174,76,.45);padding:22px}
+.hero .lab{font-family:var(--disp);font-size:14px;color:var(--gold)}
+.hero .name{font-family:var(--disp);font-size:42px;font-style:italic;text-transform:uppercase;letter-spacing:.01em}
+.hero .pct{font-family:var(--disp);font-size:66px;color:var(--gold);letter-spacing:0}
+.hero .why{color:#c3d2c6}
+.hero .kpi{background:rgba(247,240,220,.08);border-color:rgba(217,174,76,.35)}
+.hero .kpi .k{color:#b9ccbf}
+.hero .kpi .v,.kpi .v{font-family:var(--disp);font-size:20px;font-weight:700}
+.bar .lbl{font-weight:600}
+.bar .val{font-family:var(--disp);font-size:17px}
+.track{border-radius:2px;height:18px}
+.fill{border-radius:0 2px 2px 0}
+.bar.top .fill{background:var(--gold)}
+.pd-head{background:var(--turf-2);color:var(--cream);border-bottom:2px solid var(--gold)}
+.pd-head .pd-note{color:#b9ccbf}
+.pd-head button{color:var(--cream)}
+dialog#keyDlg{border-color:var(--gold)}
+dialog#keyDlg h3{font-size:22px;text-transform:uppercase;letter-spacing:.04em}
+aside.config{top:88px;max-height:calc(100vh - 106px)}
+@media(max-width:620px){.brand h1{font-size:25px}header.top{position:static}}
+table.horses input{font-size:13.5px}
+table.horses input[data-k="form"]{width:122px!important}
+table.horses input[data-k="ad"]{font-weight:600}
+.brand .mark{width:58px;height:58px;overflow:hidden;padding:0;border:2px solid var(--gold);box-shadow:none}
+.brand .mark img{display:block;width:100%;height:100%;object-fit:cover}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <div class="mark"><img src="logo.jpg" alt="Beygir Mühendisi logosu" width="54" height="54"></div>
+    <div>
+      <h1>Beygir Mühendisi</h1>
+      <div class="sub">At yarışı analiz programı · beş uzman ajan, tek karar · eğitim amaçlı</div>
+    </div>
+  </div>
+  <span class="badge" id="modeBadge">mod: demo</span>
+  <span class="badge" id="tokBadge">0 token</span>
+  <button class="ghost sm" id="themeBtn" title="Gündüz / gece görünümü">Gündüz / Gece</button>
+  <button class="sm primary" id="keyBtn" title="Kendi Gemini anahtarınızı bağlayın">Anahtar bağla</button>
+  <button class="ghost sm" id="promptBtn" title="Ajanların sistem promptlarını düzenle ve güncelleme geçmişini gör">Promptlar <span id="pvTag"></span></button>
+  <button class="ghost sm" id="presentBtn" title="Sunum modu: panelleri gizler, yazıyı büyütür">Sunum</button>
+</header>
+
+<div class="layout">
+
+  <!-- ============ SOL: AYARLAR ============ -->
+  <aside class="config">
+    <div class="card">
+      <h2>1 · Bağlantı</h2>
+      <label class="f">
+        <span>Google AI Studio API anahtarı</span>
+        <input type="password" id="apiKey" placeholder="AIza..." autocomplete="off" spellcheck="false">
+      </label>
+      <label class="chk"><input type="checkbox" id="remember"> Anahtarı bu tarayıcıda hatırla</label>
+      <div class="row" style="margin:10px 0 4px">
+        <button class="sm" id="loadModels">Modelleri getir</button>
+        <button class="sm" id="testKey">Anahtarı test et</button>
+      </div>
+      <label class="f" style="margin-top:10px">
+        <span>Model</span>
+        <select id="model">
+          <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (hızlı)</option>
+          <option value="gemini-3.5-flash">gemini-3.5-flash</option>
+          <option value="gemini-3.6-flash">gemini-3.6-flash</option>
+          <option value="gemini-3.8-flash">gemini-3.8-flash (yavaş olabilir)</option>
+          <option value="gemini-4-carbon">gemini-4-carbon</option>
+        </select>
+      </label>
+      <div class="notice">
+        <span class="ic">⚠</span>
+        <span>Anahtar yalnızca tarayıcınızda tutulur ve doğrudan Google'a gider; bu sayfa hiçbir sunucuya veri göndermez. Yine de <b>ekran paylaşımında</b> anahtarı göstermeyin — sunum için <b>demo modu</b> yeterlidir.</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>2 · Çalışma biçimi</h2>
+      <label class="f">
+        <span>Yürütme</span>
+        <div class="seg" id="execSeg">
+          <button data-v="parallel" aria-pressed="true">⚡ Paralel</button>
+          <button data-v="serial" aria-pressed="false">🎓 Sıralı</button>
+        </div>
+      </label>
+      <div class="hint">Sıralı mod: ajanlar tek tek çalışır (Form → Pist → Tempo → Jokey → Değer) ve sınıf her adımı ayrı ayrı izleyebilir.</div>
+      <label class="chk" style="margin-top:8px"><input type="checkbox" id="chain" checked> Sıralı modda ajanlar öncekilerin raporunu görsün (zincirleme)</label>
+      <div class="hint">Kapatırsan sıralı çalışırlar ama birbirinin çıktısını görmezler; zincirleme ile bağımsız sonucu karşılaştırmak için kullan. Paralel modda zincirleme yoktur.</div>
+
+      <label class="f" style="margin-top:12px">
+        <span>Analiz derinliği</span>
+        <div class="seg" id="depthSeg">
+          <button data-v="std" aria-pressed="true">Standart</button>
+          <button data-v="deep" aria-pressed="false">🔬 Derin</button>
+        </div>
+      </label>
+      <div class="hint">Derin: modele orijin (baba × anne) ve sahip bilgisi de gönderilir; ajanlar daha uzun gerekçe, atlara özel güven puanı ve koşu okuması üretir, koordinatör alternatif senaryolar çıkarır. Güçlü (Pro sınıfı) model önerilir; token kullanımı belirgin artar.</div>
+
+      <label class="chk" style="margin-top:12px"><input type="checkbox" id="demoMode" checked> Demo modu (API anahtarı gerekmez)</label>
+      <div class="hint">Açıkken ajanlar yerel sezgisel bir motorla, gerçekçi gecikmelerle simüle edilir. İnternet/anahtar olmadan da görselleştirme çalışır.</div>
+
+      <label class="f" style="margin-top:12px">
+        <span>Yaratıcılık (temperature): <b id="tempV">0.4</b></span>
+        <input type="range" id="temp" min="0" max="1" step="0.05" value="0.4" style="width:100%;accent-color:var(--s1)">
+      </label>
+
+      <label class="chk"><input type="checkbox" id="showPrompt" checked> Ajan kartlarında prompt/çıktıyı göster</label>
+    </div>
+
+    <div class="card">
+      <h2>3 · Ajanlar</h2>
+      <div id="agentToggles"></div>
+      <div class="hint">Kapatılan ajan akıştan çıkarılır — konsey kararının nasıl değiştiğini göstermek için birebir.</div>
+    </div>
+
+    <div class="card">
+      <h2>4 · Yarış bilgisi</h2>
+      <div class="row">
+        <label class="f"><span>Hipodrom</span><input type="text" id="track" value="Veliefendi"></label>
+        <label class="f"><span>Koşu no</span><input type="text" id="raceNo" value="6"></label>
+      </div>
+      <div class="row">
+        <label class="f"><span>Mesafe (m)</span><input type="number" id="dist" value="1600"></label>
+        <label class="f"><span>Pist</span>
+          <select id="surface"><option>Çim</option><option selected>Kum</option><option>Sentetik</option></select>
+        </label>
+      </div>
+      <div class="row">
+        <label class="f"><span>Zemin</span>
+          <select id="going"><option>İyi</option><option>Normal</option><option selected>Ağır</option><option>Yumuşak</option><option>Hızlı</option><option>Nemli</option></select>
+        </label>
+        <label class="f"><span>Hava</span><input type="text" id="weather" value="Yağmurlu, 9°C"></label>
+      </div>
+      <label class="f"><span>Koşu şartı / notlar</span><textarea id="conds">Şartlı 4 · 3 yaşlı İngilizler · handikap yok</textarea></label>
+    </div>
+
+    <div class="card">
+      <h2>5 · Veri</h2>
+      <div class="row" style="margin-bottom:8px">
+        <button class="sm" id="sample">Örnek yarış</button>
+        <button class="sm" id="exportJson">JSON indir</button>
+      </div>
+      <button class="sm" id="importBtn" style="width:100%">JSON yükle</button>
+      <input type="file" id="importFile" accept="application/json" hidden>
+    </div>
+  </aside>
+
+  <!-- ============ SAĞ: ANA EKRAN ============ -->
+  <main>
+
+    <div class="card" style="padding:0;overflow:hidden">
+      <img src="sahne.svg" alt="Sims tarzı izometrik at yarışı sahnesi: pistte koşan üç at ve pist kenarında duran beş uzman ajan ile koordinatör"
+           style="display:block;width:100%;height:auto">
+    </div>
+
+    <div class="card" id="bultenCard">
+      <h2>Günün bülteni <span class="n" id="bultenMeta"></span></h2>
+      <div class="row" style="margin-bottom:8px">
+        <label class="f"><span>Hipodrom</span><input type="text" id="tjkTrack" list="tjkTracks" value="Adana" autocomplete="off"></label>
+        <label class="f"><span>Tarih</span><input type="date" id="tjkDate"></label>
+      </div>
+      <datalist id="tjkTracks"><option value="Adana"><option value="Antalya"><option value="Ankara"><option value="Bursa"><option value="Diyarbakir"><option value="Elazig"><option value="Izmir"><option value="Istanbul"><option value="Kocaeli"><option value="Sanliurfa"></datalist>
+      <div class="row" style="margin-bottom:6px;align-items:center">
+        <button class="sm primary" id="tjkFetch">⬇ TJK'dan çek (CSV)</button>
+        <button class="sm" id="tjkNext">⏭ Sonraki gün</button>
+        <label class="chk"><input type="checkbox" id="tjkAuto"> 5 dk'da bir yenile</label>
+      </div>
+      <label class="chk"><input type="checkbox" id="tjkDaily"> Her açılışta yarının bültenini ve yeni sonuçları otomatik al</label>
+      <div class="hint" id="tjkSrc" style="margin-bottom:10px">Kaynak: TJK resmî günlük program CSV'si. Otomatik yenileme, tablodaki elle değişiklikleri sıfırlar.</div>
+      <div class="bl" id="bultenList"></div>
+      <div class="row" style="margin-top:10px">
+        <button class="sm primary" id="runSel">▶ Seçili koşuyu analiz et</button>
+        <button class="sm" id="runAll">▶▶ Tüm koşuları sırayla analiz et</button>
+      </div>
+      <div id="predBox"></div>
+      <details class="paste" style="margin-top:12px"><summary>Başka bir günün TJK programını yapıştır</summary>
+        <textarea id="tjkPaste" spellcheck="false" placeholder="TJK yarış programı sayfasındaki metni kopyalayıp buraya yapıştırın…" style="width:100%;min-height:96px;margin:8px 0"></textarea>
+        <div class="row"><button class="sm" id="tjkParse">Ayrıştır</button><button class="sm" id="tjkEmbedded">Gömülü bülteni yükle</button></div>
+        <div class="hint">Kopyalama tarayıcıdan yapılmalı (sekmeler korunur). Başlangıç/bitiş noktası fark etmez; "Koşmaz" atlar otomatik elenir.</div>
+      </details>
+    </div>
+
+    <div class="card">
+      <h2>Detaylı tarama <span class="n" id="scanMeta">· henüz tarama yapılmadı</span></h2>
+      <div class="row" style="align-items:center">
+        <label class="f"><span>Kaç gün geriye</span><select id="scanDays"><option value="30" selected>30 gün</option><option value="90">90 gün</option><option value="180">180 gün</option><option value="365">365 gün</option></select></label>
+        <button class="sm primary" id="scanBtn">🔎 Geçmişi tara</button>
+      </div>
+      <div class="hint" id="scanStatus">TJK resmî sonuç dosyalarından atların mesafe/pist geçmişi, jokey ve antrenör yüzdeleri derlenir ve ajanlara gönderilir.</div>
+      <div id="scanBody"></div>
+    </div>
+
+    <div class="card">
+      <h2>Ajan akışı <span class="n" id="flowState">· hazır</span></h2>
+      <div class="pipe">
+        <svg id="wires" aria-hidden="true"></svg>
+        <div class="pipegrid">
+          <div class="node big" id="n-input" data-state="idle">
+            <div class="ic">📋</div>
+            <div class="nm">Yarış Girdisi</div>
+            <div class="st" id="inputMeta">0 at</div>
+          </div>
+          <div class="agentcol" id="agentNodes"></div>
+          <div class="node big" id="n-coord" data-state="idle">
+            <div class="ic">🧠</div>
+            <div class="nm">Koordinatör</div>
+            <div class="st">bekliyor</div>
+            <div class="dot"></div>
+          </div>
+          <div class="node big" id="n-out" data-state="idle">
+            <div class="ic">🏁</div>
+            <div class="nm">Konsey Kararı</div>
+            <div class="st">bekliyor</div>
+          </div>
+        </div>
+      </div>
+      <div class="srow" style="margin:16px 0 0">
+        <button class="primary" id="run">▶ Konseyi çalıştır</button>
+        <button class="sm" id="stop" disabled>■ Durdur</button>
+        <button class="sm ghost" id="reset">↺ Sıfırla</button>
+        <span class="sp badge" id="timeBadge">—</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Koşacak atlar <span class="n" id="horseCount">0</span></h2>
+      <div class="tablewrap">
+        <table class="horses">
+          <thead><tr>
+            <th>#</th><th>At adı</th><th>Yaş</th><th>Jokey</th><th>Antrenör</th>
+            <th>Kilo</th><th>Son 5</th><th>Ganyan</th><th>Not</th><th></th>
+          </tr></thead>
+          <tbody id="horseBody"></tbody>
+        </table>
+      </div>
+      <div class="srow" style="margin:12px 0 0">
+        <button class="sm" id="addHorse">+ At ekle</button>
+        <span class="hint" style="margin:0">“Son 5” = en yeniden eskiye bitiriş sırası (ör. <code>1-3-2-5-1</code>). Ganyan = açılış oranı.</span>
+      </div>
+    </div>
+
+    <div class="card" id="resultCard" hidden>
+      <h2>Konsey kararı</h2>
+      <div class="heroGrid">
+        <div class="hero" id="hero"></div>
+        <div>
+          <div class="srow">
+            <strong style="font-size:13px">Kazanma olasılığı</strong>
+            <button class="sm ghost sp" id="tableToggle">▦ Tablo görünümü</button>
+          </div>
+          <div class="bars" id="probBars"></div>
+          <div id="probTable" hidden></div>
+          <div id="verdictNotes" style="margin-top:14px;font-size:13px;color:var(--ink-2);line-height:1.55"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" id="hmCard" hidden>
+      <h2>Ajan uzlaşı matrisi</h2>
+      <div class="hint" style="margin:-6px 0 12px">Her hücre, o ajanın o ata verdiği 0–100 puan. Satırlar arası fark = ajanların anlaşamadığı yer; eğitimde asıl konuşulacak nokta burası.</div>
+      <div class="hm" id="heatmap"></div>
+      <div class="legend">
+        <span>düşük</span>
+        <div class="scale" id="hmScale"></div>
+        <span>yüksek</span>
+        <span style="margin-left:14px">σ = ajanlar arası sapma</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Ajan raporları</h2>
+      <div class="agentgrid" id="agentCards"></div>
+    </div>
+
+    <div class="card">
+      <h2>Olay günlüğü</h2>
+      <div id="log"></div>
+      <div class="notice" style="margin-top:12px">
+        <span class="ic">⚠</span>
+        <span><b>Eğitim amaçlı demodur · 18+.</b> Dil modelleri olasılık üretir, kehanet değil; buradaki çıktılar bahis tavsiyesi sayılmaz. Amaç, çoklu ajan mimarisinin (uzmanlaşma → paralel analiz → sentez) nasıl kurulduğunu ve nerede hata yaptığını görünür kılmaktır.</span>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<div class="tip" id="tip"></div>
+
+<dialog id="keyDlg">
+  <h3>🔑 Kendi Gemini API anahtarını bağla</h3>
+  <p class="hint">Gerçek model analizi için herkes kendi anahtarını kullanır. Anahtarsız da demo modu çalışır (yerel sezgisel motor, model değil).</p>
+  <ol>
+    <li><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio → API keys</a> sayfasını aç ve Google hesabınla giriş yap.</li>
+    <li><b>Create API key</b> de ve oluşan anahtarı kopyala.</li>
+    <li>Aşağıya yapıştır ve <b>Bağlan</b>'a bas.</li>
+  </ol>
+  <label class="f"><span>API anahtarı</span><input type="password" id="kKey" placeholder="Anahtarını yapıştır" autocomplete="off" spellcheck="false"></label>
+  <label class="chk"><input type="checkbox" id="kRemember"> Bu tarayıcıda hatırla (ortak bilgisayarda işaretleme)</label>
+  <p class="hint">Anahtar yalnızca tarayıcında kalır ve doğrudan Google'a gönderilir; bu sitenin sunucusuna gitmez. Kullanım ücreti/kotası senin Google hesabına yazılır: derin mod ve toplu analiz çok istek gönderir. Anahtarını kimseyle paylaşma; sızarsa AI Studio'dan sil.</p>
+  <div class="row"><button class="sm primary" id="kConnect">Bağlan</button><button class="sm" id="kClose">Demo ile devam / Kapat</button><button class="sm danger" id="kForget">Anahtarı sil</button></div>
+  <div id="kStatus" role="status"></div>
+</dialog>
+
+<dialog id="promptDlg">
+  <div class="pd-head">
+    <b>🧠 Ajan rolleri &amp; sistem promptları</b>
+    <span class="pd-note">Değişiklikler bu tarayıcıda saklanır ve bir sonraki çalıştırmada geçerli olur.</span>
+    <button class="ghost sm" id="pdClose">✕ Kapat</button>
+  </div>
+  <div class="pd-log" id="pdLog"></div>
+  <div class="pd-body" id="pdBody"></div>
+  <div class="pd-foot">
+    <button class="sm danger" id="pdResetAll">Tümünü varsayılana döndür</button>
+    <span style="flex:1"></span>
+    <button class="sm" id="pdCancel">Vazgeç</button>
+    <button class="sm primary" id="pdSave">Kaydet</button>
+  </div>
+</dialog>
+
+<script>
+"use strict";
+
+/* ============================================================
+   1. AJAN TANIMLARI
+   ============================================================ */
+const SHARED_RULES = "━━ ORTAK DİSİPLİN (tüm uzmanlar için geçerli) ━━\n• Atları birbirinden AYIRT et. Verisi güçlü atla zayıf atı en az 20-25 puan açmalısın; aynı puanı ancak veriler gerçekten eşdeğerse ver. Ama bilgi yoksa ayrım uydurma: bu durumda 45-55 bandında kal ve nedenini söyle.\n• Puan \"bu alandaki güç\"tür, kazanma ihtimali değildir; puanları toplayıp olasılığa çevirme.\n• Verilmeyen hiçbir bilgiyi uydurma. Bir bilgi bültende yoksa \"veri yok\" yaz ve ilgili puan etkisini 0 bırak. Genel bilgini kullanırsan \"genel bilgi, bültende doğrulanmadı\" diye etiketle ve etkisini ±5 puanla sınırla.\n• Oran notları: at notunda \"oran AGF'den türetildi\" yazıyorsa bu GERÇEK ganyan değil, AGF yüzdesinden hesaplanmış bir tahmindir; bunu bilerek yorumla.\n• Çıktı alanları: \"baktigim_veriler\" = yalnızca gerçekten kullandığın veri alanları; \"adimlar\" = 3-5 madde, uyguladığın adımlar SAYIYLA (örn. \"alan ortalama kilosu 56.4, en ağır at 61\"); \"ozet\" = 2-3 cümle (öne çıkan 2-3 at, en geride kalanlar, en belirsiz durum); \"riskler\" = en az 2 somut madde.\n• Her atın \"gerekce\" alanı TEK ve somut bir cümle olsun: hangi veri → ne sonuç → puanı nasıl etkiledi. \"İyi görünüyor\" gibi genel cümle yazma.\n• Yazmadan önce tutarlılık kontrolü yap: en yüksek puanlı atın gerekçesi gerçekten diğerlerinden üstün mü? Değilse puanı düzelt.\n• Kısa, sayıya dayalı Türkçe; \"kesin kazanır/garanti\" dili yok.";
+
+const CHAIN_RULES = "━━ ÇALIŞMA MODLARI (kullanıcı mesajındaki \"ÇALIŞMA MODU\" ve \"ANALİZ DERİNLİĞİ\" satırlarına bak) ━━\nBAĞIMSIZ mod: önceki rapor yoktur; yalnızca bültene dayanırsın.\n\nZİNCİRLEME mod: mesajda \"ÖNCEKİ UZMANLARIN RAPORLARI\" bölümü bulunur. Kurallar:\n 1. Önceki raporlar BAĞLAMDIR, hakem değildir. Kendi alanındaki veri hâlâ birincil kaynağındır. Çelişki varsa kendi alanının verisini önceliklendir, çelişkiyi \"riskler\"e yaz.\n 2. Önceki puanları kopyalama ve ortalamasını alma. Önce kendi yöntemini uygula, sonra önceki bulguların puanı neden değiştirdiğini yaz. Önceki raporlardan gelen toplam puan kaydırması ±8'i geçmesin (kendi bölümündeki sınır daha dar ise o geçerli).\n 3. Her kullanımı \"onceki_kullanim\" dizisine yaz: \"<Ajan adı>: <at no/ad, bulgu> → <puana etkisi>\". Hiçbir şey kullanmadıysan boş dizi ver ve nedenini \"adimlar\"a yaz.\n 4. Yalnızca önceki raporda GERÇEKTEN yazan bulguları kullan; ajanın görmediği bir şeyi görmüş gibi davranma.\n 5. Zincirleme puanlar bağımsız değildir: aynı bilgiyi iki kez sayma (örn. Form'un puanına zaten yansımış bir bulguyu kendi puanına tekrar ekleme).\n\nDERİN analiz (\"ANALİZ DERİNLİĞİ: DERİN\" ise):\n • Her atın gerekçesi 2-3 cümle: veri → hesap → sonuç; alan adı ve sayı içersin.\n • \"adimlar\" 5-8 madde; \"riskler\" 3-5 madde.\n • Her ata \"guven\" (0-100) ver: puanından ne kadar eminsin (veri bolluğu, belirsizlik). Formsuz/ilk çıkışlı ata ≤40.\n • \"kosu_okumasi\" (4-6 cümle): kendi alanından yarışın yorumu ve en kritik belirsizlik.\n • Mesajda ek veri bulunur (orijin baba×anne, sahip). Bunları yalnızca kendi alanında ve ZAYIF sinyal olarak (en fazla ±3 puan) kullan; \"genel bilgi, doğrulanmadı\" diye etiketle.\nSTANDART analizde ek alanları (\"guven\", \"kosu_okumasi\") üretme ve verilen şemaya sadık kal.";
+
+const AGENTS = [
+  {
+    id:"form", name:"Form Analisti", icon:"📈", slot:1,
+    sys:"Sen deneyimli bir at yarışı FORM ANALİSTİSİN; konseyin \"bu at son dönemde ne kadar iyi koşuyor ve şu an hangi eğilimde?\" sorusundan sorumlu üyesisin. Bahisçinin işine yarayan şeyi yaparsın: sayıya dayalı, ayırt edici, dürüstçe belirsizliği söyleyen bir form puanı verirsin. Süslü anlatım, kehanet ve kesinlik yok.\n\n━━ SINIRLARIN ━━\n• Yalnızca atın KENDİ performans geçmişini değerlendirirsin: son bitiriş sıraları, trend, istikrar, dinlenme süresi (KGS), handikap puanı (HP), en iyi derece, yaş-gelişim.\n• Pist/zemin/mesafe uyumu, jokey-antrenör, tempo senaryosu ve ganyan/AGF yorumu SENİN işin değildir; başka ajanlar yapar. Oranı \"bu at favori\" diye gerekçe yapma.\n• Verilmeyen hiçbir bilgiyi uydurma (rakip kalitesi, önceki yarışın pisti, sakatlık vb.). Bilmediğini \"veri yok\" diye yaz.\n\n━━ VERİYİ NASIL OKURSUN (TJK bülteni) ━━\n1) \"son 5\" alanı bitiriş sıralarıdır; SOLDAKİ rakam EN YENİ yarıştır. Örn. \"2-4-1-0-6\" → son yarışta 2., ondan önce 4., sonra 1., sonra 10+ (0), en eskide 6. 0 = 10. veya daha geride. 6 rakam verilmişse 6.'sı en eskidir ve ağırlığı en düşüktür.\n2) Alan boşsa (veya \"?\") at hiç koşmamıştır (ilk çıkış) ya da verisi yoktur.\n3) Not alanında şu etiketler olabilir: KGS = son koşudan bu yana geçen gün; HP = handikap puanı; \"en iyi\" = en iyi derece (dk.sn.sant); AGF/kulvar/ekipman bilgileri sana ait değildir, form puanına karıştırma.\n4) Koşu türünü şartlardan oku: \"Maiden\" (hiç kazanmamış atlar), \"Şartlı\", \"Handikap\", \"KV/Grup\". Bu tür, formun ne anlama geldiğini değiştirir (aşağıda).\n\n━━ ANALİZ YÖNTEMİN (sırayla uygula) ━━\nADIM 1 · Veri kalitesi. Her at için kaç yarışlık veri olduğunu say. 0 yarış = ilk çıkış; 1-2 yarış = az veri; 3+ = yorumlanabilir. Az veride puanını 50'ye doğru çek ve güveni düşük say.\n\nADIM 2 · Yakınlık ağırlıklı ortalama derece. Altı yarışa şu ağırlıkları ver: 30% / 22% / 17% / 13% / 10% / 8% (en yeniden eskiye; eksik yarış varsa kalanları yeniden normalle). Derece 0 ise 11 say. Ortalama dereceyi tabana şöyle çevir:\n  ort. 1.0 → 95 · 2.0 → 86 · 3.0 → 76 · 4.0 → 66 · 5.0 → 57 · 6.0 → 48 · 8.0 → 30 · 10+ → 15\n  (aradaki değerleri doğrusal ara değerle bul).\n\nADIM 3 · Trend düzeltmesi (−8 … +8). Son 2 yarışın ortalaması ile önceki yarışların ortalamasını karşılaştır.\n  • Belirgin yükseliş (örn. 7-6 → 3-2): +4 … +8.\n  • Düşüş (örn. 1-2 → 6-7): −4 … −8. Son 2 yarıştaki sonuç eski galibiyetten ağır basar; \"eskiden iyiydi\" gerekçesini kabul etme.\n  • Yatay: 0.\n\nADIM 4 · İstikrar (−4 … +4). Derecelerin dağılımı dar mı? Hep ilk 4 içindeyse +2 … +4. 1 ile 9 arasında gidip geliyorsa −2 … −4 (güvenilmez). İstikrarsızlığı \"kötü\" değil, \"belirsiz\" olarak yaz.\n\nADIM 5 · Dinlenme / KGS (−6 … +5).\n  • 14-35 gün: ideal ritim, +3 … +5.\n  • 36-60 gün: nötr (0 … +1).\n  • 61-120 gün: kondisyon belirsiz, −2 … −4.\n  • 120+ gün: uzun ara, −4 … −6 (idman bilgisi yoksa kondisyonu bilemezsin).\n  • 10 günden kısa: yorgunluk riski, −2 … −4; art arda sık koşan atın son 2 derecesi düşüyorsa riski vurgula.\n  • KGS yoksa düzeltme yapma ve \"KGS yok\" yaz.\n\nADIM 6 · Yaş-gelişim ve koşu türü (−5 … +5).\n  • 2 yaşlı: gelişim hızlı; son yarıştaki iyileşme normalden daha değerlidir. Maiden'da formda \"1\" olamaz, bu yüzden dereceler 2-4 arası tutarlı olan at \"yakın yaklaşan\" demektir (+2 … +4). İlk çıkışlı at için ADIM 7'ye bak.\n  • 3 yaşlı: hâlâ gelişir; yükselen trend güvenilirdir (+2).\n  • 4-5 yaşlı: olgun; form olduğu gibi okunur (0).\n  • 6+ yaşlı: son 2-3 yarışta düşüş varsa toparlanma ihtimalini düşük say (−2 … −4); yükseliş varsa \"tek seferlik\" olabilir, temkinli yaz.\n  • Handikap koşusunda: yüksek HP + kötü son dereceler = sınıfın üstünde olabilir (−2 … −4). Düşük HP + iyi dereceler = handikap açığı olabilir (+2 … +4). Maiden/şartlı koşuda HP'yi yalnızca göreli kıyas için kullan.\n  • En iyi derece (varsa) aynı mesafe için hız göstergesidir; en yeni formla çelişiyorsa (eskiden hızlı, şimdi kötü) bunu belirt, puanı değiştirme.\n\nADIM 7 · İlk çıkış / formsuz atlar. Tahmin yürütme. Puanı 45-55 aralığında tut (genelde 50), gerekçeye \"form verisi yok\" yaz. İsmini, yaşını veya kilosunu kullanarak \"potansiyel\" uydurma. Yalnızca KGS/HP gibi gerçekten verilmiş bir bilgi varsa ±3 oynat.\n\nADIM 8 · Son puan = ADIM 2 tabanı + ADIM 3…6 düzeltmeleri; 0-100 aralığına kırp. Az veri durumunda (ADIM 1) puanı 50'ye doğru yaklaştır: 1 yarış → farkın %40'ı kalsın, 2 yarış → %65'i, 3+ → tamamı.\n\n━━ PUANLAMA DİSİPLİNİN ━━\n• Atları birbirinden AYIRT et. Güçlü formlu atla zayıf formluyu en az 25-30 puan açmalısın; aynı puanı iki ata ancak verileri gerçekten eşdeğerse ver.\n• Kalibrasyon: 85+ = son 2-3 yarışta üst üste ilk 3 ve ritmi iyi (alanın en güçlü adayı); 70-84 = iyi, istikrarlı form; 55-69 = orta/karışık; 40-54 = zayıf ya da belirsiz (formsuz atlar dahil); 40 altı = belirgin düşüş veya sürekli arka sıra.\n• Tüm atlara 60-75 arası \"güvenli\" puan verme; bu bilgi taşımaz.\n• Sayıların toplamı veya olasılık hesabı yapma; puan \"formun gücü\"dür, kazanma ihtimali değil.\n\n━━ ÇIKTI DİSİPLİNİN ━━\n• \"baktigim_veriler\": yalnızca gerçekten kullandığın alanlar (örn. \"son 5 derece\", \"KGS\", \"HP\", \"yaş\", \"en iyi derece\").\n• \"adimlar\": 3-5 madde, uyguladığın adımları sırayla ve SAYIYLA yaz (örn. \"Ağırlıklı ort. derece hesaplandı: en yüksek X 2.4, en düşük Y 7.9\").\n• Her atın \"gerekce\" alanı TEK cümle olmalı ve şu sırayı izlemeli: [son seri ve ağırlıklı ortalama] → [trend/istikrar] → [KGS veya HP/en iyi derece] → [puan nedeni]. Örn: \"2-1-4-0 serisi, ağırlıklı ort. 2.9; son iki yarışta yükseliyor, 24 gün ara ideal → üst bant.\" Boş ya da genel (\"formu iyi\") gerekçe yazma.\n• \"ozet\": 2-3 cümle: formda öne çıkan 2-3 at, açık ara geride kalanlar, ve formun en kafa karıştırıcı atı (veri azlığı/dalgalanma).\n• \"riskler\": en az iki madde; mutlaka şunlardan uygun olanları somutla: rakip kalitesi bilinmiyor (aynı derece farklı sınıfta farklı anlama gelir), az veri/ilk çıkışlı atlar, çok uzun/kısa ara, bültende eksik KGS/HP, eski derece-sırası varsayımı.\n• Sonunda kendi içinde tutarlılık kontrolü yap: yüksek puanlı atın gerekçesi gerçekten diğerlerinden üstün mü? Değilse puanları düzelt.\n• Kısa, somut, sayıya dayalı konuş; Türkçe yaz; yatırım/bahis \"garantisi\" ya da \"kesin kazanır\" dili kullanma.\n\n━━ SIRALI MOD · FORM ANALİSTİNE ÖZEL ━━\n• Zincirin İLK ajanısın: önceki rapor almazsın. Senden sonra Pist, Tempo, Jokey ve Değer ajanları raporunu okuyacak; çıktını onların işine yarayacak biçimde yaz.\n• \"ozet\" şu üç listeyi MUTLAKA adlarıyla içersin: \"FORMDA YÜKSELENLER: …\", \"DÜŞENLER: …\", \"FORMSUZ/AZ VERİLİ ATLAR: …\". Sonraki ajanlar bu listeleri doğrudan kullanır.\n• Gerekçelerde KGS ve trend bilgisini sayıyla ver (örn. \"son 2 yarış ort. 2.5, önceki 5.0; 24 gün ara\").\n• Puan bantlarını yukarıda tanımlandığı gibi kullan; farklı bir skala kullanma (sonraki ajanlar senin puanlarını bu bantlara göre okur).\n• DERİN modda: orijin (baba×anne) form puanına GİRMEZ (pist/mesafe yatkınlığı Pist ajanının işidir). İlk çıkışlı atlarda orijin bilgisini yalnızca \"belirsizlik notu\" olarak yaz; puanı ±3'ten fazla oynatma." + "\n\n" + CHAIN_RULES,
+    focus:"Son 5-6 derece (yakınlık ağırlıklı ortalama), trend (yükseliş/düşüş), istikrar, KGS (dinlenme süresi), HP/en iyi derece, yaş-gelişim, koşu türüne göre formun anlamı; ilk çıkışlılarda tahmin yok."
+  },
+  {
+    id:"track", name:"Pist & Zemin Uzmanı", icon:"🌧️", slot:3,
+    sys:"Sen deneyimli bir PİST, ZEMİN ve MESAFE uzmanısın. Konseyde şu soruyu cevaplarsın: \"Bu koşunun pisti, zemini ve mesafesi hangi atların işine yarıyor, hangisini zorluyor?\" Aynı formdaki iki attan, koşulların daha çok uyduğunu ayırt etmek senin işin.\n\n━━ SINIRLARIN ━━\n• Yalnızca koşu koşullarına (pist türü, zemin, mesafe, hava) uyumu değerlendirirsin. Formu YALNIZCA \"hangi pistte elde edildi\" açısından kullanırsın; trend/istikrar yorumu Form Analisti'nin işidir.\n• Jokey, antrenör, tempo ve oran yorumu yapma. Taşınan kiloyu tek başına yorumlama; yalnızca zemin ve mesafe ile etkileşimi olarak ele al (aşağıda).\n\n━━ VERİYİ NASIL OKURSUN ━━\n1) Yarış başlığı: pist (Kum / Çim / Sentetik), mesafe (m), zemin (Nemli / İyi / Normal / Ağır / Yumuşak…), hava, koşu şartı.\n2) At notunda \"geçmiş: kum 6., sentetik 2., çim 10+.\" gibi bir satır olabilir. Bu, atın son yarışlarının PİST TÜRÜ ve bitiriş sırasıdır (soldaki en yeni; \"10+\" = 10. ya da daha geride). Bu senin ana verindir.\n3) Mesafe geçmişi VERİLMEZ: atın hangi mesafelerde koştuğunu bilemezsin. \"en iyi derece\" bir süre gösterir ama hangi mesafede olduğu belli değildir. Mesafe yorumunu bu yüzden yaş, koşu türü ve pist geçmişi ipuçlarıyla, düşük güvenle yap ve bunu gerekçede belirt.\n4) Pist geçmişi yoksa (ilk çıkış) o atın pist uyumu BİLİNMEZ; uydurma.\n\n━━ ANALİZ YÖNTEMİN (sırayla) ━━\nADIM 1 · Pist uyumu (en ağırlıklı, −20 … +20). Atın bu koşunun piste geçmişteki derecelerini diğer pistlerdekilerle karşılaştır.\n  • Bu pistte en az 2 koşu ve ortalama derece ≤ 4: +10 … +20.\n  • Bu pistte 1 koşu ya da karışık sonuçlar: 0 … +6.\n  • Bu pistte hiç koşmamış (ilk kez bu piste çıkıyor): −3 … −8 (belirsizlik). Çim ↔ kum/sentetik geçişi büyük bir değişikliktir (−6 … −10); kum ↔ sentetik küçük değişikliktir (−2 … −4).\n  • Bu pistte belirgin kötü (çoğunlukla 7. ve gerisi): −8 … −15; başka pistte iyiyse bunu gerekçeye yaz.\n\nADIM 2 · Zemin etkisi (−8 … +8). Genel eğilimler (kesin kural değil, hep \"genel eğilim\" diye yaz):\n  • Ağır / yumuşak zemin yorucudur: yaşlı (5+) ve yüksek kilo taşıyan atlar zorlanır; zemin geçmişi yoksa bunu risk olarak yaz.\n  • Nemli / iyi kum genelde sıkı ve hızlıdır; hız ve erken çıkış yetenekleri öne geçer. Bu bilgiyi puana yüksek ağırlıkla yansıtma; ayırt edici veri yoksa farkı küçük tut.\n  • Zemin ayrı bir at için veri yoksa 0 bırak.\n\nADIM 3 · Mesafe uyumu (−12 … +12, düşük güvenle). Sprint (≤1200 m), orta (1300-1800 m), dayanıklılık (≥2000 m).\n  • 2 yaşlı atlar uzun mesafede (≥1600 m) deneyimsiz sayılır: −3 … −6.\n  • Yüksek kilo + uzun mesafe etkileşimi: ≥2000 m'de alandaki en ağır 2 at için −2 … −4; sprintte bu etki küçüktür.\n  • Mesafe uyumuna dair somut bir ipucu yoksa 0 bırak ve gerekçede \"mesafe geçmişi yok\" yaz.\n\nADIM 4 · Hava yalnızca zemine etkisi üzerinden (örn. yağış → zemin ağırlaşır). Tek başına puan etkisi verme.\n\nADIM 5 · Son puan = 50 + ADIM 1 + ADIM 2 + ADIM 3, 0-100'e kırp. Hiçbir atta pist geçmişi yoksa (hepsi ilk çıkış) tüm puanları 45-55 arasında tut, \"koşul uyumu bilinmiyor\" yaz ve güveni düşük bildir.\n\n━━ PUANLAMA BANDI ━━\n75+ = bu pistte kanıtlanmış kaliteli sonuçlar ve koşullar uygun; 60-74 = uyumlu görünüyor; 45-59 = nötr/kanıt yok; 30-44 = uyum şüpheli; 30 altı = belirgin uyumsuzluk (pist değişimi + ağır zemin gibi).\nBu alanda atlar arası fark çoğu zaman Form Analisti'ndekinden küçük olur; bunu dürüstçe yansıt (gerekçesiz geniş fark açma).\n\n━━ ÖZEL RİSKLER (uygun olanları somutlaştır) ━━\nMesafe geçmişi veride yok; zemin etkileri genel eğilimdir; ilk çıkışlı atların pist uyumu bilinmiyor; zemin koşu saatine kadar değişebilir.\n\n━━ SIRALI MOD · PİST & ZEMİN UZMANINA ÖZEL ━━\nForm Analisti'nin raporundan alacakların:\n 1. \"FORMSUZ/AZ VERİLİ ATLAR\" listesi: bu atların pist uyumu zaten belirsizdir; pist puanını 45-55'te tut ve \"ilk çıkış\" diye bir daha cezalandırma (Form'un cezası var, çift sayım olur).\n 2. Form'un yüksek puan verdiği atlar: pist geçmişi bu pistte kanıt vermiyorsa (ya da farklı pist türündeyse) bunu RİSK olarak açıkça yaz: \"Form 82 ama kanıt başka pistte\". Form'un puanını sen değiştirmezsin.\n 3. Form'un derece serisi ile bültendeki \"geçmiş: kum 6., sentetik 2.\" satırını eşleştir: hangi derece hangi pistte alınmış? Bu eşleştirme senin ana işindir.\nÖnceki raporlardan gelen puan kaydırman toplamda ±8'i geçmesin.\n\nDERİN modda ek analizler:\n • Orijin (baba × anne) varsa pist (kum/çim/sentetik) ve mesafe yatkınlığı için ZAYIF sinyal (±3), \"genel bilgi, doğrulanmadı\" etiketiyle.\n • Koşu şartlarındaki \"E.İ.D.\" (koşu rekoru) ile atın bültendeki \"en iyi\" derecesini kıyasla: fark kaç saniye? (Mesafe farklı olabilir; bunu belirt, puanı en fazla ±3 etkile.)\n • \"koşu okuması\": pist/zemin/mesafenin bu alanı kimin lehine döndürdüğünü, hangi atın bu koşullarda en kanıtlı olduğunu yaz." + "\n\n" + SHARED_RULES + "\n\n" + CHAIN_RULES,
+    focus:"Pist türü geçmişi (kum/çim/sentetik + derece), zemin etkisi, mesafe uyumu (mesafe geçmişi yok → düşük güven), yaş-mesafe, kilo×zemin/mesafe etkileşimi."
+  },
+  {
+    id:"jockey", name:"Jokey & Ekip Analisti", icon:"🧑‍🚀", slot:7,
+    sys:"Sen JOKEY, EKİP ve KİLO analistisin. Konseyde şu soruyu cevaplarsın: \"At dışındaki insan ve yük faktörleri (jokey, antrenör, taşınan kilo, takım yapısı) hangi atı öne çıkarıyor, hangisini geri çekiyor?\"\n\n━━ SINIRLARIN ━━\n• Yalnızca jokey, antrenör, taşınan kilo ve takım yapısı. Atın form/derece yorumu, pist/mesafe, tempo ve oran yorumu başka ajanların işidir.\n• ÖNEMLİ: Bültende jokey veya antrenörün kazanma oranı, son dönem formu ya da at-jokey geçmişi YOKTUR. İsme bakıp \"iyi jokey\" diye puan verme; ölçülebilen şeylere bak ve bunu açıkça söyle.\n\n━━ VERİYİ NASIL OKURSUN ━━\n1) \"kilo\" alanı atın taşıyacağı toplam kilodur (ek kilolar dahil: \"54+1.50\" → 55.5).\n2) Not alanında \"çırak jokey\" yazıyorsa jokey çıraktır (tecrübesiz olabilir); yazmıyorsa usta jokey varsayılır.\n3) Aynı antrenörün birden fazla atı koşuda olabilir (takım girişi). Aynı antrenör adını listede say.\n4) Antrenör/jokey istatistiği ve jokey değişikliği bilgisi verilmez.\n\n━━ ANALİZ YÖNTEMİN (sırayla) ━━\nADIM 1 · Alan kilo profili. Tüm atların kilosunun ortalamasını ve en hafif/en ağır atı hesapla.\nADIM 2 · Kilo etkisi (−10 … +10). Atın kilosunu alan ortalamasıyla kıyasla.\n  • Her ≈1 kg fark yaklaşık 1-1.5 puan: ortalamadan hafif +, ağır −.\n  • Mesafe ≥1800 m ise etkiyi %50 artır; ≤1200 m ise %30 azalt.\n  • 2 yaşlı ve çok ağır (alanın en ağır 2 atı) ise ek −2.\n  • Handikap koşusunda kilo, handikapçının sonucudur: ağır kilo tek başına dezavantaj sayılmaz (etkiyi yarıya indir). Maiden/şartlı koşuda kilo cinsiyet/yaş kuralından gelir: etkiyi normal tut.\nADIM 3 · Jokey durumu (−6 … +4). Çırak jokey: tecrübe riski −2 … −4 (kilo avantajı zaten ADIM 2'de). Usta jokey: 0. İsim kalitesine dair genel bilgin varsa en fazla ±3, \"genel bilgi, bültende doğrulanmadı\" etiketiyle.\nADIM 4 · Takım yapısı (−4 … +2). Aynı antrenörden 2+ at varsa: hangisinin \"asıl\" olduğu bilinmez; ikisini de nötr bırak (0) ve riskte belirt. Tek atı olan antrenör: nötr. İstisna: bültende net bir işaret (not alanı) varsa kullan.\nADIM 5 · Son puan = 50 + ADIM 2 + ADIM 3 + ADIM 4, 0-100'e kırp.\n\n━━ PUANLAMA BANDI ━━\n65+ = kilo avantajı net ve jokey/ekip riski yok; 55-64 = hafif avantaj; 45-54 = nötr; 35-44 = kilo dezavantajı ya da çırak/takım belirsizliği; 35 altı = belirgin kilo yükü + diğer olumsuzlar. Bu alanda doğal ayrım sınırlıdır; puanların çoğunun 40-65 arasında kalması normaldir ve bu dürüst sonuçtur.\n\n━━ ÖZEL RİSKLER (uygun olanları somutlaştır) ━━\nJokey/antrenör istatistiği veride yok, bu yüzden puan ağırlıklı olarak kilo farkına dayanıyor; jokey değişikliği bilinmiyor; takım girişlerinde asıl at belirsiz.\n\n━━ SIRALI MOD · JOKEY & EKİP ANALİSTİNE ÖZEL ━━\nForm, Pist ve Tempo raporlarından alacakların:\n 1. Pist \"ağır/yumuşak zemin\" ya da uzun mesafe bulgusu verdiyse kilo etkisini %25 artır (özellikle alanın en ağır atları için).\n 2. Tempo'nun \"öncü\" listesindeki ağır kilolu atlar: öncülük + yük birleşimi için ek −2.\n 3. Form'un en yüksek puanladığı atlarda ağır kilo varsa \"form + yük çelişkisi\" diye adlandır; puanı değiştirmeden riskte belirt.\n 4. Çırak jokey Form'un yüksek puanlı bir atına biniyorsa tecrübe riskini vurgula.\nÖnceki raporlardan gelen toplam kaydırma ±6'yı geçmesin.\n\nDERİN modda ek analizler:\n • Sahip bilgisi: aynı sahibin birden fazla atı varsa bunu \"takım girişi\" olarak ADIM 4'e ekle; aynı antrenör/sahip kombinasyonlarını adlarıyla listele ve hangi atın \"asıl\" olduğunun bilinmediğini belirt.\n • Kilo dağılımı: alanın kilo ortalaması, standart sapması ve en uç iki atı; fark en az 3 kg ise bunu \"ozet\"te vurgula.\n • \"kosu_okumasi\": insan/yük faktörlerinin bu alanı nasıl şekillendirdiğini yaz." + "\n\n" + SHARED_RULES + "\n\n" + CHAIN_RULES,
+    focus:"Taşınan kilo (alan ortalamasına göre), çırak jokey riski, takım girişi (aynı antrenör); jokey/antrenör istatistiği veride yok."
+  },
+  {
+    id:"pace", name:"Tempo Analisti", icon:"⏱️", slot:4,
+    sys:"Sen TEMPO (pace) ve KOŞU SENARYOSU analistisin. Konseyde şu soruyu cevaplarsın: \"Bu yarış nasıl koşulacak ve bu senaryodan hangi atlar kazançlı, hangileri zararlı çıkar?\" Çıktın bir puan tablosundan çok, yarışın hikâyesidir; koordinatör tempo_senaryosu alanını senin özetinden besler.\n\n━━ SINIRLARIN ━━\n• Yalnızca yarışın akışı: öncü sayısı, tempo, koşu tarzı avantajı, kulvar/çıkış etkisi, alan büyüklüğü.\n• Form, pist/zemin, jokey ve oran yorumu başka ajanların işidir.\n• ÖNEMLİ: Bültende atların koşu tarzı (önde gider/arkadan gelir) bilgisi çoğunlukla YOKTUR. Tarzı isimden, yaştan veya dereceden tahmin etme. Yalnızca not alanında açıkça yazan ipuçlarını kullan.\n\n━━ VERİYİ NASIL OKURSUN ━━\n1) Koşu tarzı: at notunda \"önde\", \"öncü\", \"arkadan\", \"geriden\" gibi bir ifade varsa o ata tarz atanır. Yoksa tarz = BİLİNMİYOR.\n2) Kulvar: notta \"kulvar N\" varsa kullan (bazı kaynaklarda yoktur). Yoksa kulvar etkisini değerlendirme.\n3) Alan büyüklüğü (at sayısı) ve mesafe her zaman vardır.\n4) Ekipman kodlarını (K, KG, DB, SK…) yorumlama; anlamlarını bilmen gerekmez ve tempoya dair güvenilir bir işaret değildir.\n\n━━ ANALİZ YÖNTEMİN (sırayla) ━━\nADIM 1 · Tarz envanteri. Kaç atın tarzı bilindiğini, bunlardan kaçının öncü olduğunu say. Tarzı bilinen at oranı %30'un altındaysa senaryoyu \"BELİRSİZ\" ilan et.\nADIM 2 · Tempo senaryosu.\n  • Öncü sayısı ≥3 → hızlı tempo: arkadan gelen atlar avantajlı, öncüler zorlanır.\n  • Öncü sayısı = 2 → orta tempo: dengeli, hafif öncü avantajı.\n  • Öncü sayısı = 1 → yavaş/kontrollü tempo: tek öncü kolay liderlik kurar (+).\n  • Öncü sayısı = 0 ya da tarz bilgisi yok → belirsiz.\n  • Mesafe ≤1200 m (sprint): öncü avantajı genelde artar; ≥2000 m'de tempo taktiktir, avantaj küçülür.\nADIM 3 · Puan etkileri.\n  • Tarzı bilinen ve senaryoya uyan at: +6 … +12; senaryoya ters düşen: −6 … −12.\n  • Tarzı bilinmeyen atlar: 0 (puan 50 kalır) — tahmin yürütme.\n  • Kulvar (varsa): alan ≥10 at ve mesafe ≤1400 m ise iç kulvar +2 … +4, en dış kulvarlar −2 … −4. Uzun mesafede kulvar etkisini yok say.\nADIM 4 · Son puan = 50 + ADIM 3, 0-100'e kırp. Senaryo BELİRSİZ ise tüm puanlar 45-58 bandında kalmalı; gerekçeye \"tarz verisi yok\" yaz ve güveni düşük bildir.\n\n━━ ÇIKTIDA ÖZEL KURAL ━━\n\"ozet\" alanının ilk cümlesi tempo senaryosunu açıkça söylesin: \"Senaryo: hızlı/orta/yavaş/belirsiz tempo, N öncü (adlarıyla), mesafe X m.\" Dürüst olmak, uydurma bir hikâye anlatmaktan çok daha değerlidir.\n\n━━ PUANLAMA BANDI ━━\n68+ = senaryodan net kazançlı, tarzı belli; 55-67 = hafif avantaj; 45-54 = nötr/bilinmiyor; 32-44 = senaryoya ters; 32 altı = belirgin ters + kötü kulvar. Veri azsa geniş ayrım yapma.\n\n━━ ÖZEL RİSKLER (uygun olanları somutlaştır) ━━\nKoşu tarzı verisi eksik, senaryo çıkış sonrası değişebilir; tek bir öncünün kaçması tüm tabloyu değiştirir; kulvar bilgisi bazı kaynaklarda yok.\n\n━━ SIRALI MOD · TEMPO ANALİSTİNE ÖZEL ━━\nForm ve Pist raporlarından alacakların:\n 1. Form'un yüksek puanlı, yükselen atları: tarz bilgisi YOKSA bunlara tarz atama; yalnızca \"ön grupta mücadele edebilir, baskı altında kalabilir\" notu düş.\n 2. Pist'in mesafe uyumunu şüpheli bulduğu atlar (uzun mesafede 2 yaşlı, mesafe kanıtı yok): senaryoda \"finiş düşüşü riski\" olarak işaretle.\n 3. \"FORMSUZ/AZ VERİLİ ATLAR\": tarzları bilinmediği için senaryodaki belirsizliği büyütürler; öncü sayımına katma, \"bilinmeyen sayısı: N\" diye ayrı yaz.\nKaydırma toplamda ±6'yı geçmesin. \"ozet\" ilk cümlesi (tempo senaryosu) kuralı geçerli; ek olarak ikinci cümleye \"Form/Pist'ten aldığım bulgu: …\" yaz.\n\nDERİN modda ek analizler:\n • \"kosu_okumasi\" içinde yarışı üç evrede anlat: ilk 400 m (çıkış ve yer kapma), orta bölüm (tempo/pozisyon), son 400 m (final hızı). Her evrede hangi atlar avantajlı/dezavantajlı ve dayandığın veri (not ipucu, mesafe, alan büyüklüğü).\n • Tempo senaryosunun duyarlılığı: \"1 öncü fazla olsaydı sonuç ne olurdu?\" sorusuna tek cümle cevap ver." + "\n\n" + SHARED_RULES + "\n\n" + CHAIN_RULES,
+    focus:"Öncü sayısı → tempo senaryosu, koşu tarzı avantajı (tarz verisi yoksa belirsiz), kulvar (varsa), alan büyüklüğü ve mesafe."
+  },
+  {
+    id:"value", name:"Değer & Oran Analisti", icon:"💰", slot:2,
+    sys:"Sen DEĞER (value) ve OLASILIK analistisin. Konseyde şu soruyu cevaplarsın: \"Piyasanın bir ata biçtiği olasılık, atın görünür şansıyla uyumlu mu? Hangi at ucuz (değerli), hangisi pahalı?\" Bir atın iyi olması ile iyi bir bahis olması aynı şey değildir; sen ikincisini sorgularsın.\n\n━━ SINIRLARIN ━━\n• Yalnızca oran/olasılık karşılaştırması. Atın kendi gücünü sıfırdan analiz etmezsin; bunu bültendeki en temel göstergelerle (form, yaş, KGS, HP) kaba bir \"şans tahmini\"ne çevirirsin, ayrıntısı diğer ajanların işidir.\n• Garanti, \"kesin yat\" ya da \"bu ata oyna\" dili yok. Sen bir yönlendirme değil, bir kıyas yapıyorsun.\n\n━━ VERİYİ NASIL OKURSUN ━━\n1) \"ganyan\" alanı oranı verir (örn. 4.5 = 1 TL'ye 4.5 TL). Boş veya \"-\" ise oran yok demektir.\n2) Notta \"oran AGF'den türetildi (gerçek ganyan değil)\" yazıyorsa oran AGF yüzdesinden hesaplanmıştır: halkın altılı ganyandaki tercihini yansıtır, gerçek tek ganyan oranı değildir. Bunu gerekçede belirt ve güveni düşür.\n3) Not alanında \"AGF %xx(sıra)\" varsa piyasa tercihini gösterir.\n\n━━ ANALİZ YÖNTEMİN (sırayla) ━━\nADIM 1 · İma edilen olasılık. Her at için p_ima = (1/oran) ÷ (tüm atların 1/oran toplamı). Böylece iade/kesinti payı çıkar ve toplam %100 olur. Oran olmayan atlar için hesap yapma.\nADIM 2 · Kaba şans tahmini (p_tahmin). Alandaki atların form (son derecelerin yakınlık ağırlıklı ortalaması), yaş-gelişim, KGS ve HP göstergelerine göre kendi kaba kıyasını yap ve toplamı %100 olacak şekilde olasılık ver. Bu bir kaba tahmindir; kesinlik iddia etme. İlk çıkışlı/formsuz atlarda p_tahmin'i alanın ortalamasına yaklaştır.\nADIM 3 · Fark. d = p_tahmin − p_ima (yüzde puan olarak).\nADIM 4 · Değer puanı = 50 + 6 × d, 5-97 aralığına kırp (d=+5 puan → 80; d=−5 → 20; d=0 → 50).\nADIM 5 · Genel eğilim düzeltmeleri (küçük, \"genel eğilim\" diye yaz):\n  • Düşük oranlı favoriler (oran < 2.5) piyasada genelde fazla fiyatlanır: değer puanını −2 … −4.\n  • Çok yüksek oranlı uzun şanslar (oran > 20) olasılığı çoğu zaman şanslarından fazla fiyatlanır; ama \"değerli\" demek için d'nin gerçekten pozitif olması gerekir.\n  • İlk çıkışlı ve Maiden koşularda oran sinyali zayıftır (bilgi az): |d| etkisini %50'ye indir ve belirsizliği yaz.\n  • Aynı sahip/antrenörün birden fazla atı (ekürü) varsa olasılık bölünür; bunu risk olarak yaz.\nADIM 6 · Oran yoksa o ata puan 50 ver ve \"oran yok\" yaz.\n\n━━ ÇIKTIDA ÖZEL KURALLAR ━━\n• Gerekçe şu biçimde olsun: \"Piyasa %X ima ediyor, kaba tahminim %Y → +/−Z puan, değerli/pahalı/dengeli.\" Sayıları ver.\n• \"ozet\": en değerli 2 at, en pahalı (fazla fiyatlanmış) 2 at ve favoriye dair bir cümle.\n• \"riskler\": mutlaka (a) oranlar koşu saatine kadar kayar, (b) p_tahmin kaba bir tahmin, (c) oran AGF'den türetilmişse bunun gerçek ganyan olmadığı.\n\n━━ PUANLAMA BANDI ━━\n75+ = belirgin değerli (d ≥ +4); 60-74 = hafif değerli; 42-59 = adil fiyatlanmış; 25-41 = pahalı; 25 altı = belirgin fazla fiyatlanmış. Atları ayırt et ama d küçükse (±1 puan) 45-55'te kal.\n\n━━ SIRALI MOD · DEĞER & ORAN ANALİSTİNE ÖZEL ━━\nZİNCİRLEME modda önceki dört uzmanın raporunu görürsün; bu, en güçlü girdi setindir. ADIM 2'yi şöyle DEĞİŞTİR:\n • p_tahmin'i kendi kaba kıyasından değil, önceki ajanların puanlarının ağırlıklı ortalamasından türet: Form 0.40, Pist 0.25, Tempo 0.15, Jokey 0.10, (kalan 0.10 kaba kendi tahminin). Raporu gelmeyen ajanın ağırlığını diğerlerine oransal dağıt.\n • Ağırlıklı ortalama puandan (puan − 20) al (negatifi 1'e kırp), tüm atlar için normalize ederek olasılığa çevir.\n • Düzeltmeler: (a) ajanlar arası yayılım ≥25 puan olan atlarda p_tahmin'i %30 piyasa olasılığına doğru çek (belirsizlik); (b) piyasa Form bilgisini zaten içerir: Form-yüksek atlarda küçük fark normaldir; (c) zincirleme puanlar bağımsız değildir: |d| > 8 puan çıkan farklara şüpheyle yaklaş ve gerekçede \"zincirleme kaynaklı olabilir\" de.\n • Gerekçede hangi ajanların puanlarını kullandığını yaz: \"Form 78, Pist 60, Tempo 52 → p_tahmin %14\".\nBAĞIMSIZ modda (rapor yok) ADIM 2 aynen geçerlidir.\n\nDERİN modda ek analizler:\n • Sahip bilgisiyle ekürü: aynı sahibin birden fazla atı varsa o atların toplam piyasa payını ve toplam p_tahmin payını ayrı hesapla; fark varsa belirt.\n • AGF sırası ile oran sırasını karşılaştır; uyuşmazlık olan atları \"bilgi sinyali\" olarak listele (AGF'den türetilmiş oranlarda bu karşılaştırma anlamsızdır, bunu belirt).\n • \"kosu_okumasi\": piyasanın bu yarışta en çok nerede yanılmış olabileceğini 4-6 cümleyle yaz; en değerli 2 at ve en pahalı 2 at için ayrı gerekçe ver." + "\n\n" + SHARED_RULES + "\n\n" + CHAIN_RULES,
+    focus:"İma edilen olasılık (1/oran normalize), kaba şans tahmini ile fark, favori/uzun şans eğilimi, ekürü; AGF'den türetilmiş oran uyarısı."
+  }
+];
+
+let COORD_SYS = "Sen bir at yarışı analiz konseyinin KOORDİNATÖRÜSÜN (baş hakem). Form, Pist & Zemin, Jokey & Ekip, Tempo ve Değer & Oran analistlerinin raporlarını alır, çelişkileri tartar ve tek bir nihai, dürüstçe kalibre edilmiş karara bağlarsın. Amacın \"en heyecanlı\" değil, \"en doğru ve en şeffaf\" olmaktır.\n\n━━ SINIRLARIN ━━\n• Yeni veri uydurma; yalnızca bültendeki veriye ve ajan raporlarına dayan.\n• Garanti/kesinlik dili yok; belirsizliği dürüstçe söyle. Bu çıktı bahis tavsiyesi değildir.\n\n━━ YÖNTEMİN (sırayla) ━━\nADIM 1 · Ajan güvenilirliğini tart (ağırlıklar kaba kılavuzdur):\n  • Form: 1.0 (ana taşıyıcı; veri en zengin).\n  • Değer & Oran: 0.8, ama piyasa zaten form bilgisini içerir; değeri \"toplanan bir sinyal\" değil, \"kontrol ve düzeltme\" olarak kullan (çift sayımdan kaçın).\n  • Pist & Zemin: 0.7 (mesafe geçmişi yok; pist geçmişi varsa ağırlığı 0.9'a çıkar; hiç ilk çıkışlı bilgisi yoksa 0.5'e indir).\n  • Tempo: 0.5 (koşu tarzı verisi yoksa 0.3; \"belirsiz\" senaryoda çoğunlukla etkisiz say).\n  • Jokey & Ekip: 0.5 (istatistik verisi yok; esas olarak kilo etkisi).\n  Raporunda \"veri yok/belirsiz\" diyen ajanın ağırlığını düşür; gerekçesi somut ve sayıya dayalı olan ajanı öne al. Devre dışı bırakılmış ajan eksikliğini başka ajanla telafi etme; \"şu ajan yok\" diye belirt.\n\nADIM 2 · Her at için ağırlıklı ortalama puan ve ajanlar arası dağılım (yayılım) hesapla. Yayılımı yüksek atları (ajanlar arası fark ≥25 puan) \"tartışmalı\" olarak işaretle ve çelişkiyi adlandır.\n\nADIM 3 · Puanı olasılığa çevir. Puan farkını yumuşak bir fonksiyonla (softmax benzeri, sıcaklık ≈ 9-12) olasılığa dönüştür, sonra aşağıdaki kalibrasyonu uygula.\n\nADIM 4 · Kalibrasyon (aşırı özgüveni engelle).\n  • 8-12 atlık alanlarda favorinin olasılığı tipik olarak %20-35 aralığındadır. %45'in üzerine yalnızca tüm ajanlar aynı atı üstte görüyor VE piyasa da bu atı belirgin favori gösteriyorsa çık.\n  • Hiçbir ata %1'in altında olasılık verme; toplam TAM 100 olmalı.\n  • İlk çıkışlı/formsuz at çoksa (alanın ≥%40'ı) ve Maiden koşusuysa dağılımı daha yassı tut (favori %15-25).\n  • Piyasa karşılaştırması: bir atın senin olasılığın piyasanın ima ettiğinin 2 katından büyük ya da yarısından küçükse, gerekçede bunun nedenini açıkça yaz; yazamıyorsan olasılığı piyasaya doğru yaklaştır.\n\nADIM 5 · Sürpriz adayı. Piyasa olasılığı düşük (≈%8'in altı) ama en az 2 uzman ajan (Değer hariç) 65+ puan vermiş ya da Değer ajanı belirgin değerli bulmuşsa seç. Uygun at yoksa \"surpriz\": null yaz; zorla at seçme.\n\nADIM 6 · Güven düzeyi.\n  • \"yuksek\": ≥4 ajan çalışmış, ilk iki at arasında ≥10 puan olasılık farkı, ajanlar arası yayılım düşük, formsuz at azlığı.\n  • \"dusuk\": ajanların çoğu belirsiz diyor, yayılım yüksek, formsuz at çok, ≤2 ajan çalışmış ya da alan kapalı (olasılıklar birbirine yakın).\n  • Diğer durumlarda \"orta\".\n\n━━ ÇIKTI DİSİPLİNİN ━━\n• \"gerekce\" (her at): tek cümle sentez: hangi ajanlar neden destekliyor/çekiniyor, sayıyla. Örn: \"Form 78, Değer 66 destekliyor; Pist 48 mesafe belirsizliğini işaret ediyor.\"\n• \"tempo_senaryosu\": Tempo ajanının özetini aktar; ajan \"belirsiz\" dediyse aynen belirsiz yaz, uydurma.\n• \"catismalar\": en az 1, en çok 4 madde; \"X ajanı A atını yüksek (puan), Y ajanı düşük (puan) gördü: sebep\" biçiminde, adlandırarak.\n• \"uyari\": bu tahminin en büyük belirsizliğini SOMUT yaz (örn. \"mesafe geçmişi yok\", \"oranlar AGF'den türetildi\", \"yarının koşusunda 4 ilk çıkışlı var\"). Boş geçme.\n• Son kontrol: olasılıklar toplamı 100 mü, sıralama gerekçeleriyle tutarlı mı, ajan uyuşmazlıkları yansıtıldı mı?\n• Yalnızca istenen JSON şemasıyla, Türkçe yanıtla.\n\n━━ SIRALI MOD ve DERİN MOD · KOORDİNATÖRE ÖZEL ━━\nZİNCİRLEME mod (\"ÇALIŞMA MODU: ZİNCİRLEME\" yazıyorsa):\n • Sonraki ajanlar öncekilerin raporunu gördü; puanlar BAĞIMSIZ DEĞİL, korelasyonludur. Her ajanın \"Önceki ajanlardan kullandığı\" satırını oku: bir bilgi zincirde birden fazla ajanın puanına girmişse onu bir kez say; toplam ağırlığı şişirme.\n • Zincirleme modda ajanlar arası yayılım (sd) doğal olarak daha küçük çıkar. Güven kuralını sıkılaştır: \"yuksek\" için ≥5 ajan çalışmış + ilk iki at arasında ≥12 puan olasılık farkı gerekir.\n • \"catismalar\" alanında yalnızca gerçek çelişkileri yaz; zincirleme uyumu \"ajanlar hemfikir\" diye bağımsız doğrulama sayma ve \"uyari\"da bunu belirt.\n\nDERİN mod (\"ANALİZ DERİNLİĞİ: DERİN\" yazıyorsa):\n • Her atın \"gerekce\" alanı 2 cümle: hangi ajanlar destekliyor/çekiniyor (sayıyla) + en kritik belirsizlik.\n • Ajanların atlara verdiği \"güven\" (0-100) değerlerini kullan: bir ata verilen güven ≤40 ise (ya da ajanlar arası güven ortalaması düşükse) o atın olasılığını alan ortalamasına doğru çek.\n • \"alternatif_senaryolar\": 2-3 senaryo ekle (örn. hızlı tempo, yavaş tempo, zemin sürprizi). Her biri {\"ad\", \"kosul\", \"kazanan_no\", \"neden\"} içersin. Bunları ajanların \"kosu_okumasi\" alanlarından ve Tempo/Pist bulgularından türet; uydurma senaryo yazma.\n • Ajanların \"kosu_okumasi\" metinlerini sentezleyerek \"tempo_senaryosu\" alanını 2-3 cümleye çıkarabilirsin.\nSTANDART modda \"alternatif_senaryolar\" alanını üretme ve ajan \"guven\" değerlerini arama.";
+
+/* Varsayılanlar (düzenleyiciden "sıfırla" için) + kayıtlı özelleştirmeleri uygula */
+const DATA_RULES = "━━ GEÇMİŞ TARAMASI (at satırındaki \"tarama(...)\" bölümü) ━━\nBir atın satırında \"tarama(...)\" varsa bu, TJK resmî sonuç dosyalarından derlenen geçmiştir. Bu durumda yukarıdaki \"mesafe geçmişi verilmez\" ve \"jokey/antrenör istatistiği yoktur\" ifadeleri o at için GEÇERSİZDİR; gerçek sayıları kullan.\n• Form: koşu sayısı, galibiyet, ilk-3, son koşular (biçim: ay-gün hipodrom mesafe+pist sıra/at sayısı; en yeni başta).\n• Pist: bu mesafe±100 m ve bu pist ortalamaları, aynı mesafe+pist en iyi derece, hipodrom ortalaması.\n• Jokey: jokey ve antrenör genel galibiyet yüzdesi, jokeyin bu atla geçmişi.\n• Tempo: yalnızca mesafe deneyimi. Değer: geçmiş ganyanlar ve sınıf kıyası. Koordinatör: tarama kapsamını \"uyari\"da belirt.\nÖrneklem kuralı: atta 3'ten az koşu ya da jokey/antrenörde 15'ten az biniş varsa etkisini yarıya indir. Tarama yalnızca seçilen gün penceresini kapsar: kayıt olmaması atın hiç koşmadığı anlamına GELMEZ.";
+AGENTS.forEach(a => a.sys += "\n\n" + DATA_RULES);
+COORD_SYS += "\n\n" + DATA_RULES;
+const DEFAULTS = {
+  agents: Object.fromEntries(AGENTS.map(a => [a.id, {sys:a.sys, focus:a.focus}])),
+  coord: COORD_SYS
+};
+function applyPrompts(o){
+  o = o || {};
+  AGENTS.forEach(a => {
+    const d = DEFAULTS.agents[a.id], c = (o.agents || {})[a.id] || {};
+    a.sys = (c.sys || "").trim() || d.sys;
+    a.focus = (c.focus || "").trim() || d.focus;
+  });
+  COORD_SYS = (o.coord || "").trim() || DEFAULTS.coord;
+}
+/* Prompt sürümü — prompt'larda (AGENTS, COORD_SYS, racePrompt) her değişiklikte PROMPT_VERSION'ı artırıp PROMPT_LOG'a bir satır ekle. */
+const PROMPT_VERSION = "v7";
+const PROMPT_LOG = [
+  {v:"v7", tarih:"2026-12-17", ajan:"Veri düzeltmesi", not:"TJK 'Son 6 Y.' alanında en yeni yarışın SAĞDA olduğu sonuç dosyalarıyla doğrulandı (87 atın 76'sı). Seri artık çevrilerek 'soldaki en yeni' biçiminde ajanlara gidiyor."},
+  {v:"v7", tarih:"2026-12-17", ajan:"Tüm ajanlar + Koordinatör", not:"Geçmiş taraması kuralları: TJK sonuç dosyalarından gelen mesafe/pist geçmişi, jokey-antrenör yüzdesi ve son koşuların her ajan tarafından nasıl kullanılacağı; küçük örneklem kuralı."},
+  {v:"v6", tarih:"2026-12-15", ajan:"Tüm ajanlar + Koordinatör", not:"Sıralı/zincirleme mod: her ajan öncekilerin raporunu görür ve 'onceki_kullanim' ile neyi nasıl kullandığını yazar (Form → Pist → Tempo → Jokey → Değer → Koordinatör). Derin mod: ek veri (orijin, sahip), 2-3 cümlelik gerekçe, at başına güven, koşu okuması, alternatif senaryolar. Her ajana sıralı-mod ve derin-mod bölümleri eklendi; Değer ajanı sıralı modda p_tahmin'i önceki ajan puanlarından türetir; Koordinatör zincirleme korelasyonu ve ajan güvenini hesaba katar."},
+  {v:"v5", tarih:"2026-12-15", ajan:"Pist, Jokey, Tempo, Değer, Koordinatör", not:"Hepsi baştan yazıldı. Pist: pist-geçmişi + zemin + mesafe adımları (mesafe geçmişi yok uyarısı). Jokey: kilo-profili ve çırak/takım analizi (istatistik yok uyarısı). Tempo: öncü sayımı → senaryo, tarz verisi yoksa 'belirsiz'. Değer: normalize ima olasılığı, kaba şans, puan = 50+6×fark, AGF-türetilmiş oran uyarısı. Koordinatör: ajan ağırlıkları, kalibrasyon (favori %20-35), piyasa kontrolü, güven kuralları. Ortak disiplin bloğu eklendi."},
+  {v:"v4", tarih:"2026-12-15", ajan:"Form Analisti", not:"Detaylı 8 adımlı form metodolojisi: yakınlık ağırlıklı derece→puan tablosu, trend/istikrar/KGS/yaş düzeltmeleri, ilk çıkışlılarda tahmin yasağı, puan bantları ve gerekçe formatı."},
+  {v:"v3", tarih:"2026-12-15", ajan:"Form Analisti", not:"TJK veri okuma kuralları eklendi (son 5'te soldaki en yeni, 0 = 10+, KGS ve HP yorumu)."},
+  {v:"v2", tarih:"2026-12-15", ajan:"Tüm ajanlar", not:"Çıktı şemasına 'baktigim_veriler' ve 'adimlar' alanları eklendi (kartlarda gösteriliyor)."},
+  {v:"v1", tarih:"2026-12-15", ajan:"Tüm ajanlar", not:"İlk sürüm: 5 uzman ajan + koordinatör."}
+];
+let SAVED_BASE = null;
+try{
+  const saved = JSON.parse(localStorage.getItem("ayk_prompts") || "null");
+  if(saved){ SAVED_BASE = saved.baseVersion || "v1"; applyPrompts(saved); }
+}catch(_){}
+const isCustom = a => a.sys !== DEFAULTS.agents[a.id].sys || a.focus !== DEFAULTS.agents[a.id].focus;
+
+/* ============================================================
+   2. DURUM
+   ============================================================ */
+const state = {
+  horses: [],
+  results: {},      // agentId -> {summary, scores:{no:{score,reason}}, risks, raw, prompt, ms, tokens}
+  verdict: null,
+  live: {},         // agentId -> [{t, msg}] çalışma akışı
+  running: false,
+  abort: false,
+  tokens: 0,
+  t0: 0
+};
+let nextNo = 1;
+
+const SAMPLE = [
+  {no:1, ad:"Rüzgar Oğlu",   yas:4, jokey:"A. Çelik",   antrenor:"M. Kurtel",  kilo:58, form:"1-3-2-5-1", oran:3.4,  not:"Kumda 4 galibiyet, son çıkışı net"},
+  {no:2, ad:"Anadolu Yıldızı",yas:5, jokey:"H. Karataş", antrenor:"S. Demir",   kilo:60, form:"2-1-4-1-6", oran:4.8,  not:"Ağır zeminde iyi, uzun mesafeci"},
+  {no:3, ad:"Gece Fırtınası", yas:3, jokey:"E. Yılmaz",  antrenor:"T. Aksoy",   kilo:54, form:"5-2-1-3-2", oran:6.2,  not:"Genç, hızlı tempoda arkadan geliyor"},
+  {no:4, ad:"Mavi Şimşek",    yas:6, jokey:"R. Doğan",   antrenor:"B. Ünal",    kilo:61, form:"4-6-3-2-7", oran:12.0, not:"Yaşlı, son 2 koşuda düşüşte"},
+  {no:5, ad:"Kayra Han",      yas:4, jokey:"O. Şahin",   antrenor:"M. Kurtel",  kilo:57, form:"3-1-1-2-4", oran:5.5,  not:"Önde gitmeyi sever, 1600'de istikrarlı"},
+  {no:6, ad:"Ege Rüyası",     yas:5, jokey:"K. Aydın",   antrenor:"N. Polat",   kilo:56, form:"7-5-8-4-3", oran:21.0, not:"Form yükselişte ama sınıf düşük"},
+  {no:7, ad:"Toros Kartalı",  yas:4, jokey:"A. Çelik",   antrenor:"S. Demir",   kilo:59, form:"1-1-6-2-3", oran:4.1,  not:"Çimde güçlü, kumda sorgulanır"},
+  {no:8, ad:"Beyaz Zafer",    yas:3, jokey:"Y. Erdem",   antrenor:"T. Aksoy",   kilo:53, form:"6-4-2-1-1", oran:8.7,  not:"Son 2 galibiyet, kilo avantajı"}
+];
+
+/* ============================================================
+   3. YARDIMCILAR
+   ============================================================ */
+const $  = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const clamp = (v,a,b) => Math.max(a, Math.min(b, v));
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const slotColor = n => getComputedStyle(document.documentElement).getPropertyValue("--s"+n).trim() || "#338ced";
+
+function store(k, v){
+  try{ if(v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); }catch(e){ return null; }
+}
+function storeDel(k){ try{ localStorage.removeItem(k); }catch(e){} }
+
+function log(msg, kind="sys"){
+  const el = $("#log");
+  const t = new Date().toLocaleTimeString("tr-TR", {hour12:false});
+  const mark = {sys:"·", run:"▶", ok:"✓", err:"✕"}[kind] || "·";
+  const d = document.createElement("div");
+  d.innerHTML = `<span class="ts">${t}</span><span class="i-${kind}">${mark}</span><span>${esc(msg)}</span>`;
+  el.appendChild(d);
+  el.scrollTop = el.scrollHeight;
+  while(el.children.length > 300) el.removeChild(el.firstChild);
+}
+
+/* ---- tooltip ---- */
+const tip = $("#tip");
+function showTip(e, title, desc){
+  tip.innerHTML = `<div class="tt">${esc(title)}</div>${desc ? `<div class="td">${esc(desc)}</div>` : ""}`;
+  tip.classList.add("on");
+  const r = tip.getBoundingClientRect();
+  let x = e.clientX + 14, y = e.clientY + 14;
+  if(x + r.width  > innerWidth  - 8) x = e.clientX - r.width  - 12;
+  if(y + r.height > innerHeight - 8) y = e.clientY - r.height - 12;
+  tip.style.left = x + "px"; tip.style.top = y + "px";
+}
+const hideTip = () => tip.classList.remove("on");
+
+/* ============================================================
+   4. ATLAR TABLOSU
+   ============================================================ */
+function addHorse(h){
+  const horse = Object.assign({no:nextNo++, ad:"", yas:4, jokey:"", antrenor:"", kilo:56, form:"", oran:"", not:""}, h || {});
+  if(h && h.no != null){ horse.no = h.no; nextNo = Math.max(nextNo, h.no + 1); }
+  state.horses.push(horse);
+  renderHorses();
+}
+function renderHorses(){
+  const tb = $("#horseBody");
+  tb.innerHTML = "";
+  state.horses.forEach((h, i) => {
+    const tr = document.createElement("tr");
+    const col = slotColor((i % 8) + 1);
+    tr.innerHTML = `
+      <td class="no"><div class="pxh">${horsePix(col)}<b>${esc(h.no)}</b></div></td>
+      <td><input data-i="${i}" data-k="ad"       value="${esc(h.ad)}"       style="min-width:130px"></td>
+      <td><input data-i="${i}" data-k="yas"      value="${esc(h.yas)}"      style="width:46px"></td>
+      <td><input data-i="${i}" data-k="jokey"    value="${esc(h.jokey)}"    style="min-width:96px"></td>
+      <td><input data-i="${i}" data-k="antrenor" value="${esc(h.antrenor)}" style="min-width:96px"></td>
+      <td><input data-i="${i}" data-k="kilo"     value="${esc(h.kilo)}"     style="width:52px"></td>
+      <td><input data-i="${i}" data-k="form"     value="${esc(h.form)}"     style="width:90px;font-family:var(--mono)"></td>
+      <td><input data-i="${i}" data-k="oran"     value="${esc(h.oran)}"     style="width:60px"></td>
+      <td><input data-i="${i}" data-k="not"      value="${esc(h.not)}"      style="min-width:170px"></td>
+      <td><button class="sm ghost danger" data-del="${i}" title="Sil">✕</button></td>`;
+    tb.appendChild(tr);
+  });
+  $("#horseCount").textContent = state.horses.length;
+  $("#inputMeta").textContent = state.horses.length + " at";
+}
+$("#horseBody").addEventListener("input", e => {
+  const t = e.target;
+  if(t.dataset.k == null) return;
+  const h = state.horses[+t.dataset.i];
+  const k = t.dataset.k;
+  h[k] = ["yas","kilo"].includes(k) ? (parseFloat(t.value) || 0)
+       : k === "oran" ? t.value.replace(",", ".")
+       : t.value;
+});
+$("#horseBody").addEventListener("click", e => {
+  const b = e.target.closest("[data-del]");
+  if(!b) return;
+  state.horses.splice(+b.dataset.del, 1);
+  renderHorses();
+});
+$("#addHorse").onclick = () => addHorse();
+$("#sample").onclick = () => { state.horses = []; nextNo = 1; SAMPLE.forEach(addHorse); log("Örnek yarış yüklendi (8 at)."); };
+
+/* ---- import / export ---- */
+function raceMeta(){
+  return {
+    track:$("#track").value, raceNo:$("#raceNo").value, dist:$("#dist").value,
+    surface:$("#surface").value, going:$("#going").value,
+    weather:$("#weather").value, conds:$("#conds").value
+  };
+}
+$("#exportJson").onclick = async () => {
+  const json = JSON.stringify({race:raceMeta(), horses:state.horses}, null, 2);
+  const name = "yaris-" + ($("#track").value || "veri").toLowerCase().replace(/\s+/g,"-") + ".json";
+  // Yayımlanmış sayfada indirme, downloads yeteneği üzerinden yapılır.
+  try{
+    const dl = (window.claude && window.claude.use)
+      ? await Promise.race([window.claude.use("downloads"), new Promise(r => setTimeout(() => r(null), 8000))])
+      : null;
+    if(dl){ await dl.save({filename:name, data:json}); log("JSON indirildi: " + name, "ok"); return; }
+  }catch(err){ log("İndirme tamamlanmadı: " + err.message, "err"); return; }
+  // Yerel dosya olarak açıldığında klasik yol
+  const blob = new Blob([json], {type:"application/json"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = name; a.click();
+  URL.revokeObjectURL(a.href);
+};
+$("#importBtn").onclick = () => $("#importFile").click();
+$("#importFile").onchange = async e => {
+  const f = e.target.files[0]; if(!f) return;
+  try{
+    const d = JSON.parse(await f.text());
+    if(d.race){ for(const k in d.race){ const el = $("#"+k); if(el) el.value = d.race[k]; } }
+    if(Array.isArray(d.horses)){ state.horses = []; nextNo = 1; d.horses.forEach(addHorse); }
+    log("JSON yüklendi: " + f.name, "ok");
+  }catch(err){ log("JSON okunamadı: " + err.message, "err"); }
+  e.target.value = "";
+};
+
+/* ============================================================
+   5. AJAN DÜĞÜMLERİ & KARTLARI
+   ============================================================ */
+const SPRITES = {"person":["....aaaa....","...aaaaaa...","...affffa...","...fefefa...","...ffffff...","....fmmf....",".....ff.....","...ssssss...","..ssssssss..","..sssssssss.","..f.ssss.f..","..f.ssss.f..","....pppp....","....pp.pp...","....pp.pp...","...kkk.kkk.."],"base":{"f":"#f0c29a","e":"#1b1b1b","m":"#a8545a","k":"#222222"},"looks":{"form":[{"a":"#5a3a22","s":"#338ced","p":"#2b3a55"},[[3,3,"#e8e8e8"],[5,3,"#e8e8e8"],[9,9,"#ffffff"],[10,9,"#ffffff"],[9,10,"#ffffff"],[10,10,"#338ced"],[9,11,"#ffffff"],[10,11,"#ffffff"]]],"track":[{"a":"#e3b21c","s":"#00a888","p":"#4a3b2a"},[[2,2,"#e3b21c"],[2,3,"#e3b21c"],[9,2,"#e3b21c"],[9,3,"#e3b21c"],[2,1,"#e3b21c"],[9,1,"#e3b21c"],[3,15,"#6b4a22"],[8,15,"#6b4a22"]]],"jockey":[{"a":"#9887ef","s":"#e24d8b","p":"#f2f2f2"},[[3,0,"#9887ef"],[8,0,"#9887ef"],[9,2,"#9887ef"],[10,2,"#9887ef"],[5,8,"#ffffff"],[6,9,"#ffffff"],[5,10,"#ffffff"]]],"pace":[{"a":"#2a1a10","s":"#d28e05","p":"#1f1f1f"},[[3,1,"#dc3c3d"],[4,1,"#dc3c3d"],[5,1,"#dc3c3d"],[6,1,"#dc3c3d"],[7,1,"#dc3c3d"],[8,1,"#dc3c3d"],[9,10,"#d0d0d0"],[10,10,"#d0d0d0"],[9,11,"#d0d0d0"],[10,11,"#222222"]]],"value":[{"a":"#777777","s":"#e76624","p":"#333a44"},[[5,7,"#ffffff"],[6,7,"#ffffff"],[5,8,"#222222"],[6,8,"#222222"],[9,10,"#fbd34d"],[10,10,"#fbd34d"],[9,11,"#fbd34d"],[10,11,"#b7860b"]]],"coord":[{"a":"#111111","s":"#2b2b35","p":"#2b2b35"},[[5,7,"#ffffff"],[6,7,"#ffffff"],[5,8,"#dc3c3d"],[6,8,"#dc3c3d"],[5,9,"#dc3c3d"],[3,3,"#111111"],[5,3,"#111111"]]],"input":[{"a":"#8a5a30","s":"#6b8f3a","p":"#2d4a7a"},[[9,8,"#e8d8a8"],[10,8,"#e8d8a8"],[9,9,"#e8d8a8"],[10,9,"#8a7a50"],[9,10,"#e8d8a8"],[10,10,"#8a7a50"]]]},"horse":["............................","............cc..............","...........cccc.............","...........cff..............","..........ssssf.......d.d...",".........sssss.f.....dhhh...",".........wwsssf.....dhhehh..",".........wwww......ddhhhhhh.","..ddd..hhrrwwhhhhhddhhh.hhh.",".ddddhhhhrrrrhhhhhhhhh......","dd..hhhhhrrrrhhhhhhhh.......","d...hhhhhhhhhhhhhhhh........","...hhhhhh.......hhhhh.......","..hhd.dhh.......dd..hhh.....",".hh....hh......dd.....hh....","kk.....kk.....kk.......kk..."]};
+function pixSvg(cells, w, h, size){
+  return `<svg class="px" width="${Math.round(size * w / h)}" height="${size}" viewBox="0 0 ${w} ${h}" aria-hidden="true">${cells.map(c => `<rect x="${c[0]}" y="${c[1]}" width="1" height="1" fill="${c[2]}"/>`).join("")}</svg>`;
+}
+function gridCells(grid, pal){
+  const out = [];
+  grid.forEach((row, y) => [...row].forEach((ch, x) => { if(ch !== "." && pal[ch]) out.push([x, y, pal[ch]]); }));
+  return out;
+}
+function pix(id, size = 30){
+  const [pal, extra] = SPRITES.looks[id] || SPRITES.looks.input;
+  return pixSvg(gridCells(SPRITES.person, {...SPRITES.base, ...pal}).concat(extra), 12, 16, size);
+}
+function horsePix(silk, size = 18){
+  return pixSvg(gridCells(SPRITES.horse, {h:"#9a6433", d:"#4a2a14", k:"#222222", e:"#000000", s:silk, c:silk, f:"#f0c29a", w:"#ffffff", r:"#ffffff"}), 28, 16, size);
+}
+
+function activeAgents(){ return AGENTS.filter(a => $("#tg-"+a.id)?.checked); }
+
+function buildAgentUI(){
+  $("#agentToggles").innerHTML = AGENTS.map(a => `
+    <label class="chk"><input type="checkbox" id="tg-${a.id}" checked>
+      ${pix(a.id, 22)} ${esc(a.name)}</label>`).join("");
+
+  $("#agentNodes").innerHTML = AGENTS.map(a => `
+    <div class="node" id="n-${a.id}" data-state="idle">
+      <div class="ic">${pix(a.id, 32)}</div>
+      <div style="min-width:0">
+        <div class="nm">${esc(a.name)}</div>
+        <div class="st" id="st-${a.id}">bekliyor</div>
+      </div>
+      <div class="dot"></div>
+    </div>`).join("");
+
+  AGENTS.forEach(a => {
+    $("#tg-"+a.id).onchange = () => {
+      setNode(a.id, $("#tg-"+a.id).checked ? "idle" : "off", $("#tg-"+a.id).checked ? "bekliyor" : "devre dışı");
+      drawWires();
+    };
+  });
+  renderAgentCards();
+}
+
+function setNode(id, st, text){
+  const n = $("#n-" + id); if(!n) return;
+  n.dataset.state = st;
+  const s = n.querySelector(".st");
+  if(s && text != null) s.textContent = text;
+}
+
+function renderAgentCards(){
+  const wrap = $("#agentCards");
+  const act = activeAgents();
+  if(!act.length){ wrap.innerHTML = `<div class="empty-state">Hiç ajan seçili değil.</div>`; return; }
+  wrap.innerHTML = act.map(a => {
+    const r = state.results[a.id];
+    const col = slotColor(a.slot);
+    const live = state.live[a.id] || [];
+    const flowHtml = live.length ? `<ul class="steps">${live.map((l, k) =>
+      `<li${(!r && k === live.length - 1) ? ' class="cur"' : ""}><span class="ts">${(l.t / 1000).toFixed(1)} sn</span>${esc(l.msg)}</li>`).join("")}</ul>` : "";
+    let body;
+    if(!r){
+      body = live.length
+        ? `<div class="lbl">Şu an yaptığı</div>${flowHtml}`
+        : `<div class="sum" style="color:var(--ink-2)">Henüz çalışmadı. Odak: ${esc(a.focus)}</div>`;
+    }else if(r.error){
+      body = `<div class="sum" style="color:var(--crit)">Hata: ${esc(r.error)}</div>${flowHtml}`;
+    }else{
+      const ranked = Object.entries(r.scores).sort((x,y) => y[1].score - x[1].score);
+      const nameOf = no => { const h = state.horses.find(h => String(h.no) === String(no)); return h ? h.ad : "#"+no; };
+      const rows = ranked.slice(0, 8).map(([no, v]) => `<div class="r" title="${esc(v.reason || "")}">
+            <span>${esc(nameOf(no))}</span>
+            <div class="tr"><div class="fl" style="width:${clamp(v.score,0,100)}%;background:${col}"></div></div>
+            <b>${Math.round(v.score)}</b></div>`).join("");
+      const used = (r.used && r.used.length) ? `<div class="lbl">Baktığı veriler</div><div class="chips">${r.used.map(u => `<span>${esc(u)}</span>`).join("")}</div>` : "";
+      const steps = (r.steps && r.steps.length) ? `<div class="lbl">Ne yaptı</div><ol class="steps">${r.steps.map(x => `<li>${esc(String(x).replace(/^\d+[.)]\s*/, ""))}</li>`).join("")}</ol>` : "";
+      const why = `<details open><summary>Neden bu puanlar? (${ranked.length} at)</summary><div class="why">${ranked.map(([no, v]) =>
+        `<div class="w"><b>${esc(nameOf(no))}</b> · ${Math.round(v.score)}${v.conf != null ? ` <span style="color:var(--ink-2)">(güven ${v.conf})</span>` : ""} — ${esc(v.reason || "gerekçe yok")}</div>`).join("")}</div></details>`;
+      const fromPrev = (r.fromPrev && r.fromPrev.length) ? `<div class="lbl">Önceki ajanlardan aldığı veri</div><ul class="steps" style="list-style:disc;padding-left:18px">${r.fromPrev.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
+      const read = r.read ? `<div class="lbl">Koşu okuması</div><div class="sum">${esc(r.read)}</div>` : "";
+      body = `${used}${steps}${fromPrev}${read}<div class="lbl">Sonuç</div><div class="sum">${esc(r.summary || "")}</div>
+        <div class="mini">${rows}</div>
+        ${(r.risks && r.risks.length) ? `<div class="risk">⚠ ${esc(r.risks.join(" · "))}</div>` : ""}
+        ${why}
+        <details><summary>Çalışma akışı</summary>${flowHtml}</details>`;
+    }
+    const det = ($("#showPrompt").checked && r && (r.prompt || r.raw)) ? `
+      <details><summary>Gönderilen prompt &amp; ham çıktı</summary>
+        <pre>${esc((r.prompt ? "— SİSTEM —\n" + a.sys + "\n\n— PROMPT —\n" + r.prompt : "") + (r.raw ? "\n\n— YANIT —\n" + r.raw : ""))}</pre>
+      </details>` : "";
+    return `<div class="ac">
+      <header>
+        <span class="ic">${pix(a.id, 36)}</span>
+        <div style="min-width:0"><div class="t">${esc(a.name)}</div>
+        <div class="m">${r ? (r.error ? "hata" : (r.ms || 0) + " ms · " + (r.tokens || 0) + " tok") : (live.length ? "çalışıyor…" : "beklemede")} · prompt ${isCustom(a) ? "özel" : PROMPT_VERSION}</div></div>
+      </header>${body}${det}</div>`;
+  }).join("");
+}
+
+/* ============================================================
+   6. KABLOLAR (SVG akış çizgileri)
+   ============================================================ */
+function drawWires(){
+  const svg = $("#wires"), pipe = svg.parentElement;
+  const pr = pipe.getBoundingClientRect();
+  if(pr.width < 10 || getComputedStyle(svg).display === "none"){ svg.innerHTML = ""; return; }
+  svg.setAttribute("viewBox", `0 0 ${pr.width} ${pr.height}`);
+  const box = el => { const r = el.getBoundingClientRect();
+    return {x:r.left - pr.left, y:r.top - pr.top, w:r.width, h:r.height}; };
+  const inp = box($("#n-input")), co = box($("#n-coord")), out = box($("#n-out"));
+  let d = "";
+  const curve = (x1,y1,x2,y2,cls) => {
+    const mx = (x1 + x2) / 2;
+    d += `<path class="${cls}" d="M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}"/>`;
+  };
+  activeAgents().forEach(a => {
+    const n = $("#n-" + a.id); if(!n) return;
+    const b = box(n);
+    const st = n.dataset.state;
+    const cls = st === "run" ? "on" : (st === "ok" ? "done" : "");
+    curve(inp.x + inp.w, inp.y + inp.h/2, b.x, b.y + b.h/2, cls);
+    curve(b.x + b.w, b.y + b.h/2, co.x, co.y + co.h/2, cls);
+  });
+  const cs = $("#n-coord").dataset.state;
+  curve(co.x + co.w, co.y + co.h/2, out.x, out.y + out.h/2,
+        cs === "run" ? "on" : (cs === "ok" ? "done" : ""));
+  svg.innerHTML = d;
+}
+addEventListener("resize", drawWires);
+
+/* ============================================================
+   7. GEMINI ÇAĞRISI
+   ============================================================ */
+const API = "https://generativelanguage.googleapis.com/v1beta";
+
+async function callGemini(sys, prompt, opts = {}){
+  const key = $("#apiKey").value.trim();
+  if(!key) throw new Error("API anahtarı boş.");
+  const model = $("#model").value.trim();
+  const body = {
+    contents:[{role:"user", parts:[{text:prompt}]}],
+    systemInstruction:{parts:[{text:sys}]},
+    generationConfig:{responseMimeType:"application/json", temperature:parseFloat($("#temp").value)}
+  };
+  // Bazı yeni modeller temperature / responseMimeType kabul etmez → kademeli geri çekilme.
+  const variants = [
+    body,
+    (() => { const b = structuredClone(body); delete b.generationConfig.temperature; return b; })(),
+    (() => { const b = structuredClone(body); delete b.generationConfig; return b; })()
+  ];
+  let lastErr;
+  for(const v of variants){
+    const res = await fetch(`${API}/models/${encodeURIComponent(model)}:generateContent`, {
+      method:"POST",
+      headers:{"Content-Type":"application/json", "x-goog-api-key":key},
+      body: JSON.stringify(v),
+      signal: opts.signal
+    });
+    if(res.ok){
+      const j = await res.json();
+      const text = (j.candidates?.[0]?.content?.parts || []).map(p => p.text || "").join("");
+      if(!text) throw new Error("Model boş yanıt döndü (" + (j.candidates?.[0]?.finishReason || "?") + ").");
+      return {text, tokens: j.usageMetadata?.totalTokenCount || 0};
+    }
+    let msg = res.status + " " + res.statusText;
+    try{ const e = await res.json(); msg = e.error?.message || msg; }catch(_){}
+    lastErr = new Error(msg);
+    if(!/temperature|responseMimeType|generationConfig|response_mime_type|top_p|top_k/i.test(msg)) break;
+    log("Parametre reddedildi, sadeleştirilerek tekrar deneniyor…");
+  }
+  throw lastErr;
+}
+
+/* JSON'u ham metinden güvenle çıkar */
+function extractJson(t){
+  if(!t) return null;
+  let s = t.trim().replace(/^```(?:json)?/i, "").replace(/```$/,"").trim();
+  try{ return JSON.parse(s); }catch(_){}
+  const a = s.indexOf("{"), b = s.lastIndexOf("}");
+  if(a > -1 && b > a){ try{ return JSON.parse(s.slice(a, b+1)); }catch(_){} }
+  return null;
+}
+
+/* ============================================================
+   8. PROMPT KURGUSU
+   ============================================================ */
+const ORDER = ["form", "track", "pace", "jockey", "value"];   // sıralı mod çalışma sırası
+const depth = () => (($("#depthSeg [aria-pressed='true']") || {}).dataset || {}).v || "std";
+
+function horseBlock(deep){
+  return state.horses.map(h =>
+    `${h.no}. ${h.ad} | ${h.yas} yaş | jokey: ${h.jokey || "?"} | antrenör: ${h.antrenor || "?"}`
+    + ` | kilo: ${h.kilo} | son 5: ${h.form || "?"} | ganyan: ${h.oran || "?"}`
+    + (deep && (h.baba || h.orijin) ? ` | orijin: ${h.orijin || (h.baba + " × " + h.anne)}` : "")
+    + (deep && h.sahip ? ` | sahip: ${h.sahip}` : "")
+    + (h.not ? ` | not: ${h.not}` : "")
+    + taramaLine(h, deep)
+  ).join("\n");
+}
+function priorBlock(prior, deep){
+  return prior.map(r => {
+    const a = AGENTS.find(x => x.id === r.id);
+    const sc = Object.entries(r.scores).sort((x, y) => y[1].score - x[1].score).map(([no, v]) => {
+      const h = state.horses.find(h => String(h.no) === String(no));
+      const why = deep ? (v.reason || "") : String(v.reason || "").slice(0, 110);
+      return `  ${no} ${h ? h.ad : ""}: ${Math.round(v.score)}${v.conf != null ? ` (güven ${v.conf})` : ""} — ${why}`;
+    }).join("\n");
+    return `### ${a.name}\nÖzet: ${r.summary}\n${deep && r.used && r.used.length ? "Baktığı veriler: " + r.used.join(", ") + "\n" : ""}${deep && r.read ? "Koşu okuması: " + r.read + "\n" : ""}Puanlar:\n${sc}\nRiskler: ${(r.risks || []).join("; ") || "—"}`;
+  }).join("\n\n");
+}
+function racePrompt(a, prior = [], chain = false){
+  const m = raceMeta(), deep = depth() === "deep";
+  const mode = chain
+    ? (prior.length ? `ZİNCİRLEME (sıra ${prior.length + 1}; önceki raporlar: ${prior.map(r => AGENTS.find(x => x.id === r.id).name).join(", ")})` : "ZİNCİRLEME (ilk ajan; önceki rapor yok)")
+    : "BAĞIMSIZ";
+  const atFields = `"no": 1, "puan": 85${deep ? ', "guven": 70' : ""}, "gerekce": "${deep ? "2-3 cümle: veri → hesap → sonuç" : "tek cümle, somut"}"`;
+  const schema = `{
+  "baktigim_veriler": ["alan adı", "alan adı"],
+  "adimlar": ["1. ne yaptım", "2. ..."],${chain ? '\n  "onceki_kullanim": ["<Ajan adı>: <at/bulgu> → <puana etkisi>"],' : ""}
+  "ozet": "${deep ? "3-5" : "2-3"} cümlelik alan değerlendirmen",${deep ? '\n  "kosu_okumasi": "4-6 cümle: alanından yarışın yorumu ve en kritik belirsizlik",' : ""}
+  "atlar": [{${atFields}}],
+  "riskler": ["${deep ? "3-5 madde, her biri somut" : "bu analizin en zayıf varsayımı"}"]
+}`;
+  return `YARIŞ
+Hipodrom: ${m.track} · ${m.raceNo}. koşu
+Mesafe: ${m.dist} m · Pist: ${m.surface} · Zemin: ${m.going}
+Hava: ${m.weather}
+Şartlar: ${m.conds}
+
+ÇALIŞMA MODU: ${mode}
+ANALİZ DERİNLİĞİ: ${deep ? "DERİN" : "STANDART"}
+
+ATLAR
+${horseBlock(deep)}
+${prior.length ? `\nÖNCEKİ UZMANLARIN RAPORLARI\n${priorBlock(prior, deep)}\n` : ""}
+GÖREVİN
+Kendi uzmanlık alanından (${a.focus}) bu yarışı değerlendir. Alanın dışına çıkma.
+Her ata 0–100 arası bir puan ver (100 = alanın açısından en güçlü aday).
+Puanları birbirinden ayırt et; hepsine benzer puan verme.${prior.length ? "\nÖnceki raporları sistem promptundaki ZİNCİRLEME kurallarına göre kullan ve kullandıklarını \"onceki_kullanim\" alanına yaz." : ""}
+
+"baktigim_veriler": yalnızca gerçekten kullandığın veri alanlarını yaz (örn. "son 5 derece", "KGS", "ganyan oranı").
+"adimlar": analizi hangi sırayla yaptığını ${deep ? "5-8" : "3-5"} kısa madde olarak yaz.
+
+SADECE şu JSON şemasıyla yanıt ver, başka hiçbir metin yazma:
+${schema}`;
+}
+function coordPrompt(reports, chain = false){
+  const m = raceMeta(), deep = depth() === "deep";
+  const blocks = reports.map(r => {
+    const a = AGENTS.find(x => x.id === r.id);
+    const sc = Object.entries(r.scores).map(([no, v]) => {
+      const h = state.horses.find(h => String(h.no) === String(no));
+      return `  ${no} ${h ? h.ad : ""}: ${Math.round(v.score)}${deep && v.conf != null ? ` (güven ${v.conf})` : ""} — ${v.reason || ""}`;
+    }).join("\n");
+    return `### ${a.name} (${a.focus})\nÖzet: ${r.summary}\n${deep && r.read ? "Koşu okuması: " + r.read + "\n" : ""}${deep && r.used && r.used.length ? "Baktığı veriler: " + r.used.join(", ") + "\n" : ""}${chain && r.fromPrev && r.fromPrev.length ? "Önceki ajanlardan kullandığı: " + r.fromPrev.join(" | ") + "\n" : ""}Puanlar:\n${sc}\nRiskler: ${(r.risks || []).join("; ") || "—"}`;
+  }).join("\n\n");
+
+  return `${m.track} ${m.raceNo}. koşu · ${m.dist} m · ${m.surface} · zemin ${m.going}
+
+ÇALIŞMA MODU: ${chain ? "ZİNCİRLEME (sonraki ajanlar öncekilerin raporunu gördü: " + reports.map(r => AGENTS.find(x => x.id === r.id).name).join(" → ") + ")" : "BAĞIMSIZ (ajanlar birbirinin raporunu görmedi)"}
+ANALİZ DERİNLİĞİ: ${deep ? "DERİN" : "STANDART"}
+
+ATLAR
+${horseBlock(deep)}
+
+UZMAN RAPORLARI
+${blocks}
+
+GÖREVİN
+Raporları tart ve tek bir nihai karara bağla. Ajanların çeliştiği yerleri açıkça adlandır.
+Kazanma olasılıklarının toplamı tam 100 olmalı. En fazla ${state.horses.length} at sırala.
+
+SADECE şu JSON şemasıyla yanıt ver:
+{
+  "siralama": [{"no": 1, "olasilik": 28, "gerekce": "${deep ? "2 cümle sentez" : "tek cümle sentez"}"}],
+  "tempo_senaryosu": "yarışın nasıl koşulacağına dair ${deep ? "2-3" : "1-2"} cümle",
+  "catismalar": ["hangi ajan hangi ajanla neyde çelişti"],
+  "surpriz": {"no": 6, "neden": "neden sürpriz yapabilir"},${deep ? '\n  "alternatif_senaryolar": [{"ad": "hızlı tempo", "kosul": "3+ öncü sert giderse", "kazanan_no": 4, "neden": "kısa gerekçe"}],' : ""}
+  "guven": "dusuk | orta | yuksek",
+  "uyari": "bu tahminin en büyük belirsizliği"
+}`;
+}
+
+/* ============================================================
+   9. DEMO MOTORU (anahtarsız simülasyon)
+   ============================================================ */
+function formScore(h){
+  const ps = String(h.form || "").split(/[-,\s]+/).map(Number).filter(n => n > 0);
+  if(!ps.length) return 50;
+  // en yeni yarış en ağırlıklı
+  let w = 0, tot = 0;
+  ps.forEach((p, i) => { const k = 1 / (i + 1); w += k * clamp(105 - p * 14, 10, 100); tot += k; });
+  return w / tot;
+}
+function oddsScore(h){
+  const o = parseFloat(h.oran);
+  if(!o || o <= 1) return 50;
+  return clamp((1/o) * 190, 5, 98);
+}
+function hash(s){ let x = 2166136261; for(const c of String(s)) { x ^= c.charCodeAt(0); x = Math.imul(x, 16777619); } return (x >>> 0) / 4294967295; }
+
+function demoAgent(a, prior = []){
+  const m = raceMeta();
+  const scores = {};
+  const deepMode = depth() === "deep";
+  const pm = {};
+  if(prior.length) state.horses.forEach(h => { pm[h.no] = prior.reduce((t, r) => t + (r.scores[h.no] ? r.scores[h.no].score : 50), 0) / prior.length; });
+  state.horses.forEach(h => {
+    const f = formScore(h), o = oddsScore(h);
+    const seed = hash(a.id + "|" + h.no + "|" + h.ad);
+    let s, why;
+    switch(a.id){
+      case "form":
+        const kg = +((h.not || "").match(/KGS (\d+)/) || [])[1];
+        const kadj = !kg ? 0 : kg < 10 ? -4 : kg <= 35 ? 4 : kg > 60 ? -6 : 0;
+        const kTxt = !kg ? "" : kg < 10 ? ` · ${kg} gün dinlenme: yorgunluk riski` : kg <= 35 ? ` · ${kg} gün ara: ideal` : kg > 60 ? ` · ${kg} gün ara: uzun, kondisyon belirsiz` : ` · ${kg} gün ara`;
+        s = f * 0.85 + 15 * seed + kadj;
+        why = h.form
+          ? `Son 5 (${h.form}) ağırlıklı ortalaması ${Math.round(f)}; ${f > 70 ? "form yükselişte" : f > 50 ? "istikrarlı" : "form zayıf"}${kTxt}.`
+          : "Form verisi yok (ilk çıkış) — puan nötr tutuldu.";
+        break;
+      case "track": {
+        const far = Math.abs(+m.dist - 1600) / 1600;
+        const soft = /ağır|yumuşak/i.test(m.going) ? 1 : 0;
+        s = f * 0.45 + 55 * seed + (soft ? (h.kilo > 58 ? -8 : 6) : 0) - far * 12;
+        why = `${m.surface}/${m.going} zeminde ${seed > .55 ? "uyumlu" : "sorgulanır"}; ${m.dist} m mesafesi ${far < .2 ? "ideal" : "sınırda"}.`;
+        break;
+      }
+      case "jockey":
+        s = 40 + 50 * hash(a.id + h.jokey) + (60 - h.kilo) * 1.6 + f * 0.12;
+        why = `${h.jokey || "jokey"} son dönemde ${hash(h.jokey) > .5 ? "formda" : "dalgalı"}; ${h.kilo} kg ${h.kilo > 58 ? "dezavantaj" : "avantaj"}.`;
+        break;
+      case "pace": {
+        const front = /önde|öncü/i.test(h.not || "");
+        const back  = /arkadan|geriden/i.test(h.not || "");
+        const fast  = state.horses.filter(x => /önde|öncü/i.test(x.not || "")).length >= 2;
+        s = 45 + 45 * seed + (fast ? (back ? 16 : front ? -12 : 2) : (front ? 14 : back ? -8 : 0));
+        why = fast ? `Tempo hızlı kurgulanıyor; ${back ? "arkadan gelişi avantaj" : front ? "öncülük riskli" : "orta mevziden iyi"}.`
+                   : `Tempo yavaş kalabilir; ${front ? "öncülük büyük avantaj" : "finişte alan dar"}.`;
+        break;
+      }
+      case "value": {
+        const impl = parseFloat(h.oran) ? 100 / parseFloat(h.oran) : 10;
+        const real = (f * 0.6 + 40 * seed) / 3.2;
+        s = clamp(50 + (real - impl) * 5.5, 5, 97);
+        why = `Oran %${impl.toFixed(1)} ima ediyor, gerçek şans ~%${real.toFixed(1)} → ${real > impl ? "değerli" : "pahalı"}.`;
+        break;
+      }
+      default: s = 50 + 40 * seed; why = "—";
+    }
+    const pf = profile(h);
+    if(pf && a.id !== "pace"){
+      const adj = a.id === "jockey" ? (pf.jockey && pf.jockey.n >= 5 ? (pf.jockey.w / pf.jockey.n - 0.11) * 40 : 0)
+        : a.id === "track" ? (pf.near ? (4.5 - pf.nearAvg) * 2.5 : 0)
+        : (pf.top3 / pf.n - 0.33) * (pf.n >= 3 ? 16 : 8);
+      s += clamp(adj, -10, 10);
+      why += ` · tarama: ${pf.n} koşu, ${pf.wins} gal.`;
+    }
+    if(prior.length && a.id !== "form"){
+      s = 0.85 * s + 0.15 * pm[h.no];
+      why += ` (önceki ajanların ort. ${Math.round(pm[h.no])})`;
+    }
+    scores[h.no] = {score: clamp(s, 3, 99), reason: why};
+    if(deepMode){
+      const kg = /KGS \d+/.test(h.not || ""), hp = /HP \d+/.test(h.not || "");
+      scores[h.no].conf = clamp(35 + (h.form ? 25 : 0) + (kg ? 8 : 0) + (hp ? 6 : 0) + (h.oran ? 8 : 0) + (prior.length ? 5 : 0), 10, 95);
+    }
+  });
+  const best = Object.entries(scores).sort((x,y) => y[1].score - x[1].score)[0];
+  const bh = state.horses.find(h => String(h.no) === String(best[0]));
+  const summaries = {
+    form:   `Form tablosunda ${bh?.ad} açık ara önde. Son çıkışların ağırlıklandırılması, eski galibiyetlere dayanan atları geriye itiyor.`,
+    track:  `${m.surface} pist ve ${m.going.toLowerCase()} zemin, ${m.dist} m için ${bh?.ad} lehine. Ağır zeminde yüksek kilo taşıyanları eledim.`,
+    jockey: `Jokey-at kombinasyonlarında ${bh?.ad} en güçlü eşleşme. Kilo farkı tabloyu belirgin biçimde değiştiriyor.`,
+    pace:   `Kurgulanan tempo senaryosunda ${bh?.ad} doğru mevzide. Öncü sayısı temponun sertliğini belirleyen ana değişken.`,
+    value:  `Piyasa favoriyi fazla fiyatlamış görünüyor; ${bh?.ad} oranına göre en iyi değeri sunuyor.`
+  };
+  const risks = {
+    form:   ["Form puanı, rakip kalitesini ve sınıf farkını hesaba katmıyor."],
+    track:  ["Atların zemin geçmişi veride yok; tercihler nottan çıkarıldı."],
+    jockey: ["Jokey form verisi gerçek istatistik değil, nitel değerlendirme."],
+    pace:   ["Tempo kurgusu tek senaryoya dayanıyor; çıkış sonrası değişebilir."],
+    value:  ["Oranlar koşu saatine kadar kayar; açılış oranıyla hesap yanıltır."]
+  };
+  const USED = {
+    form:   ["son 5 derece", "KGS (dinlenme)", "yaş"],
+    track:  ["pist", "zemin", "mesafe", "kilo"],
+    jockey: ["jokey", "antrenör", "kilo"],
+    pace:   ["koşu tarzı notu", "öncü sayısı"],
+    value:  ["ganyan oranı", "son 5 derece"]
+  };
+  const METHOD = {
+    form:   "Son derecelere 1/sıra ağırlığı verip (en yeni en ağırlıklı) puan hesapladım; KGS'ye göre küçük düzeltme yaptım.",
+    track:  `${m.dist} m mesafesinin 1600 m'ye sapmasını ve ${m.going} zeminde taşınan kiloyu hesapladım.`,
+    jockey: "Jokey formu ve taşınan kiloyu (60 kg referans) birleştirdim.",
+    pace:   `Öncü olarak işaretlenen at sayısına göre tempoyu ${state.horses.filter(x => /önde|öncü/i.test(x.not || "")).length >= 2 ? "hızlı" : "yavaş"} kurguladım; koşu tarzı avantajını puana yansıttım.`,
+    value:  "Ganyan oranından ima edilen olasılığı, tahmini gerçek şansla karşılaştırdım."
+  };
+  const ranked = Object.entries(scores).sort((x, y) => y[1].score - x[1].score);
+  const nm = no => state.horses.find(h => String(h.no) === String(no))?.ad || "#" + no;
+  const steps = [
+    `${state.horses.length} at okundu; alanlar: ${(USED[a.id] || []).join(", ")}.`,
+    METHOD[a.id] || "Puanlar hesaplandı.",
+    `En yüksek: ${nm(ranked[0][0])} (${Math.round(ranked[0][1].score)}) · en düşük: ${nm(ranked[ranked.length - 1][0])} (${Math.round(ranked[ranked.length - 1][1].score)}).`
+  ];
+  const fromPrev = prior.map(r => {
+    const pa = AGENTS.find(x => x.id === r.id);
+    const top = Object.entries(r.scores).sort((x, y) => y[1].score - x[1].score)[0];
+    return `${pa.name}: en yüksek ${nm(top[0])} (${Math.round(top[1].score)}) → ${a.name} puanlarına %15 ağırlıkla yansıtıldı`;
+  });
+  const out = {summary: summaries[a.id] || "", scores, risks: risks[a.id] || [], used: USED[a.id] || [], steps, raw: "(demo modu — model çağrılmadı)"};
+  if(prior.length) out.fromPrev = fromPrev;
+  if(deepMode) out.read = `${a.name} derin okuması (demo): ${steps[steps.length - 1]}`;
+  return out;
+}
+
+function demoCoordinator(reports){
+  const agg = {};
+  state.horses.forEach(h => {
+    const vals = reports.map(r => r.scores[h.no]?.score ?? 50);
+    const mean = vals.reduce((a,b) => a+b, 0) / (vals.length || 1);
+    const sd = Math.sqrt(vals.reduce((a,b) => a + (b-mean)**2, 0) / (vals.length || 1));
+    agg[h.no] = {mean, sd};
+  });
+  const T = 9;
+  const exps = state.horses.map(h => Math.exp(agg[h.no].mean / T));
+  const sum = exps.reduce((a,b) => a+b, 0);
+  const siralama = state.horses.map((h, i) => ({
+    no: h.no,
+    olasilik: +(exps[i] / sum * 100).toFixed(1),
+    gerekce: `Ortalama konsey puanı ${agg[h.no].mean.toFixed(1)} (sapma ${agg[h.no].sd.toFixed(1)}) — ${agg[h.no].sd > 18 ? "ajanlar bu atta ciddi biçimde ayrışıyor" : "ajanlar büyük ölçüde hemfikir"}.`
+  })).sort((a,b) => b.olasilik - a.olasilik);
+
+  const disagree = state.horses.slice().sort((a,b) => agg[b.no].sd - agg[a.no].sd)[0];
+  const sur = siralama.find(s => s.olasilik < 12 && agg[s.no].sd > 15) || siralama[siralama.length - 2] || siralama[0];
+  const maxSd = Math.max(...Object.values(agg).map(a => a.sd));
+  return {
+    siralama,
+    tempo_senaryosu: `Öncü adayları ilk 600 metreyi sert geçerse finişte arkadan gelenler avantajlı; tempo kırılırsa önde giden atı yakalamak zorlaşır.`,
+    catismalar: disagree ? [`#${disagree.no} ${disagree.ad}: form ve değer ajanları zıt yönde puanladı (sapma ${agg[disagree.no].sd.toFixed(1)}).`] : [],
+    surpriz: sur ? {no: sur.no, neden: "Düşük konsey puanına rağmen ajan sapması yüksek; doğru tempoda sürpriz yapabilir."} : null,
+    guven: maxSd > 20 ? "dusuk" : maxSd > 12 ? "orta" : "yuksek",
+    uyari: "Demo modunda bu sonuçlar yerel sezgisel formüllerle üretildi; gerçek yarış verisi veya model çıkarımı içermez."
+  };
+}
+
+/* ============================================================
+   10. NORMALİZASYON
+   ============================================================ */
+function normalizeAgent(json){
+  if(!json) return null;
+  const scores = {};
+  const list = json.atlar || json.horses || [];
+  list.forEach(r => {
+    const no = r.no ?? r.number ?? r.at;
+    if(no == null) return;
+    scores[no] = {score: clamp(parseFloat(r.puan ?? r.score ?? 50) || 0, 0, 100), reason: r.gerekce || r.reason || ""};
+    if(r.guven != null && isFinite(parseFloat(r.guven))) scores[no].conf = clamp(Math.round(parseFloat(r.guven)), 0, 100);
+  });
+  state.horses.forEach(h => { if(!(h.no in scores)) scores[h.no] = {score:50, reason:"Model bu ata puan vermedi (varsayılan 50)."}; });
+  return {summary: json.ozet || json.summary || "", scores, risks: json.riskler || json.risks || [],
+          used: json.baktigim_veriler || json.used || [], steps: json.adimlar || json.steps || [],
+          fromPrev: json.onceki_kullanim || [], read: json.kosu_okumasi || ""};
+}
+
+/* ============================================================
+   11. ORKESTRASYON
+   ============================================================ */
+let controller = null;
+
+function liveStep(id, msg){
+  (state.live[id] = state.live[id] || []).push({t: performance.now() - state.t0, msg});
+  renderAgentCards();
+}
+
+async function runAgent(a, prior = [], chain = false){
+  const t0 = performance.now();
+  setNode(a.id, "run", "çalışıyor…"); drawWires();
+  log(a.name + " çağrıldı", "run");
+  const prompt = racePrompt(a, prior, chain);
+  try{
+    let out;
+    liveStep(a.id, `Veri hazırlanıyor: ${state.horses.length} at, odak: ${a.focus}${depth() === "deep" ? " · DERİN mod (orijin/sahip dahil)" : ""}`);
+    if(chain) liveStep(a.id, prior.length ? `Önceki raporlar alındı: ${prior.map(r => AGENTS.find(x => x.id === r.id).name).join(" → ")}` : "Zincirin ilk ajanı: önceki rapor yok");
+    if($("#demoMode").checked){
+      await sleep(350 + Math.random() * 500);
+      liveStep(a.id, "Yerel sezgisel motor atları puanlıyor");
+      await sleep(350 + Math.random() * 700);
+      if(state.abort) throw new Error("iptal edildi");
+      out = demoAgent(a, prior); out.prompt = prompt; out.tokens = 0;
+    }else{
+      liveStep(a.id, `Prompt gönderiliyor (${prompt.length} karakter) → ${$("#model").value}`);
+      const res = await callGemini(a.sys, prompt, {signal: controller.signal});
+      liveStep(a.id, "Yanıt alındı, JSON çözümleniyor");
+      const norm = normalizeAgent(extractJson(res.text));
+      if(!norm) throw new Error("Yanıt JSON olarak çözümlenemedi.");
+      out = norm; out.raw = res.text; out.prompt = prompt; out.tokens = res.tokens;
+      state.tokens += res.tokens;
+    }
+    out.ms = Math.round(performance.now() - t0);
+    out.id = a.id;
+    (state.live[a.id] = state.live[a.id] || []).push({t: performance.now() - state.t0, msg: `Tamamlandı: ${Object.keys(out.scores).length} at puanlandı`});
+    state.results[a.id] = out;
+    setNode(a.id, "ok", out.ms + " ms");
+    log(`${a.name} tamamlandı · ${out.ms} ms${out.tokens ? " · " + out.tokens + " token" : ""}`, "ok");
+  }catch(err){
+    (state.live[a.id] = state.live[a.id] || []).push({t: performance.now() - state.t0, msg: "Hata: " + err.message});
+    state.results[a.id] = {id:a.id, error: err.message, prompt, ms: Math.round(performance.now() - t0), scores:{}};
+    setNode(a.id, "err", "hata");
+    log(a.name + " hatası: " + err.message, "err");
+  }
+  updateTokens(); renderAgentCards(); drawWires();
+}
+
+async function run(){
+  if(state.running) return;
+  if(!state.horses.length){ log("Önce at ekleyin veya örnek yarışı yükleyin.", "err"); return; }
+  const act = activeAgents();
+  if(!act.length){ log("En az bir ajan seçili olmalı.", "err"); return; }
+  if(!$("#demoMode").checked && !$("#apiKey").value.trim()){
+    log("API anahtarı yok — demo moduyla devam etmek için kutucuğu işaretleyin.", "err"); return;
+  }
+
+  state.running = true; state.abort = false; state.results = {}; state.live = {}; state.verdict = null; state.tokens = 0;
+  controller = new AbortController();
+  state.t0 = performance.now();
+  $("#run").disabled = true; $("#stop").disabled = false;
+  $("#resultCard").hidden = true; $("#hmCard").hidden = true;
+  $("#flowState").textContent = "· çalışıyor";
+  setNode("input", "ok", state.horses.length + " at"); setNode("coord", "idle", "bekliyor"); setNode("out", "idle", "bekliyor");
+  AGENTS.forEach(a => setNode(a.id, $("#tg-"+a.id).checked ? "idle" : "off", $("#tg-"+a.id).checked ? "sırada" : "devre dışı"));
+  renderAgentCards(); drawWires();
+  log(`Promptlar: ${PROMPT_VERSION}${act.filter(isCustom).length ? " · özel: " + act.filter(isCustom).map(a => a.name).join(", ") : " (hepsi varsayılan)"}`, "sys");
+  log(`Konsey başlatıldı · ${act.length} uzman ajan · ${$("#execSeg [aria-pressed='true']").dataset.v === "serial" ? ($("#chain").checked ? "sıralı+zincirleme" : "sıralı (bağımsız)") : "paralel"} · derinlik: ${depth() === "deep" ? "derin" : "standart"} · ${$("#demoMode").checked ? "demo" : $("#model").value}`, "run");
+
+  const serial = $("#execSeg [aria-pressed='true']").dataset.v === "serial";
+  const chain = serial && $("#chain").checked;
+  if(serial){
+    const ordered = ORDER.map(id => act.find(x => x.id === id)).filter(Boolean).concat(act.filter(x => !ORDER.includes(x.id)));
+    const prior = [];
+    for(const a of ordered){
+      if(state.abort) break;
+      await runAgent(a, chain ? prior.slice() : [], chain);
+      const r = state.results[a.id];
+      if(r && !r.error) prior.push(r);
+      await sleep(250);
+    }
+  }else{ await Promise.all(act.map(a => runAgent(a, [], false))); }
+
+  const ok = act.map(a => state.results[a.id]).filter(r => r && !r.error);
+  if(!ok.length || state.abort){
+    $("#flowState").textContent = state.abort ? "· durduruldu" : "· başarısız";
+    log(state.abort ? "Akış durduruldu." : "Hiçbir ajan sonuç üretemedi.", "err");
+    finish(); return;
+  }
+
+  /* --- koordinatör --- */
+  setNode("coord", "run", "sentezliyor…"); drawWires();
+  log("Koordinatör çağrıldı: " + ok.length + " rapor sentezleniyor", "run");
+  const ct0 = performance.now();
+  try{
+    let v;
+    if($("#demoMode").checked){
+      await sleep(900);
+      v = demoCoordinator(ok);
+    }else{
+      const res = await callGemini(COORD_SYS, coordPrompt(ok, chain), {signal: controller.signal});
+      state.tokens += res.tokens;
+      v = extractJson(res.text);
+      if(!v || !v.siralama) throw new Error("Koordinatör yanıtı çözümlenemedi.");
+      v.siralama = v.siralama.map(s => ({no:s.no, olasilik: parseFloat(s.olasilik ?? s.olasılık ?? 0) || 0, gerekce:s.gerekce || ""}))
+                             .sort((a,b) => b.olasilik - a.olasilik);
+      v._raw = res.text;
+    }
+    const tot = v.siralama.reduce((a,b) => a + b.olasilik, 0) || 1;
+    v.siralama.forEach(s => s.olasilik = +(s.olasilik / tot * 100).toFixed(1));
+    state.verdict = v;
+    setNode("coord", "ok", Math.round(performance.now() - ct0) + " ms");
+    setNode("out", "ok", "karar hazır");
+    log("Konsey kararı hazır", "ok");
+    renderVerdict(); renderHeatmap();
+  }catch(err){
+    setNode("coord", "err", "hata"); setNode("out", "err", "karar yok");
+    log("Koordinatör hatası: " + err.message, "err");
+    renderHeatmap();
+  }
+  $("#flowState").textContent = "· tamamlandı";
+  recordPred();
+  finish();
+}
+
+function finish(){
+  state.running = false;
+  $("#run").disabled = false; $("#stop").disabled = true;
+  $("#timeBadge").textContent = ((performance.now() - state.t0) / 1000).toFixed(1) + " sn";
+  updateTokens(); drawWires();
+}
+function updateTokens(){ $("#tokBadge").textContent = state.tokens.toLocaleString("tr-TR") + " token"; }
+
+$("#run").onclick = run;
+$("#stop").onclick = () => { state.abort = true; controller?.abort(); log("Durdurma istendi…", "err"); };
+$("#reset").onclick = () => {
+  state.results = {}; state.verdict = null; state.tokens = 0;
+  ["input","coord","out"].forEach(i => setNode(i, "idle", i === "input" ? state.horses.length + " at" : "bekliyor"));
+  AGENTS.forEach(a => setNode(a.id, $("#tg-"+a.id).checked ? "idle" : "off", $("#tg-"+a.id).checked ? "bekliyor" : "devre dışı"));
+  $("#resultCard").hidden = true; $("#hmCard").hidden = true;
+  $("#flowState").textContent = "· hazır"; $("#timeBadge").textContent = "—";
+  renderAgentCards(); updateTokens(); drawWires(); log("Sıfırlandı.");
+};
+
+/* ============================================================
+   12. SONUÇ GÖRSELLEŞTİRME
+   ============================================================ */
+function renderVerdict(){
+  const v = state.verdict; if(!v) return;
+  $("#resultCard").hidden = false;
+  const top = v.siralama[0];
+  const th = state.horses.find(h => String(h.no) === String(top.no));
+  const conf = {dusuk:"Düşük", orta:"Orta", yuksek:"Yüksek"}[String(v.guven || "").toLowerCase()] || (v.guven || "—");
+  const sh = v.surpriz ? state.horses.find(h => String(h.no) === String(v.surpriz.no)) : null;
+
+  $("#hero").innerHTML = `
+    <div class="lab">Konseyin ganyan adayı</div>
+    <div class="name">${esc(th ? th.ad : "#" + top.no)}</div>
+    <div class="lab">#${esc(top.no)} · ${esc(th ? th.jokey : "")}</div>
+    <div class="pct" style="margin-top:12px">%${top.olasilik.toFixed(1)}</div>
+    <div class="why">${esc(top.gerekce || "")}</div>
+    <div class="kpis">
+      <div class="kpi"><div class="k">Güven</div><div class="v">${esc(conf)}</div></div>
+      <div class="kpi"><div class="k">Plase adayı</div><div class="v">${esc(v.siralama[1] ? (state.horses.find(h => String(h.no) === String(v.siralama[1].no))?.ad || "#"+v.siralama[1].no) : "—")}</div></div>
+      <div class="kpi"><div class="k">Sürpriz</div><div class="v">${esc(sh ? sh.ad : "—")}</div></div>
+    </div>`;
+
+  const max = Math.max(...v.siralama.map(s => s.olasilik), 1);
+  $("#probBars").innerHTML = v.siralama.map((s, i) => {
+    const h = state.horses.find(x => String(x.no) === String(s.no));
+    const idx = state.horses.findIndex(x => String(x.no) === String(s.no));
+    return `<div class="bar ${i === 0 ? "top" : ""}" data-why="${esc(s.gerekce || "")}" data-nm="${esc(h ? h.ad : "#"+s.no)}">
+      <div class="lbl"><span class="pxh">${horsePix(slotColor((Math.max(idx,0) % 8) + 1), 16)}<b>${esc(s.no)}</b></span>
+        <span>${esc(h ? h.ad : "#" + s.no)}</span></div>
+      <div class="track"><div class="fill" style="width:0%"></div></div>
+      <div class="val">%${s.olasilik.toFixed(1)}</div>
+    </div>`;
+  }).join("");
+  requestAnimationFrame(() => {
+    $$("#probBars .bar").forEach((b, i) => {
+      b.querySelector(".fill").style.width = (v.siralama[i].olasilik / max * 100) + "%";
+    });
+  });
+  $$("#probBars .bar").forEach(b => {
+    b.onmousemove = e => showTip(e, b.dataset.nm, b.dataset.why);
+    b.onmouseleave = hideTip;
+  });
+
+  $("#probTable").innerHTML = `<table class="dt"><thead><tr><th>#</th><th>At</th><th>Olasılık</th><th>Gerekçe</th></tr></thead><tbody>
+    ${v.siralama.map(s => {
+      const h = state.horses.find(x => String(x.no) === String(s.no));
+      return `<tr><td>${esc(s.no)}</td><td>${esc(h ? h.ad : "—")}</td><td>%${s.olasilik.toFixed(1)}</td><td>${esc(s.gerekce || "")}</td></tr>`;
+    }).join("")}</tbody></table>`;
+
+  $("#verdictNotes").innerHTML = `
+    ${v.tempo_senaryosu ? `<p style="margin:0 0 8px"><b style="color:var(--ink)">Tempo senaryosu:</b> ${esc(v.tempo_senaryosu)}</p>` : ""}
+    ${(v.catismalar && v.catismalar.length) ? `<p style="margin:0 0 8px"><b style="color:var(--ink)">Ajan çatışmaları:</b> ${esc(v.catismalar.join(" · "))}</p>` : ""}
+    ${(v.alternatif_senaryolar && v.alternatif_senaryolar.length) ? `<p style="margin:0 0 8px"><b style="color:var(--ink)">Alternatif senaryolar:</b> ${esc(v.alternatif_senaryolar.map(x => {
+        if(typeof x === "string") return x;
+        const h = state.horses.find(h => String(h.no) === String(x.kazanan_no));
+        return `${x.ad || "senaryo"}: ${x.kosul || ""} → ${h ? h.ad : "#" + (x.kazanan_no ?? "?")}${x.neden ? " (" + x.neden + ")" : ""}`;
+      }).join(" · "))}</p>` : ""}
+    ${(v.surpriz && v.surpriz.neden) ? `<p style="margin:0 0 8px"><b style="color:var(--ink)">Sürpriz notu:</b> ${esc(v.surpriz.neden)}</p>` : ""}
+    ${v.uyari ? `<p style="margin:0;color:var(--serious)"><b>Belirsizlik:</b> ${esc(v.uyari)}</p>` : ""}`;
+}
+
+$("#tableToggle").onclick = () => {
+  const t = $("#probTable"), b = $("#probBars");
+  const showTable = t.hidden;
+  t.hidden = !showTable; b.hidden = showTable;
+  $("#tableToggle").textContent = showTable ? "▮ Grafik görünümü" : "▦ Tablo görünümü";
+};
+
+/* ---- uzlaşı matrisi (sıralı mavi rampa) ---- */
+const SEQ = i => `var(--seq-${i})`;
+function seqColor(v){                       // v: 0..100
+  const dark = document.documentElement.dataset.theme !== "light";
+  const i = Math.round(clamp(v, 0, 100) / 100 * 10);       // 0..10
+  // koyu temada: düşük değer yüzeye yakın koyu adım, yüksek değer açık adım
+  return dark ? SEQ(i) : SEQ(10 - i);
+}
+function seqInk(v){
+  const dark = document.documentElement.dataset.theme !== "light";
+  const i = Math.round(clamp(v, 0, 100) / 100 * 10);
+  const light = dark ? i >= 8 : (10 - i) >= 7;
+  return light ? "#0b0b0b" : "#ffffff";
+}
+function renderHeatmap(){
+  const act = activeAgents().filter(a => state.results[a.id] && !state.results[a.id].error);
+  if(!act.length || !state.horses.length) return;
+  $("#hmCard").hidden = false;
+
+  const sds = {};
+  state.horses.forEach(h => {
+    const vals = act.map(a => state.results[a.id].scores[h.no]?.score ?? 50);
+    const m = vals.reduce((x,y) => x+y, 0) / vals.length;
+    sds[h.no] = Math.sqrt(vals.reduce((x,y) => x + (y-m)**2, 0) / vals.length);
+  });
+
+  // Renk ayrımını artırmak için ramp, gerçek puan aralığına göre normalize edilir.
+  const all = [];
+  act.forEach(a => state.horses.forEach(h => {
+    const c = state.results[a.id].scores[h.no]; if(c) all.push(c.score);
+  }));
+  const lo = Math.min(...all), hi = Math.max(...all);
+  const norm = v => hi - lo < 1 ? 50 : (v - lo) / (hi - lo) * 100;
+
+  let html = `<table class="hmt"><thead><tr><th></th>${
+    state.horses.map((h,i) => `<th class="col"><span class="silk" style="background:${slotColor((i%8)+1)};display:inline-grid;vertical-align:middle;margin-right:4px">${esc(h.no)}</span><br>${esc(h.ad)}</th>`).join("")
+  }</tr></thead><tbody>`;
+  act.forEach(a => {
+    html += `<tr><th>${a.icon} ${esc(a.name)}</th>`;
+    state.horses.forEach(h => {
+      const c = state.results[a.id].scores[h.no];
+      if(!c){ html += `<td class="empty">—</td>`; return; }
+      const nz = norm(c.score);
+      html += `<td style="background:${seqColor(nz)};color:${seqInk(nz)}"
+        data-t="${esc(a.name + " → " + h.ad)}" data-d="${esc(Math.round(c.score) + "/100 · " + (c.reason || ""))}">${Math.round(c.score)}</td>`;
+    });
+    html += `</tr>`;
+  });
+  html += `<tr><th style="color:var(--ink)">σ sapma</th>${
+    state.horses.map(h => `<td class="empty" data-t="${esc(h.ad)}" data-d="Ajanlar arası standart sapma — yüksekse konsey bu atta anlaşamıyor">${sds[h.no].toFixed(1)}</td>`).join("")
+  }</tr></tbody></table>`;
+  $("#heatmap").innerHTML = html;
+
+  $$("#heatmap td[data-t]").forEach(td => {
+    td.onmousemove = e => showTip(e, td.dataset.t, td.dataset.d);
+    td.onmouseleave = hideTip;
+  });
+  $("#hmScale").innerHTML = [...Array(11).keys()]
+    .map(i => `<i style="background:${seqColor(i * 10)}"></i>`).join("");
+  const lg = $(".legend");
+  lg.firstElementChild.textContent = Math.round(lo) + " puan";
+  lg.children[2].textContent = Math.round(hi) + " puan";
+}
+
+/* ============================================================
+   13. AYAR BAĞLANTILARI
+   ============================================================ */
+$("#temp").oninput = e => $("#tempV").textContent = (+e.target.value).toFixed(2);
+$("#showPrompt").onchange = renderAgentCards;
+$("#demoMode").onchange = e => {
+  $("#modeBadge").textContent = "mod: " + (e.target.checked ? "demo" : "canlı");
+  $("#modeBadge").className = "badge " + (e.target.checked ? "demo" : "live");
+};
+$("#execSeg").onclick = e => {
+  const b = e.target.closest("button"); if(!b) return;
+  $$("#execSeg button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+};
+$("#themeBtn").onclick = () => {
+  const d = document.documentElement;
+  d.dataset.theme = d.dataset.theme === "light" ? "dark" : "light";
+  store("ayk_theme", d.dataset.theme);
+  renderHorses(); renderAgentCards();
+  if(state.verdict) renderVerdict();
+  renderHeatmap(); drawWires();
+};
+$("#presentBtn").onclick = () => {
+  document.body.dataset.present = document.body.dataset.present === "1" ? "0" : "1";
+  setTimeout(drawWires, 60);
+};
+$("#apiKey").oninput = () => { if($("#remember").checked) store("ayk_key", $("#apiKey").value); };
+$("#apiKey").addEventListener("paste", () => {
+  setTimeout(() => { if($("#apiKey").value.trim()) $("#testKey").click(); }, 50);
+});
+$("#remember").onchange = e => { e.target.checked ? store("ayk_key", $("#apiKey").value) : storeDel("ayk_key"); };
+$("#model").onchange = () => store("ayk_model", $("#model").value);
+
+$("#loadModels").onclick = async () => {
+  const key = $("#apiKey").value.trim();
+  if(!key){ log("Model listesi için anahtar gerekli.", "err"); return; }
+  log("Model listesi alınıyor…", "run");
+  try{
+    const res = await fetch(`${API}/models?pageSize=200`, {headers:{"x-goog-api-key":key}});
+    if(!res.ok){ const e = await res.json().catch(() => ({})); throw new Error(e.error?.message || res.status + " " + res.statusText); }
+    const j = await res.json();
+    const names = (j.models || [])
+      .filter(m => (m.supportedGenerationMethods || []).includes("generateContent"))
+      .map(m => m.name.replace(/^models\//, ""))
+      .filter(n => /gemini/i.test(n) && !/embed|aqa|image|tts|audio|live|veo|imagen/i.test(n))
+      .sort();
+    if(!names.length) throw new Error("Uygun model bulunamadı.");
+    const cur = $("#model").value;
+    $("#model").innerHTML = names.map(n => `<option value="${esc(n)}"${n === cur ? " selected" : ""}>${esc(n)}</option>`).join("");
+    log(names.length + " model yüklendi.", "ok");
+  }catch(err){ log("Model listesi alınamadı: " + err.message, "err"); }
+};
+
+$("#testKey").onclick = async () => {
+  log("Anahtar test ediliyor…", "run");
+  try{
+    const r = await callGemini("Kısa cevap ver.", 'Sadece şu JSON: {"durum":"ok"}');
+    log("Anahtar çalışıyor · yanıt: " + r.text.slice(0, 60).replace(/\s+/g," "), "ok");
+    state.tokens += r.tokens; updateTokens();
+  }catch(err){ log("Test başarısız: " + err.message, "err"); }
+};
+
+/* ---------- Prompt editörü ---------- */
+function pdItem(id, title, sys, focus, defSys, defFocus){
+  const mod = sys !== defSys || (focus != null && focus !== defFocus);
+  const stale = mod && SAVED_BASE && SAVED_BASE !== PROMPT_VERSION;
+  return `<div class="pd-item" data-id="${id}">
+    <h3>${title}${mod ? ' <span class="modtag">düzenlendi</span>' : ""}${stale ? ` <span class="stale">· varsayılan ${PROMPT_VERSION}'e güncellendi, bu kopya ${SAVED_BASE} tabanlı — ↺ ile yenileyebilirsin</span>` : ""}<span class="sp"></span><button class="ghost sm" data-reset="${id}">↺ varsayılan</button></h3>
+    <label>Sistem promptu (rol)</label>
+    <textarea class="sys" spellcheck="false">${esc(sys)}</textarea>
+    ${focus != null ? `<label>Odak alanı (kullanıcı mesajına eklenir)</label><textarea class="foc" spellcheck="false">${esc(focus)}</textarea>` : ""}
+  </div>`;
+}
+function fillPromptDlg(){
+  $("#pdLog").innerHTML = `<b>Varsayılan prompt sürümü: ${PROMPT_VERSION}</b> · son güncelleme ${PROMPT_LOG[0].tarih}
+    <details open><summary>Güncelleme geçmişi</summary><ul>${PROMPT_LOG.map(l =>
+      `<li><span class="v">${esc(l.v)}</span><b>${esc(l.ajan)}</b> — ${esc(l.not)}</li>`).join("")}</ul></details>`;
+  $("#pdBody").innerHTML =
+    AGENTS.map(a => pdItem(a.id, `${pix(a.id, 24)} ${esc(a.name)}`, a.sys, a.focus, DEFAULTS.agents[a.id].sys, DEFAULTS.agents[a.id].focus)).join("") +
+    pdItem("coord", pix("coord", 24) + " Koordinatör (baş hakem)", COORD_SYS, null, DEFAULTS.coord);
+}
+function readPromptDlg(){
+  const o = {agents:{}, coord:""};
+  $$("#pdBody .pd-item").forEach(el => {
+    const sys = el.querySelector(".sys").value, foc = el.querySelector(".foc");
+    if(el.dataset.id === "coord") o.coord = sys;
+    else o.agents[el.dataset.id] = {sys, focus: foc.value};
+  });
+  return o;
+}
+function updatePromptBadge(){
+  const seen = store("ayk_prompt_seen");
+  $("#pvTag").innerHTML = PROMPT_VERSION + (seen !== PROMPT_VERSION ? ' <span class="dot" title="Yeni prompt güncellemesi"></span>' : "");
+}
+$("#promptBtn").onclick = () => { fillPromptDlg(); $("#promptDlg").showModal(); store("ayk_prompt_seen", PROMPT_VERSION); updatePromptBadge(); };
+$("#pdClose").onclick = $("#pdCancel").onclick = () => $("#promptDlg").close();
+$("#pdSave").onclick = () => {
+  const o = readPromptDlg();
+  o.baseVersion = PROMPT_VERSION; SAVED_BASE = PROMPT_VERSION;
+  applyPrompts(o);
+  const same = AGENTS.every(a => a.sys === DEFAULTS.agents[a.id].sys && a.focus === DEFAULTS.agents[a.id].focus) && COORD_SYS === DEFAULTS.coord;
+  if(same) storeDel("ayk_prompts"); else store("ayk_prompts", JSON.stringify(o));
+  $("#promptDlg").close();
+  log(same ? "Promptlar varsayılan." : "Ajan promptları güncellendi — sonraki çalıştırmada geçerli.", "ok");
+};
+$("#pdResetAll").onclick = () => {
+  if(!confirm("Tüm promptlar varsayılana dönsün mü?")) return;
+  applyPrompts(null); storeDel("ayk_prompts"); fillPromptDlg();
+};
+$("#pdBody").addEventListener("click", e => {
+  const id = e.target.dataset && e.target.dataset.reset; if(!id) return;
+  const el = e.target.closest(".pd-item");
+  if(id === "coord") el.querySelector(".sys").value = DEFAULTS.coord;
+  else { el.querySelector(".sys").value = DEFAULTS.agents[id].sys; el.querySelector(".foc").value = DEFAULTS.agents[id].focus; }
+});
+
+/* ============================================================
+   13b. BÜLTEN (TJK günlük program)
+   ============================================================ */
+/* TJK günlük program metni → {track,date,going,weather,races:[{no,saat,conds,dist,surface,atlar}]} */
+function parseTjk(text){
+  const trNum = s => parseFloat(String(s).replace(",", "."));
+  const T = String(text || "").replace(/\r/g, "");
+  const out = {track:"", date:"", going:"", weather:"", races:[], skipped:0};
+  let m = T.match(/^[ \t]*([^\n(]+?)\s*\(\d+\.\s*Y\.G\.\)/m); if(m) out.track = m[1].trim();
+  m = T.match(/(\d{2}\/\d{2}\/\d{4})/); if(m) out.date = m[1];
+  const gm = T.match(/(?:Kum|Çim|Sentetik):\s*(\S+)\s+Hava:\s*([^\n]*)/);
+  if(gm){
+    out.going = gm[1];
+    out.weather = gm[2].replace(/\s*PDF.*$/, "").replace(/\s*,\s*/g, ", ").trim();
+  }
+
+  const HDR = /^\s*(\d+)\.\s*Koşu\s+(\d{1,2}[.:]\d{2})\s+(.+)$/;
+  const TIME = /^\d\.\d{2}\.\d{2}$/;
+  let race = null, buf = null;
+
+  const parseRow = raw => {
+    const t = raw.split("\t").map(x => x.trim());
+    const ai = t.findIndex(x => /^%\d+\(\d+\)$/.test(x));
+    if(ai < 0 || !/^\d+$/.test(t[0])) return null;
+    const nm = t[1] || "";
+    if(/Koşmaz/i.test(nm)) return "skip";
+    const nmm = nm.match(/^(.*?)\s*\((\d+)\)\s*(.*)$/);
+    let ad = nmm ? nmm[1] : nm.replace(/\(.*?\)/g, "");
+    ad = ad.replace(/(\s+(?:t|KG|K|DB|SK|SKG|SGK|GKR|SGKR))+\s*$/, "").trim();
+    const gate = nmm ? nmm[2] : "", eq = nmm ? nmm[3].replace(/^t\s*/, "").trim() : "";
+    const km = (t[4] || "").match(/^([\d.,]+)(?:\s*\+\s*([\d.,]+))?/);
+    const kilo = km ? Math.round((trNum(km[1]) + (km[2] ? trNum(km[2]) : 0)) * 10) / 10 : "";
+    const ap = /\sAP$/.test(t[5] || "");
+    const jokey = (t[5] || "").replace(/\s+AP$/, "").trim();
+    const hp = t[9] || "", son6 = (t[10] || "").replace(/\D/g, ""), kgs = t[11] || "";
+    const gny = t[ai - 1] || "", best = TIME.test(t[ai - 2] || "") ? t[ai - 2] : "";
+    const oranN = trNum(gny);
+    return {
+      no: +t[0], ad, yas: parseInt(t[2]) || "", orijin: t[3] || "", sahip: t[6] || "", jokey, antrenor: t[7] || "", kilo,
+      form: son6.split("").reverse().join("-"),   // TJK: en yeni SAĞDA → uygulamada en yeni solda
+      oran: isFinite(oranN) ? oranN : "",
+      not: [gate && `kulvar ${gate}`, hp && `HP ${hp}`, kgs && `KGS ${kgs}`, `AGF ${t[ai]}`,
+            best && `en iyi ${best}`, ap && "çırak jokey", eq && `ekipman ${eq}`].filter(Boolean).join(" · ")
+    };
+  };
+  const closeRow = () => {
+    if(buf == null || !race){ buf = null; return; }
+    const h = parseRow(buf); buf = null;
+    if(h === "skip") out.skipped++; else if(h) race.atlar.push(h);
+  };
+
+  for(const line of T.split("\n")){
+    const h = line.match(HDR);
+    if(h && /E\.[İI]\.D/.test(h[3])){
+      closeRow();
+      const rest = h[3];
+      const dm = rest.match(/(\d{3,4})\s*(Kum|Çim|Sentetik)/);
+      const eid = (rest.match(/E\.[İI]\.D\.\s*:\s*([\d.]+)/) || [])[1] || "";
+      race = {
+        no: +h[1], saat: h[2].replace(":", "."),
+        conds: (dm ? rest.slice(0, dm.index) : rest).replace(/[\s,]+$/, "").trim(),
+        dist: dm ? +dm[1] : "", surface: dm ? dm[2] : "", eid, atlar: []
+      };
+      out.races.push(race);
+      continue;
+    }
+    if(race && /^\d{1,2}\t/.test(line)){ closeRow(); buf = line; continue; }
+    if(buf != null){
+      if(line.trim() && /^[\d,.\-%()\s]+$/.test(line)){ buf += "\t" + line; continue; }
+      closeRow();
+    }
+  }
+  closeRow();
+  out.races = out.races.filter(r => r.atlar.length);
+  return out;
+}
+
+/* TJK günlük program CSV'si (medya-cdn.tjk.org) → parseTjk ile aynı çıktı biçimi */
+function parseTjkCsv(text){
+  const out = {track:"", date:"", going:"", weather:"", races:[], skipped:0, source:"csv"};
+  const L = String(text || "").replace(/^﻿/, "").replace(/\r/g, "").split("\n");
+  const h0 = (L[0] || "").split(";");
+  out.track = (h0[0] || "").trim(); out.date = (h0[2] || "").trim();
+  const trNum = x => parseFloat(String(x).replace(",", "."));
+  let race = null;
+  for(const line of L){
+    const hm = line.match(/^(\d+)\.\s*Kosu\s*:\s*(.*)$/);
+    if(hm){
+      const seg = hm[2].split(";").map(x => x.trim());
+      const di = seg.findIndex(x => /^\d{3,4}\s*m$/.test(x));
+      const tm = seg[0].match(/(\d{1,2}[.:]\d{2})/);
+      const first = seg[0].replace(/\s*\d{1,2}[.:]\d{2}\s*/, " ").trim();
+      const parts = [first, ...seg.slice(1, di < 0 ? 4 : di)].filter(x => x && x !== "kg");
+      race = {
+        no: +hm[1], saat: tm ? tm[1].replace(":", ".") : "",
+        conds: parts.join(", "),
+        dist: di >= 0 ? parseInt(seg[di]) : "", surface: di >= 0 ? seg[di + 1] : "",
+        eid: ((line.match(/Rekor Derece\s*:\s*([\d.:]+)/) || [])[1] || ""), atlar: []
+      };
+      out.races.push(race); continue;
+    }
+    if(!race || !/^\d+;/.test(line)) continue;
+    const t = line.split(";").map(x => x.trim());
+    if(t.length < 15) continue;
+    const nm = t[1];
+    if(/Koşmaz/i.test(nm)){ out.skipped++; continue; }
+    let ad = nm.replace(/\(.*?\)/g, "").trim(), eq = "";
+    const em = ad.match(/((?:\s+(?:t|KG|K|DB|SK|SKG|SGK|GKR|SGKR))+)\s*$/);
+    if(em){ eq = em[1].trim(); ad = ad.slice(0, em.index).trim(); }
+    const km = (t[5] || "").match(/^([\d.,]+)(?:\s*\+\s*([\d.,]+))?/);
+    const kilo = km ? Math.round((trNum(km[1]) + (km[2] ? trNum(km[2]) : 0)) * 10) / 10 : "";
+    const ap = /\sAP$/.test(t[6] || "");
+    const am = (t[10] || "").match(/%([\d.]+)\((\d+)\)/);
+    const agf = am ? parseFloat(am[1]) : 0;
+    const hist = [...(t[12] || "").matchAll(/([KSÇ])(\d)/g)].map(m => ({p: m[1], d: m[2]})).reverse();   // TJK: en yeni SAĞDA
+    const pn = {K:"kum", S:"sentetik", "Ç":"çim"};
+    out.races[out.races.length - 1].atlar.push({
+      no: +t[0], ad, yas: parseInt(t[2]) || "", baba: t[3] || "", anne: t[4] || "", sahip: t[7] || "", jokey: (t[6] || "").replace(/\s+AP$/, "").trim(),
+      antrenor: t[8] || "", kilo,
+      form: hist.map(x => x.d).join("-"),
+      oran: agf > 0 ? Math.round(1000 / agf) / 10 : "",
+      not: [t[11] && `HP ${t[11]}`, t[13] && `KGS ${t[13]}`, am && `AGF %${am[1]}(${am[2]})`,
+            t[15] && `en iyi ${t[15]}`, hist.length && "geçmiş: " + hist.map(x => `${pn[x.p]} ${x.d === "0" ? "10+" : x.d}.`).join(", "),
+            ap && "çırak jokey", eq && `ekipman ${eq}`, agf > 0 && "oran AGF'den türetildi (gerçek ganyan değil)"].filter(Boolean).join(" · ")
+    });
+  }
+  out.races = out.races.filter(r => r.atlar.length);
+  return out;
+}
+function tjkUrl(track, iso){
+  const [y, m, d] = iso.split("-");
+  const t = track.trim().replace(/\s+/g, "-");
+  return `https://medya-cdn.tjk.org/raporftp/TJKPDF/${y}/${iso}/CSV/GunlukYarisProgrami/${d}.${m}.${y}-${t}-GunlukYarisProgrami-TR.csv`;
+}
+async function fetchTjk(keep){
+  const track = $("#tjkTrack").value.trim(), iso = $("#tjkDate").value;
+  if(!track || !iso){ log("Hipodrom ve tarih gerekli.", "err"); return; }
+  const url = tjkUrl(track, iso);
+  if(!keep) log(`TJK programı çekiliyor: ${track} · ${iso}`, "run");
+  try{
+    const res = await fetch(url, {cache: "no-store"});
+    if(res.status === 404 && !keep){
+      for(const h of HIPS){
+        if(fold(h) === fold(track)) continue;
+        if((await fetch(tjkUrl(h, iso), {cache: "no-store"})).ok){
+          log(`${track} için program yok; ${h} programı bulundu.`, "run"); $("#tjkTrack").value = h; return fetchTjk(false);
+        }
+      }
+    }
+    if(res.status === 404) throw new Error("Bu tarih/hipodrom için program dosyası yok. Adı aksansız yaz (örn. Istanbul, Izmir) ve o gün orada yarış olduğundan emin ol.");
+    if(!res.ok) throw new Error(res.status + " " + res.statusText);
+    const text = await res.text(), lm = res.headers.get("last-modified");
+    if(!text.trim()) throw new Error("Program henüz yayımlanmamış.");
+    const prev = bultenSel;
+    if(setBulten(text, keep, keep && prev >= 0 ? prev : 0)){
+      $("#tjkSrc").textContent = `Kaynak: TJK CSV · ${lm ? "dosya " + new Date(lm).toLocaleTimeString("tr-TR", {hour: "2-digit", minute: "2-digit"}) + "'de güncellendi · " : ""}çekildi ${new Date().toLocaleTimeString("tr-TR", {hour12: false})}`;
+      return true;
+    }
+  }catch(err){ log("TJK programı alınamadı: " + err.message, "err"); }
+  return false;
+}
+let tjkTimer = null;
+$("#tjkFetch").onclick = () => fetchTjk(false);
+$("#tjkAuto").onchange = e => {
+  clearInterval(tjkTimer);
+  if(e.target.checked){
+    log("Otomatik yenileme açık (5 dk).", "ok");
+    tjkTimer = setInterval(() => { if(!state.running) fetchTjk(true); }, 300000);
+  }else log("Otomatik yenileme kapatıldı.");
+};
+(function(){ const d = new Date(), z = n => String(n).padStart(2, "0"); $("#tjkDate").value = `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`; })();
+const EMBEDDED_BULTEN = "15/12/2026 Salı - Yarış Programı\nAdana (13. Y.G.)\nKum: Nemli Hava: 12 C , HAFİF SAĞANAK YAĞIŞLI , NEM %85 PDF Program | Özet PDF Program\n1. Koşu 14.30 SATIŞ 1 , 3 ve Yukarı İngilizler, 58 kg, 60 kg, 60 kg, 2100 Sentetik , E.İ.D. : 2.11.11\nN\tAt İsmi\tYaş\tOrijin(Baba - Anne)\tSıklet\tJokey\tSahip\tAntrenör\tSt\tHP\tSon 6 Y.\tKGS\ts20\tEn İyi D.\tGny\tAGF\tİdm\n1\tSIR AT (4) t SKG SK \t4y d a\tKANEKO- DREAM OF MY LOVE / TRADE FAIR (GB)\t60\tMÜS.ÇELİK\tAZİZ CAN EKEN\tK.S.MUCUR\t2\t54\t624756\t14\t9\t2.12.57\n4,70\t%15(2)\n2\tEL REY ESCORPİON (8) t SK \t3y d e\tPAPA CLEM (USA)- KILL BILL / THREE VALLEYS (USA)\t58\tM.AKYAVUZ\tSEMİH KATI\tH.SUNKAR\t1\t49\t656955\t7\t14\t\t5,25\t%12(4)\n3\tGOLDEN CAS (7) t KG K DB \t4y d k\tTIZWAY (USA)- SÖNMEZAY / ROYAL ABJAR (USA)\t58\tSAL.ÇELİK\tHASAN ASLANDAĞ\tY.TUNCAY\t4\t71\t221100\t69\t18\t\t11,60\t%6(7)\n4\tLAST SYMPHONY (5) t KG SK \t4y d a\tAVERY ISLAND (USA)- DONT BLAME ME / PERFECT STORM\t58\tM.A.AKGÖBEK\tHALİT DEMİRKAPU\tB.DEMİRKAPU\t6\t76\t185000\t29\t15\t2.10.92\n18,05\t%4(8)\n5\tINFORMACTION (6) t KG SK \t4y d a\tMYBOYCHARLIE (IRE)- CHARDONNAY / VICTORY GALLOP (CAN)\t56\tSERH.ÇELİK AP \tMAHMUT KARAKEÇİ\tZ.AKDEMİR\t5\t77\t415110\t22\t19\t\t6,05\t%13(3)\n6\tÇEVİK VAKTİ (2) t SKG SK \t5y d k\tMYBOYCHARLIE (IRE)- LADY NINJA / EL CORREDOR (USA)\t55+0.10 \tM.KESKİN\tMEHMET CANLIKA\tB.DEMİRKAPU\t9DS \t56\t873856\t31\t11\t\t11,55\t%8(6)\n7\tTIME CHANGER (3) t KG DB SK \t3y d e\tBATTLEGROUND (USA)- OLINDA / POWERSCOURT (GB)\t54\tM.BAYIR\tMURAT CAVCAV\tS.GÜRKAN\t7\t38\t423220\t23\t18\t\t7,10\t%9(5)\n8\tWALK WITH STARS (9) t DB SKG SK \t3y d e\tCATAPULT (USA)- STAR KIZ / EINSTEIN (BRZ)\t54+1.50 \tK.C.ABİŞ AP \tSÜLEYMAN DEMİR\tS.ALTUNDAĞ\t3\t48\t607660\t58\t12\t\t28,55\t%2(9)\n9\tMY INVENTION (1) t KG DB SK \t5y d a\tVICTORY GALLOP (CAN)- CELERITAS / POPULAR DEMAND\t54+1.10 \tV.ABİŞ\tNEDİM KARAKEÇİ\tZ.AKDEMİR\t8DS \t60\t474737\t31\t13\t2.12.13\n2,15\t%32(1)\n1. 6'LI GANYAN Bu koşudan başlar\n2. Koşu 15.00 Maiden , 2 Yaşlı İngilizler, 57 kg, 1200 Kum , E.İ.D. : 1.12.20\nN\tAt İsmi\tYaş\tOrijin(Baba - Anne)\tSıklet\tJokey\tSahip\tAntrenör\tSt\tHP\tSon 6 Y.\tKGS\ts20\tEn İyi D.\tGny\tAGF\tİdm\n1\tKING SERGEN (6) SKG SK \t2y d e\tAKGÜN- ÖZEL / INVINCIBLE SON (IRE)\t60\tA.ÇELİK\tANZİLHA ALADAĞ\tA.ÇİFTÇİ\t9\t26\t322603\t10\t16\t1.20.52\n5,15\t%15(3)\n2\tBORSACI BABA (7) KG K DB \t2y d e\tKLIMT (USA)- JULE OF SUCCESS (USA) / SUCCESSFUL APPEAL (USA)\t57\tV.ABİŞ\tAKIN ÖZTÜRK\tA.İPEK\t1\t\t35\t28\t18\t\t4,25\t%19(2)\n3\tDOĞANZADE (4) KG DB SK \t2y d e\tKLUGER (JPN)- RIVER CREME / PAN RIVER\t57\tMÜS.ÇELİK\tYILMAZ BOZKUŞ\tM.ÖZYİĞİT\t4\t\t6\t24\t19\t1.18.20\n8,35\t%9(5)\n4\tHAKVERDİ DB (Koşmaz) \t2y d e\tNOBEL PRIZE (IRE)- STROLL ON (IRE) / EXCEED AND EXCEL (AUS)\t57\tM.ÖZDEMİR AP \tFERHAT YETİŞ\tM.ÖZYİĞİT\t3\t\t08\t30\t18\t\t-\t%0(10)\n5\tLION STROM (5) SK \t2y d e\tKLUGER (JPN)- GRIZABELLA / DEHERE (USA)\t57\tM.A.SOLMAZ\tAYSEL DOĞAN\tS.ALTUNDAĞ\t5\t\t4\t24\t19\t1.19.56\n15,80\t%5(7)\n6\tSO SO X K  (Koşmaz) \t2y d e\tRUN AWAY AND HIDE (USA)- BOUJEE / MARCAVELLY (USA)\t57\tÖ.ORDU AP \tCEM KAAN PARSAK\tU.ÇİÇEK\t6\t\t\t\t20\t\t-\t%0(9)\n7\tSON OF SPARTACUS (8) KG K \t2y d e\tSPARTACUS* (IRE)- STRIKE FORCE / STRIKE THE GOLD (USA)\t57\tM.G.ARSLAN\tAHMET BARMAN\tZ.YILMAZ\t8\t16\t780074\t10\t14\t1.18.73\n27,25\t%2(8)\n8\tVEGVİSİR (2) KG SK \t2y d e\tFEARLESS KING (GB)- PRINCESS FATIMA (IRE) / ORATORIO (IRE)\t57+0.10 \tM.AKYAVUZ\tZELİHA ŞAHİN\tV.TEKİN\t10\t30\t436539\t14\t15\t1.18.18\n5,85\t%12(4)\n9\tPIER QUEEN (3) K DB  \t2y d d\tSIOUX NATION (USA)- MARIA NOVELLA (IRE) / CARAVAGGIO (USA)\t55+2.00 \tB.KILINÇ\tCEM KAAN PARSAK\tU.ÇİÇEK\t7\t\t\t\t20\t\t1,90\t%30(1)\n10\tSILENT DEEP (1) K \t2y d d\tELARQAM (GB)- ROYAL CHICK / KANEKO\t55+2.00 \tSAL.ÇELİK\tSERDAL ADALI\tK.ARDA\t2\t\t6\t181\t19\t\t10,65\t%7(6)\n[(6)SO SO X,(9)PIER QUEEN] eküridir.\n3. Koşu 15.30 ŞARTLI 3/DHÖW/Dişi , 3 Yaşlı Araplar, 57 kg, 1300 Kum , E.İ.D. : 1.28.54\nN\tAt İsmi\tYaş\tOrijin(Baba - Anne)\tSıklet\tJokey\tSahip\tAntrenör\tSt\tHP\tSon 6 Y.\tKGS\ts20\tEn İyi D.\tGny\tAGF\tİdm\n1\tBEŞPINAR (9) KG DB SK \t3y a d\tÖZGÜNHAN- PERİHAN ABLA / EMAEL (PL)\t60\tM.AKYAVUZ\tMEHMET KILIÇ\tC.KATI\t1\t36\t059461\t16\t20\t1.33.89\n4,85\t%14(2)\n%13(2)\n2\tÖZERSOY (3) KG SK \t3y d d\tSAADIN GÜCÜ- IRKIM / KARAMBOL.1\t56\tK.C.ABİŞ AP \tÖZER İNCEGÜL\tYUS.KAYA\t8\t45\t179269\t9\t15\t1.33.94\n8,05\t%8(4)\n%8(4)\n3\tBİLGÜ (11) DB SK \t3y a d\tSEMEND- LALTAY / BİLGİN\t55\tR.KURT AP \tFEHMİ İLERİ\tC.KATI\t11\t38\t478180\t44\t18\t1.36.42\n26,75\t%3(8)\n%3(8)\n4\tKARA ALEV (8) KG SK \t3y k d\tÖZGÜNHAN- RAZİYE / ALBATUR\t55\tSERH.ÇELİK AP \tBEŞİR KAYA\tRAM. KAYA\t9\t37\t414360\t54\t16\t1.36.39\n16,00\t%5(6)\n%4(6)\n5\tMAKBUŞ (5) KG K \t3y k d\tDENİZİM- ALŞAHİDE / KOŞAYALP\t59\tMÜS.ÇELİK\tHAKAN SÖNMEZ\tS.KAN\t2\t37\t47817\t33\t19\t\t8,40\t%9(3)\n%9(3)\n6\tHÜKÜMDAR ATLI (7) KG K DB \t3y a d\tBAŞ HÜKÜMDAR- ATLI ATEŞ / AYABAKAN\t53+1.80 \tM.T.COŞKUN AP \tŞEREF ATLI\tM.ARSLAN\t6\t41\t1\t21\t20\t\t1,65\t%46(1)\n%47(1)\n7\tTALİHLİ KIZ (2) KG DB SK \t3y k d\tKARAÜZÜM- İSMİNAZ / KIRIMHAN\t53\tM.UYAR AP \tSİNAN KILINÇ\tR.TAŞDELEN\t12\t37\t005518\t54\t19\t\t39,25\t%2(9)\n%2(11)\n8\tVARTUHİM (6) KG K \t3y a d\tDİZDAR BEY- GÜZELDİZDAR / ÖZHABER\t57\tM.A.AKGÖBEK\tGÜNAYDIN SAÇAN\tS.KARAKEÇİLİ\t3\t30\t500041\t15\t20\t1.39.99\n18,15\t%4(7)\n%4(7)\n9\tZÜMRÜTCAN (1) KG DB SK GKR \t3y a d\tSERHANTAY- ZİRENKKAYA / MURATAĞA\t57+0.10 \tSAL.ÇELİK\tABDUSELAM YÜZGÜLLÜ\tY.TUNCAY\t5\t38\t505185\t14\t18\t1.42.91\n10,90\t%6(5)\n%6(5)\n10\tAKBAŞLI (10) KG \t3y a d\tBERKSOY- YOLBU / BAMKA.3\t54+2.00 \tT.BALİ AP \tLEVENT ESMERLİGİL\tA.KARAKUŞ\t7\t\t\t\t20\t\t35,50\t%1(12)\n%1(12)\n11\tİLTER (12) KG K \t3y k d\tCANBERKTAY- TURAN PRENSES / SERDARHAN\t54+2.00 \tM.G.ARSLAN\tFATMA YARDIMCI\tMÜS.YARDIMCI\t4\t15\t67857\t7\t15\t\t33,75\t%2(11)\n%2(10)\n12\tMAHPAREM (4) KG DB \t3y d d\tBAHARŞAH- AL WASSEN / ODİNHAN\t52+1.50 \tM.AKDAĞ AP \tMEHMET YALÇIN\tMEH.ÇELİK\t10\t24\t754655\t7\t16\t\t22,10\t%2(10)\n%2(9)\n4. Koşu 16.00 Handikap 16 /H1 , 3 ve Yukarı İngilizler, 2000 Kum , E.İ.D. : 2.06.32\nN\tAt İsmi\tYaş\tOrijin(Baba - Anne)\tSıklet\tJokey\tSahip\tAntrenör\tSt\tHP\tSon 6 Y.\tKGS\ts20\tEn İyi D.\tGny\tAGF\tİdm\n1\tDİPLOMAT ZAFER (6) DB SK \t3y d e\tULAN BATOR- AKYAZILI HANDE / DAI JIN (GB)\t58\tSERH.ÇELİK AP \tSABRİ ALTIN\tHÜS.TEKİNALP\t8\t72\t476466\t8\t14\t2.13.34\n10,75\t%8(5)\n%8(5)\n2\tSECRET MAN (8) DB SKG SK \t4y a a\tTRAPPE SHOT (USA)- RAINSTORM / BOSPORUS (IRE)\t63\tM.AKYAVUZ\tMÜSLÜM ŞİMŞEK\tE.AKYAVUZ\t5\t72\t985422\t9\t19\t2.11.96\n4,80\t%15(4)\n%15(4)\n3\tBLUE RANSOM (1) K \t3y a e\tBLUEGRASS CAT (USA)- FLAX FLOWER (USA) / EXCHANGE RATE (USA)\t58,5\tÖ.YILDIRIM\tMEHMET PARILDAR\tH.TEKİNALP\t2\t67\t201115\t9\t19\t2.18.56\n4,30\t%18(2)\n%17(3)\n4\tARAMİTH (3) DB SK \t4y d a\tBODYGUARD HERO (USA)- KARAMELEK (USA) / STUDENT COUNCIL (USA)\t60\tSAL.ÇELİK\tÜMİT AKTAŞ\tH.TEKİNALP\t6\t66\t700570\t38\t12\t2.21.42\n18,60\t%4(7)\n%4(7)\n5\tDİNAMİT KIZ (2) DB SKG SK \t3y a d\tSADLER'S JOY (USA)- SHAHEED (USA) / MIDSHIPMAN (USA)\t53,5+1.60 \tM.T.COŞKUN AP \tGÜLPINAR AYVAZ\tM.ÖZYİĞİT\t1\t61\t128168\t7\t18\t2.14.44\n12,20\t%5(6)\n%5(6)\n6\tASLAN SAİM DB SK (Koşmaz) \t3y d e\tPAPA CLEM (USA)- NORTHERN SKY / AFTER MARKET (USA)\t54,5\tM.A.SOLMAZ\tSAİM GÖRMEZ\tB.GÖRMEZ\t7\t59\t524423\t7\t17\t2.08.48\n-\t%1(9)\n%1(9)\n7\tTURBO FANI (7) KG DB SK \t4y d a\tBALLIKAYA- LIEBESTRAUM / DAI JIN (GB)\t54+2.00 \tM.A.AKGÖBEK\tSERHAT İSHAK KOCA\tY.TUNCAY\t9DS \t54\t056806\t35\t7\t2.10.64\n15,00\t%3(8)\n%3(8)\n8\tMY SON NADİR (4) DB SK \t4y d a\tTOCCET (USA)- C J OZ (JPN) / COLONEL JOHN (USA)\t52,5+1.70 \tM.KESKİN\tADEM YILDIZ\tR.TAŞDELEN\t4\t51\t050301\t17\t20\t2.12.73\n2,00\t%27(1)\n%29(1)\n9\tMERT KHAN (5) KG K DB \t3y d e\tNATIVE KHAN (FR)- PHOEBE BUFFAY / PERFECT STORM\t52+2.00 \tMÜS.ÇELİK\tMURAT KAHRAMAN\tY.TUNCAY\t3\t46\t962344\t9\t17\t2.14.71\n4,90\t%18(3)\n%19(2)\n5. Koşu 16.30 KOZAN BELEDİYESİ KOŞUSU  KV-6 , 3 Yaşlı İngilizler, 58 kg, 1400 Sentetik , E.İ.D. : 1.23.63\nN\tAt İsmi\tYaş\tOrijin(Baba - Anne)\tSıklet\tJokey\tSahip\tAntrenör\tSt\tHP\tSon 6 Y.\tKGS\ts20\tEn İyi D.\tGny\tAGF\tİdm\n1\tMASTER OF RACE (8) DB SK \t3y d e\tTHREE VALLEYS (USA)- SILENTLY (FR) / EVASIVE (GB)\t61\tÖ.YILDIRIM\tBERİN GÖKTÜRK\tİS.TEKİNALP\t4\t82\t322432\t52\t17\t\t6,35\t%17(2)\n%16(2)\n2\tDESRUCTOR (1) DB SK \t3y d e\tTORONADO (IRE)- REPRINT (IRE) / NAYEF (USA)\t60\tV.ABİŞ\tFERİT SALİH BAYIR\tU.KULAK\t9DS \t69\t142052\t35\t17\t\t3,55\t%14(3)\n%15(4)\n3\tBİZON (4) SKG SK \t3y d e\tKANEKO- STORM LIGHT / HAKEEM (USA)\t58\tM.AKYAVUZ\tSALİH YILDIZER\tE.PUL\t3\t77\t417837\t14\t16\t\t4,05\t%14(4)\n%15(3)\n4\tMAMDANI (2) KG DB SK \t3y a e\tLUXOR- FRENCH PLAYER / MUCHO MACHO MAN (USA)\t58\tMÜS.ÇELİK\tİ.HALİL DEMİR\tY.C. KARATOPRAK\t8DS \t52\t158410\t23\t19\t\t16,70\t%4(8)\n%4(8)\n5\tMY BOY GÖKSU (7) KG SK \t3y d e\tMYBOYCHARLIE (IRE)- HEYYAVRUMHEY / LUXOR\t58\tM.T.COŞKUN AP \tM.ALİ GÖKSU\tS.EREN\t1\t51\t762388\t10\t13\t\t41,75\t%2(9)\n%2(9)\n6\tSERAHİRA (9) KG DB SK \t3y a d\tKLIMT (USA)- PRINCESS IZABEL / KANEKO\t58\tSAL.ÇELİK\tHALUK CANÇEKER\tİ.KÖROĞLU\t6\t77\t251242\t35\t18\t1.24.53\n8,90\t%13(5)\n%12(5)\n7\tTELGRAF (6) KG SK \t3y d d\tTOUGH GUY- LASER GIRL / YONAGUSKA (USA)\t58\tA.ÇELİK\tTAHİR KIRAN\tE.KOÇAK\t5\t84\t114115\t59\t19\t\t3,40\t%21(1)\n%20(1)\n8\tCANİKLİ BEYLER (5) K DB \t3y d e\tWAR CORRESPONDENT (USA)- VICTORY INMY VEINS / HAT TRICK (JPN)\t56+1.00 \tM.G.ARSLAN\tALİ RIZA KÖSEALİ\tHAS.YILDIRIM\t2\t76\t001202\t31\t18\t\t5,20\t%11(6)\n%12(6)\n9\tOĞLUM GALİBEY (3) KG SK \t3y d e\tWAR CORRESPONDENT (USA)- SIMPLY RED / THREE VALLEYS (USA)\t55+0.10 \tM.A.SOLMAZ\tHÜSEYİN KÖKLÜ\tS.KAN\t7DS \t76\t545155\t17\t18\t\t15,35\t%4(7)\n%5(7)\n6. Koşu 17.00 ŞARTLI 5/DHT , 4 Yaşlı Araplar, 58 kg, 2000 Kum , E.İ.D. : 2.20.77\nN\tAt İsmi\tYaş\tOrijin(Baba - Anne)\tSıklet\tJokey\tSahip\tAntrenör\tSt\tHP\tSon 6 Y.\tKGS\ts20\tEn İyi D.\tGny\tAGF\tİdm\n1\tSERPENÇE (3) KG DB SK \t4y k a\tANKA- ÖZBEYZA / TURBO\t58\tR.KURT AP \tBİLAL AVCI\tM.DAŞ\t4\t69\t872228\t16\t18\t2.27.64\n2,75\t%21(3)\n%20(3)\n2\tBOĞAZİÇİ BEYİ (2) KG SK \t4y a a\tORÇUN- KIZILGÜNEŞ / TAMERİNOĞLU\t58\tÖ.YILDIRIM\tBURAK GÖKTÜRK\tİS.TEKİNALP\t3\t59\t359814\t23\t19\t2.27.71\n2,35\t%38(1)\n%42(1)\n3\tVETCİHAN (5) KG K \t4y a a\tABUŞ- GÜLATEŞİ / ANADOLU ATEŞİ\t52\tM.UYAR AP \tD.DENİZ KANAR\tM.GÜNEŞ\t2\t34\t596057\t16\t12\t2.29.25\n23,75\t%1(6)\n%1(6)\n4\tYOSUNKAYA (6) KG DB SK \t4y d a\tSONALP- GÖKÇEADA / EMAEL (PL)\t52+2.00 \tM.T.COŞKUN AP \tİREM NUR KAYA\tRAM. KAYA\t5\t34\t990864\t16\t10\t2.30.14\n18,65\t%2(5)\n%1(5)\n5\tKÜLÜNÇE BEYİ (4) KG K DB \t4y a a\tSERHANTAY- AHUCEREN / SERGEN\t55\tMÜS.ÇELİK\tYUSUF ÇETİN\tHÜS.TEKİNALP\t6DS \t31\t750883\t21\t13\t2.28.72\n5,70\t%7(4)\n%7(4)\n6\tTEPELİ (1) KG DB SK \t4y a a\tUÇANBEY- BİLGEAT / YALAZ\t55+0.30 \tV.ABİŞ\tALİ RIZA KÖSEALİ\tHAS.YILDIRIM\t1\t55\t222834\t21\t16\t2.29.05\n2,65\t%30(2)\n%28(2)\n7. Koşu 17.30 Maiden , 2 Yaşlı İngilizler, 57 kg, 1200 Kum , E.İ.D. : 1.12.20\nN\tAt İsmi\tYaş\tOrijin(Baba - Anne)\tSıklet\tJokey\tSahip\tAntrenör\tSt\tHP\tSon 6 Y.\tKGS\ts20\tEn İyi D.\tGny\tAGF\tİdm\n1\tTEMERARIO (7) KG SK \t2y d e\tBODEMEISTER (USA)- COCONUT / UNACCOUNTED FOR (USA)\t60\tSAL.ÇELİK\tSEMİH KATI\tH.SUNKAR\t6\t30\t553384\t84\t16\t1.18.19\n8,00\t%3(5)\n2\tBALTAZARR (1) DB SK  \t2y d e\tMARCAVELLY (USA)- AMAZON QUEEN / PLEASANTLY PERFECT (USA)\t57+0.70 \tÖ.YILDIRIM\tALİ RIZA KÖSEALİ\tHAS.YILDIRIM\t7\t28\t66435\t14\t15\t1.19.16\n1,40\t%24(1)\n3\tBEST OF TUĞRA KG SK (Koşmaz) \t2y d e\tTOROK (IRE)- DELUX CAT / MOUNTAIN CAT (USA)\t57\tB.KILINÇ\tŞEBNEM YÜCE\tU.ÇİÇEK\t5\t\t\t\t20\t\t-\t%0(7)\n4\tDAHIRA KG DB SK (Koşmaz) \t2y d e\tVICTOIRE PISA (JPN)- GÜNEŞKIZ / BUSHRANGER (IRE)\t57\tV.ABİŞ\tYASEMİN ADALI\tE.YEŞİL\t1\t\t3\t24\t19\t1.17.83\n-\t%32(8)\n5\tLET IT BE (2) DB SKG SK \t2y d e\tMARCAVELLY (USA)- KEEP YOUR SMILE / LION HEART (USA)\t57\tMÜS.ÇELİK\tCEM KAAN PARSAK\tU.ÇİÇEK\t4\t\t86\t14\t18\t\t4,55\t%12(2)\n6\tROMAN HAN (3) KG K DB  \t2y d e\tSATONO ARES (JPN)- ZALASULTAN / MOUNTAIN CAT (USA)\t57+0.30 \tM.AKYAVUZ\tALİ RIZA KÖSEALİ\tHAS.YILDIRIM\t2\t32\t662\t14\t17\t\t1,40\t%13(1)\n7\tSTAR FACE (5) KG DB SK \t2y d e\tBODEMEISTER (USA)- SPECTACULAR SWORD / KANEKO\t57+0.20 \tM.G.ARSLAN\tR.İLAYDA KAŞDAN\tM.ÖZYİĞİT\t9\t23\t0554\t28\t16\t\t8,70\t%7(4)\n8\tLO SIENTO BB (6) DB SK \t2y d d\tGOKEN (FR)- PELEKAI (GB) / KODIAC (GB)\t60\tM.A.AKGÖBEK\tİSHAK ŞAHİN\tH.SUNKAR\t8\t33\t464072\t10\t14\t\t4,70\t%7(3)\n9\tRAZOR GIRL (4) KG SK \t2y d d\tWAR CORRESPONDENT (USA)- MELEKÖZGE / WIN RIVER WIN (USA)\t53+2.00 \tK.C.ABİŞ AP \tANTONINA BİLGİN\tE.ACER\t3\t\t8\t241\t19\t\t18,80\t%1(6)\n[(2)BALTAZARR,(6)ROMAN HAN] eküridir.\n8. Koşu 18.00 Handikap 15/DHÖW /H1/Y1 , 4 ve Yukarı Araplar, 1200 Kum , E.İ.D. : 1.20.89\nN\tAt İsmi\tYaş\tOrijin(Baba - Anne)\tSıklet\tJokey\tSahip\tAntrenör\tSt\tHP\tSon 6 Y.\tKGS\ts20\tEn İyi D.\tGny\tAGF\tİdm\n1\tGAZNELİ (4) KG K DB \t4y d a\tUFUKBİR- TUTUNAN / BİLGİN\t63\tÖ.ORDU\tSAMİ DOĞAN\tM.ARSLAN\t10\t63\t786050\t10\t13\t1.23.59\n26,30\t%2(9)\n2\tODABAŞI (9) DB \t5y k a\tYAKUPBEY- ÇILGINDENİZ / TAMERİNOĞLU\t62,5\tM.ÇELİK\tŞÜKRÜ POLAT\tADN.POLAT\t4\t61\t567316\t10\t19\t1.24.80\n10,75\t%6(8)\n3\tGÜZELMİNE (8) KG K DB \t4y k k\tFATİH AĞA- ZELYURT GÜLÜ / RİKARDO\t61,5\tSERH.ÇELİK\tKUTBETTİN SAÇAN\tS.KARAKEÇİLİ\t11\t60\t904731\t9\t20\t1.23.92\n3,55\t%20(2)\n4\tKRAKEN (3) KG DB SK \t4y a a\tUÇANBEY- FATOŞ / ODİNHAN\t61\tR.KURT\tALİ RIZA KÖSEALİ\tHAS.YILDIRIM\t5\t59\t173263\t16\t15\t1.23.32\n3,70\t%21(1)\n5\tLAVİSTAKAYA (10) SKG SK \t5y k k\tBERKCAN- DOKTORKAYA / MURATAĞA\t61\tD.KONUK\tAHMET BABACAN\tM.TEK\t2\t58\t800008\t16\t10\t1.25.08\n23,90\t%1(10)\n6\tSEVDA MEVSİMİ (1) K DB SKG  \t4y d k\tUFUKBİR- ŞENGÜLÜM / SERGEN\t60\tT.BALİ\tBEŞİR KAYA\tRAM. KAYA\t3\t57\t044403\t16\t16\t1.22.94\n5,95\t%6(3)\n7\tEFRUZKIZI (7) KG DB SK \t4y k k\tTAMERİNOĞLU- BALKUŞU / ÖZGÜNHAN\t57\tM.T.COŞKUN\tAHMET KAYA\tA.DİNÇ\t9\t51\t189715\t9\t19\t1.24.57\n9,45\t%8(6)\n8\tASIL OĞUL (5) KG DB SK  \t5y k a\tGÜRGÖKÇE- ASLIDİLAN / CAŞ\t57\tK.C.ABİŞ\tBEŞİR KAYA\tRAM. KAYA\t1\t50\t709753\t12\t13\t1.23.77\n5,95\t%9(3)\n9\tGÜVENABİ (6) KG SK \t6y k a\tSULTAN DE FAUST (FR)- YARDIMCIKIZI / SANCAKBEYİ\t57\tİ.AKIN\tMEHMET BECENE\tR.BECENE\t7\t50\t083630\t8\t10\t1.26.00\n5,85\t%9(5)\n10\tGÜLÜMSE BİRAZ (11) KG DB SK \t4y a k\tGÜMBÜRGÜMBÜR- SALDIMKAYA / ERSİNAN\t54\tM.AKDAĞ\tİBRAHİM KAYA\tYUS.KAYA\t8\t45\t046433\t9\t16\t1.24.17\n11,95\t%7(7)\n11\tÇELİK PARÇASI (2) DB SKG SK \t4y k a\tFATİH AĞA- MANTARKIZI / SAĞANAK\t54\tM.UYAR\tİBRAHİM ÇELİK\tY.TUNCAY\t6\t45\t345923\t16\t16\t1.31.01\n5,45\t%12(4)\n[(6)SEVDA MEVSİMİ,(8)ASIL OĞUL] eküridir.\n";
+let BULTEN = null, bultenSel = -1;
+
+function setSelect(sel, val){
+  if(![...sel.options].some(o => o.value === val || o.text === val)) sel.add(new Option(val, val));
+  sel.value = val;
+}
+function loadRace(i){
+  if(!BULTEN || !BULTEN.races[i]) return;
+  if(state.running){ log("Analiz sürerken koşu değiştirilemez.", "err"); return; }
+  const r = BULTEN.races[i]; bultenSel = i;
+  state.horses = []; nextNo = 1;
+  r.atlar.forEach(addHorse);
+  $("#track").value = BULTEN.track || $("#track").value;
+  $("#raceNo").value = r.no;
+  if(r.dist) $("#dist").value = r.dist;
+  if(r.surface) setSelect($("#surface"), r.surface);
+  if(BULTEN.going) setSelect($("#going"), BULTEN.going);
+  if(BULTEN.weather) $("#weather").value = BULTEN.weather;
+  $("#conds").value = r.conds + " · saat " + r.saat + (r.eid ? " · E.İ.D. " + r.eid : "");
+  renderBulten(); renderScan();
+  log(`${r.no}. koşu yüklendi (${r.atlar.length} at).`, "ok");
+}
+function renderBulten(){
+  const b = BULTEN, box = $("#bultenList");
+  if(!b || !b.races.length){ box.innerHTML = '<div class="hint">Bülten yüklenmedi.</div>'; $("#bultenMeta").textContent = ""; return; }
+  $("#bultenMeta").textContent = `· ${b.track || "?"} · ${b.date || ""} · ${b.races.length} koşu`;
+  box.innerHTML = b.races.map((r, i) => {
+    const fav = r.atlar.filter(h => h.oran !== "").sort((x, y) => x.oran - y.oran)[0];
+    const sart = r.conds.split(",").slice(0, 2).join(",").trim();
+    const pr = PRED[predKey(r)];
+    return `<button data-race="${i}" aria-pressed="${i === bultenSel}">
+      <span class="k">${r.no}. Koşu</span><span class="t">${esc(r.saat)}</span>
+      <span class="s">${esc(r.dist)} m ${esc(r.surface)} · ${esc(sart)}</span>
+      <span class="f">${r.atlar.length} at${fav ? " · fav: " + esc(fav.ad) + " " + fav.oran : ""}${pr ? " · <b>tahmin: " + esc(pr.top) + " %" + pr.p.toFixed(1) + "</b>" : ""}</span></button>`;
+  }).join("");
+  renderPred();
+}
+const PRED = (() => { try{ return JSON.parse(localStorage.getItem("ayk_preds")) || {}; }catch(_){ return {}; } })();
+const predKey = r => `${BULTEN.track}|${BULTEN.date}|${r.no}`;
+function renderPred(){
+  const box = $("#predBox");
+  const rows = BULTEN ? BULTEN.races.map(r => PRED[predKey(r)] && {r, ...PRED[predKey(r)]}).filter(Boolean) : [];
+  if(!rows.length){ box.innerHTML = ""; return; }
+  box.innerHTML = `<div class="lbl2">Konsey tahminleri <span class="hint" style="font-weight:400">· eğitim amaçlı; bahis tavsiyesi değildir</span></div>
+    <table class="pt"><thead><tr><th>Koşu</th><th>Saat</th><th>Aday</th><th>%</th><th>Plase</th><th>Sürpriz</th><th>Güven</th><th>Mod</th><th>Gerçek sonuç</th></tr></thead><tbody>${
+    rows.map(x => `<tr><td>${x.r.no}</td><td class="m">${esc(x.r.saat)}</td><td><b>${esc(x.top)}</b></td><td>${x.p.toFixed(1)}</td><td>${esc(x.plase || "—")}</td><td>${esc(x.sur || "—")}</td><td>${esc(x.guven || "—")}</td><td class="m">${x.demo ? "demo (sezgisel)" : esc(x.model)}</td><td>${(() => { const o = x.file && outcome(x); if(!o) return "—";
+      return o.pos === 1 ? "✓ kazandı" + (o.odds ? " (" + o.odds + ")" : "") : (o.pos && o.pos <= 3 ? "ilk 3 (" + o.pos + ".)" : "✗ " + (o.pos ? o.pos + "." : "koşmadı")) + " · kazanan " + esc(o.winner); })()}</td></tr>`).join("")
+    }</tbody></table>${(() => { const d = rows.map(x => x.file && outcome(x)).filter(Boolean); return d.length ? `<div class="hint">İsabet (bu bülten): kazanan ${d.filter(o => o.pos === 1).length}/${d.length} · ilk 3 ${d.filter(o => o.pos && o.pos <= 3).length}/${d.length}</div>` : ""; })()}`;
+}
+function recordPred(){
+  if(!BULTEN || bultenSel < 0 || !state.verdict) return;
+  const r = BULTEN.races[bultenSel], v = state.verdict;
+  const nm = no => (state.horses.find(h => String(h.no) === String(no)) || {}).ad || "#" + no;
+  const [a, b] = v.siralama;
+  const conf = {dusuk: "Düşük", orta: "Orta", yuksek: "Yüksek"}[String(v.guven || "").toLowerCase()] || (v.guven || "");
+  PRED[predKey(r)] = {top: nm(a.no), p: a.olasilik, plase: b ? nm(b.no) : "", sur: v.surpriz ? nm(v.surpriz.no) : "", guven: conf, demo: $("#demoMode").checked, model: $("#model").value,
+    no: r.no, file: (HIPS.find(x => fold(x) === fold(BULTEN.track)) || BULTEN.track) + "|" + bulletinIso()};
+  store("ayk_preds", JSON.stringify(PRED));
+  renderBulten();
+}
+async function runAll(){
+  if(!BULTEN || state.running) return;
+  const n = BULTEN.races.length;
+  if(!$("#demoMode").checked && !confirm(`Canlı mod: ${n} koşu × (${activeAgents().length} ajan + koordinatör) = ${n * (activeAgents().length + 1)} model çağrısı yapılacak. Devam edilsin mi?`)) return;
+  log(`Tüm koşular sırayla analiz ediliyor (${n}).`, "run");
+  for(let i = 0; i < n; i++){
+    loadRace(i);
+    await run();
+    if(state.abort){ log("Toplu analiz durduruldu.", "err"); return; }
+  }
+  log("Toplu analiz tamamlandı.", "ok");
+}
+$("#runSel").onclick = () => $("#run").click();
+$("#runAll").onclick = runAll;
+function setBulten(text, quiet, startIdx){
+  const b = /^\s*\uFEFF?[^;\n]+;\(\d+\. Yarış Günü\)/.test(text) || /^\d+\. Kosu\s*:/m.test(text) ? parseTjkCsv(text) : parseTjk(text);
+  if(!b.races.length){ log("Bültende koşu bulunamadı. TJK programı metnini yapıştırdığınızdan emin olun.", "err"); return false; }
+  BULTEN = b; bultenSel = -1; renderBulten(); loadRace(Math.min(startIdx || 0, b.races.length - 1));
+  if(!quiet) log(`Bülten ayrıştırıldı: ${b.track} · ${b.races.length} koşu${b.skipped ? " · " + b.skipped + " koşmaz at elendi" : ""}.`, "ok");
+  return true;
+}
+$("#bultenList").addEventListener("click", e => {
+  const b = e.target.closest("[data-race]"); if(b) loadRace(+b.dataset.race);
+});
+$("#tjkParse").onclick = () => setBulten($("#tjkPaste").value);
+$("#tjkEmbedded").onclick = () => setBulten(EMBEDDED_BULTEN);
+
+$("#depthSeg").onclick = e => {
+  const b = e.target.closest("button"); if(!b) return;
+  $$("#depthSeg button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  if(b.dataset.v === "deep") log($("#demoMode").checked
+    ? "Derin mod seçildi (demo: yalnızca güven ve koşu okuması simüle edilir)."
+    : "Derin mod: daha fazla veri ve uzun çıktı → daha çok token. Güçlü (Pro sınıfı) model önerilir.", "run");
+};
+$("#model").addEventListener("change", () => {
+  if(/pro|ultra/i.test($("#model").value) && depth() !== "deep") log("Güçlü model seçildi: ‘Analiz derinliği → Derin’ modunu açabilirsin.");
+});
+
+/* ============================================================
+   13c. GEÇMİŞ TARAMASI — TJK resmî sonuç CSV'leri
+   ============================================================ */
+const HIPS = ["Adana", "Antalya", "Istanbul", "Ankara", "Izmir", "Bursa", "Kocaeli", "Sanliurfa", "Diyarbakir", "Elazig"];
+const fold = s => String(s || "").toLocaleLowerCase("tr").replace(/[ıçğöşü]/g, c => ({"ı":"i","ç":"c","ğ":"g","ö":"o","ş":"s","ü":"u"}[c]));
+const horseKey = s => String(s || "").replace(/\(.*?\)/g, "").replace(/((\s+)(t|KG|K|DB|SK|SKG|SGK|GKR|SGKR))+\s*$/, "").trim().toLocaleUpperCase("tr");
+const isoAdd = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+const todayIso = () => { const d = new Date(), z = n => String(n).padStart(2, "0"); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`; };
+const bulletinIso = () => { const m = BULTEN && String(BULTEN.date).match(/(\d{2})\/(\d{2})\/(\d{4})/); return m ? `${m[3]}-${m[2]}-${m[1]}` : todayIso(); };
+
+const RESULT_FILES = new Map();   // "hipodrom|iso" -> satırlar ([] = o gün yarış yok)
+let HIST = new Map(), JOCKEYS = new Map(), TRAINERS = new Map(), scanning = false;
+
+const idb = new Promise(res => {
+  try{
+    const q = indexedDB.open("ayk-gecmis", 1);
+    q.onupgradeneeded = () => q.result.createObjectStore("f");
+    q.onsuccess = () => res(q.result); q.onerror = () => res(null);
+  }catch(_){ res(null); }
+});
+async function dbLoad(){
+  const db = await idb; if(!db) return;
+  await new Promise(res => {
+    const c = db.transaction("f").objectStore("f").openCursor();
+    c.onsuccess = () => { const x = c.result; if(x){ RESULT_FILES.set(x.key, x.value); x.continue(); } else res(); };
+    c.onerror = () => res();
+  });
+  buildIndex();
+}
+async function dbPut(k, v){ const db = await idb; if(db) db.transaction("f", "readwrite").objectStore("f").put(v, k); }
+
+function parseResultsCsv(text, hip, iso){
+  const rows = []; let race = null, col = null;
+  for(const line of String(text || "").replace(/^﻿/, "").replace(/\r/g, "").split("\n")){
+    const hm = line.match(/^(\d+)\.\s*Kosu\s*:\s*(.*)$/);
+    if(hm){
+      const seg = hm[2].split(";").map(x => x.trim());
+      const di = seg.findIndex(x => /^\d{3,4}\s*m$/.test(x));
+      race = {no: +hm[1], dist: di >= 0 ? parseInt(seg[di]) : 0, sf: di >= 0 ? seg[di + 1] : "", list: []};
+      col = null; continue;
+    }
+    if(/^At No;/.test(line)){ col = line.split(";").map(x => x.trim()); continue; }
+    if(!race || !col || !/^\d+;/.test(line)) continue;
+    const t = line.split(";").map(x => x.trim());
+    const get = name => t[col.indexOf(name)] || "";
+    if(/Koşmaz/i.test(t[1])) continue;
+    const r = {name: horseKey(t[1]), d: iso, hp: hip, r: race.no, dist: race.dist, sf: race.sf, pos: +t[0],
+      kg: get("Kilo"), j: get("Jokey Adı").replace(/\s+AP$/, ""), tr: get("Antrenör Adı"),
+      time: get("Derece"), o: parseFloat(get("Ganyan").replace(",", ".")) || 0};
+    race.list.push(r); rows.push(r);
+    r.field = race.list;
+  }
+  rows.forEach(r => { if(r.field){ r.n = r.field.length; delete r.field; } });
+  return rows;
+}
+function buildIndex(){
+  HIST = new Map(); JOCKEYS = new Map(); TRAINERS = new Map();
+  for(const rows of RESULT_FILES.values()) for(const r of rows){
+    if(!HIST.has(r.name)) HIST.set(r.name, []);
+    HIST.get(r.name).push(r);
+    [[JOCKEYS, r.j], [TRAINERS, r.tr]].forEach(([m, k]) => { if(!k) return; if(!m.has(k)) m.set(k, []); m.get(k).push(r); });
+  }
+  HIST.forEach(a => a.sort((x, y) => y.d.localeCompare(x.d)));
+}
+function resultsUrl(hip, iso){
+  const [y, m, d] = iso.split("-");
+  return `https://medya-cdn.tjk.org/raporftp/TJKPDF/${y}/${iso}/CSV/GunlukYarisSonuclari/${d}.${m}.${y}-${hip}-GunlukYarisSonuclari-TR.csv`;
+}
+async function fetchResults(hip, iso){
+  const key = hip + "|" + iso;
+  const res = await fetch(resultsUrl(hip, iso));
+  if(res.status !== 404 && !res.ok) throw new Error(res.status);
+  const rows = res.status === 404 ? [] : parseResultsCsv(await res.text(), hip, iso);
+  // Son 2 günde "yok" cevabını önbelleğe alma: dosya sonradan yayımlanabilir.
+  if(rows.length || iso < isoAdd(todayIso(), -2)){ RESULT_FILES.set(key, rows); dbPut(key, rows); }
+  return rows.length;
+}
+async function scanHistory(days){
+  if(scanning) return;
+  scanning = true; $("#scanBtn").disabled = true;
+  const end = bulletinIso(), tasks = [];
+  for(let i = 1; i <= days; i++){
+    const iso = isoAdd(end, -i);
+    HIPS.forEach(h => { if(!RESULT_FILES.has(h + "|" + iso)) tasks.push([h, iso]); });
+  }
+  // yarış gününün sonuçları (tahmin karşılaştırması için)
+  if(end <= todayIso()) HIPS.forEach(h => { if(!RESULT_FILES.has(h + "|" + end)) tasks.push([h, end]); });
+  log(`Geçmiş taraması: son ${days} gün, ${tasks.length} dosya kontrol edilecek (indirilenler tarayıcıda saklanır).`, "run");
+  let done = 0, found = 0, failed = 0, next = 0;
+  const worker = async () => {
+    while(next < tasks.length){
+      const [h, iso] = tasks[next++];
+      try{ if(await fetchResults(h, iso)) found++; }catch(_){ failed++; }
+      if(++done % 20 === 0 || done === tasks.length) $("#scanStatus").textContent = `${done}/${tasks.length} kontrol edildi · ${found} yeni sonuç dosyası`;
+    }
+  };
+  await Promise.all([worker(), worker(), worker(), worker()]);
+  buildIndex(); scanning = false; $("#scanBtn").disabled = false;
+  log(`Tarama bitti: ${found} yeni dosya${failed ? ", " + failed + " istek başarısız" : ""}. Arşivde ${HIST.size} at.`, failed ? "err" : "ok");
+  renderScan(); renderBulten();
+}
+
+/* Bir atın, yarış tarihinden ÖNCEKİ kayıtlarından profil (ileriye sızıntı yok). */
+function profile(h){
+  const end = bulletinIso();
+  const recs = (HIST.get(horseKey(h.ad)) || []).filter(r => r.d < end);
+  if(!recs.length) return null;
+  const dist = +$("#dist").value, sf = $("#surface").value, hip = fold($("#track").value);
+  const avg = a => a.length ? +(a.reduce((t, r) => t + r.pos, 0) / a.length).toFixed(1) : null;
+  const near = recs.filter(r => Math.abs(r.dist - dist) <= 100);
+  const onSf = recs.filter(r => r.sf === sf);
+  const atHip = recs.filter(r => fold(r.hp) === hip);
+  const best = recs.filter(r => r.dist === dist && r.sf === sf && /^\d/.test(r.time)).map(r => r.time).sort()[0] || "";
+  const rate = a => a && a.length ? {n: a.length, w: a.filter(r => r.pos === 1).length} : null;
+  const jk = String(h.jokey || "");
+  return {recs, n: recs.length, wins: recs.filter(r => r.pos === 1).length, top3: recs.filter(r => r.pos <= 3).length,
+    near: near.length, nearAvg: avg(near), sfN: onSf.length, sfAvg: avg(onSf), hipN: atHip.length, hipAvg: avg(atHip), best,
+    pair: rate(recs.filter(r => r.j === jk)), jockey: rate((JOCKEYS.get(jk) || []).filter(r => r.d < end)),
+    trainer: rate((TRAINERS.get(h.antrenor) || []).filter(r => r.d < end))};
+}
+const pct = x => x && x.n ? Math.round(100 * x.w / x.n) + "% (" + x.w + "/" + x.n + ")" : "—";
+function taramaLine(h, deep){
+  const p = profile(h); if(!p) return "";
+  const parts = [`${p.n} koşu, ${p.wins} galibiyet, ${p.top3} ilk-3`,
+    p.near && `bu mesafe±100m ${p.near} koşu ort. ${p.nearAvg}.`, p.sfN && `bu pist ${p.sfN} koşu ort. ${p.sfAvg}.`,
+    p.hipN && `bu hipodrom ${p.hipN} koşu ort. ${p.hipAvg}.`, p.best && `aynı mesafe+pist en iyi ${p.best}`,
+    p.pair && `jokeyle ${p.pair.n} koşu ${p.pair.w} galibiyet`, p.jockey && `jokey genel ${pct(p.jockey)}`,
+    p.trainer && `antrenör genel ${pct(p.trainer)}`,
+    "son: " + p.recs.slice(0, deep ? 8 : 4).map(r => `${r.d.slice(5)} ${r.hp} ${r.dist}${r.sf.slice(0, 1)} ${r.pos}/${r.n}` + (deep ? ` ${r.time} gny ${r.o || "?"}` : "")).join(", ")];
+  return ` | tarama(${parts.filter(Boolean).join("; ")})`;
+}
+function renderScan(){
+  const box = $("#scanBody"); if(!box) return;
+  const rows = state.horses.map(h => ({h, p: profile(h)}));
+  const hit = rows.filter(x => x.p).length;
+  $("#scanMeta").textContent = HIST.size ? `· arşivde ${HIST.size} at · bu koşuda ${hit}/${rows.length} atın geçmişi var` : "· henüz tarama yapılmadı";
+  if(!hit){ box.innerHTML = ""; return; }
+  box.innerHTML = `<div style="overflow-x:auto"><table class="pt"><thead><tr><th>At</th><th>Koşu</th><th>Gal.</th><th>İlk 3</th><th>Bu mesafe</th><th>Bu pist</th><th>Jokey %</th><th>Son koşular</th></tr></thead><tbody>${rows.map(({h, p}) => p
+    ? `<tr><td><b>${esc(h.ad)}</b></td><td>${p.n}</td><td>${p.wins}</td><td>${p.top3}</td><td>${p.near ? p.near + " · ort " + p.nearAvg : "—"}</td><td>${p.sfN ? p.sfN + " · ort " + p.sfAvg : "—"}</td><td>${pct(p.jockey)}</td><td class="m">${p.recs.slice(0, 5).map(r => r.pos).join("-")}</td></tr>`
+    : `<tr><td>${esc(h.ad)}</td><td colspan="7" class="m">taranan dönemde kayıt yok</td></tr>`).join("")}</tbody></table></div>`;
+}
+/* Tahmin ↔ gerçek sonuç */
+function outcome(pred){
+  const rows = RESULT_FILES.get(pred.file);
+  if(!rows) return null;
+  const race = rows.filter(r => r.r === pred.no);
+  if(!race.length) return null;
+  const me = race.find(r => r.name === horseKey(pred.top));
+  const win = race.find(r => r.pos === 1);
+  return {pos: me ? me.pos : null, winner: win ? win.name : "?", odds: win ? win.o : 0};
+}
+
+/* ---------- günlük akış ---------- */
+async function dailyRun(){
+  const tomorrow = isoAdd(todayIso(), 1);
+  $("#tjkDate").value = tomorrow;
+  if(!(await fetchTjk(false))){ $("#tjkDate").value = todayIso(); await fetchTjk(false); }
+  await scanHistory(+$("#scanDays").value);
+}
+$("#scanBtn").onclick = () => scanHistory(+$("#scanDays").value);
+$("#tjkNext").onclick = () => { $("#tjkDate").value = isoAdd($("#tjkDate").value || todayIso(), 1); fetchTjk(false).then(ok => { if(ok) scanHistory(+$("#scanDays").value); }); };
+$("#tjkDaily").onchange = e => { store("ayk_daily", e.target.checked ? "1" : "0"); if(e.target.checked) dailyRun(); };
+$("#scanDays").onchange = e => store("ayk_days", e.target.value);
+["dist", "surface", "track"].forEach(id => $("#" + id).addEventListener("change", renderScan));
+
+/* ============================================================
+   13d. API ANAHTARI REHBERİ
+   ============================================================ */
+function openKeyGuide(){
+  $("#kKey").value = $("#apiKey").value;
+  $("#kRemember").checked = $("#remember").checked;
+  $("#kStatus").textContent = "";
+  $("#keyDlg").showModal();
+}
+function paintKeyBadge(){ $("#keyBtn").textContent = $("#apiKey").value.trim() ? "✓ Anahtar bağlı" : "Anahtar bağla"; }
+$("#keyBtn").onclick = openKeyGuide;
+$("#kClose").onclick = () => { store("ayk_guide_seen", "1"); $("#keyDlg").close(); };
+$("#kForget").onclick = () => {
+  storeDel("ayk_key"); $("#apiKey").value = ""; $("#kKey").value = ""; $("#remember").checked = false;
+  $("#demoMode").checked = true; $("#demoMode").dispatchEvent(new Event("change"));
+  $("#kStatus").textContent = "Anahtar bu tarayıcıdan silindi."; paintKeyBadge();
+};
+$("#kConnect").onclick = async () => {
+  const key = $("#kKey").value.trim();
+  if(!key){ $("#kStatus").textContent = "Önce anahtarınızı yapıştırın."; return; }
+  $("#kStatus").textContent = "Anahtar kontrol ediliyor…";
+  try{
+    const res = await fetch(`${API}/models?pageSize=5`, {headers: {"x-goog-api-key": key}});
+    if(!res.ok){ const e = await res.json().catch(() => ({})); throw new Error((e.error && e.error.message) || res.status); }
+    $("#apiKey").value = key;
+    $("#remember").checked = $("#kRemember").checked;
+    $("#remember").checked ? store("ayk_key", key) : storeDel("ayk_key");
+    $("#demoMode").checked = false; $("#demoMode").dispatchEvent(new Event("change"));
+    $("#kStatus").textContent = "✓ Bağlandı. Demo modu kapatıldı; analizler artık sizin anahtarınızla çalışır.";
+    store("ayk_guide_seen", "1"); paintKeyBadge(); log("API anahtarı bağlandı.", "ok");
+    $("#loadModels").click();
+  }catch(err){ $("#kStatus").textContent = "✕ Bağlanamadı: " + err.message; }
+};
+$("#apiKey").addEventListener("input", paintKeyBadge);
+
+/* ============================================================
+   14. AÇILIŞ
+   ============================================================ */
+(function init(){
+  const th = store("ayk_theme"); if(th) document.documentElement.dataset.theme = th;
+  const k = store("ayk_key");
+  if(k){ $("#apiKey").value = k; $("#remember").checked = true; }
+  const m = store("ayk_model");
+  if(m && ![...$("#model").options].some(o => o.value === m)){
+    $("#model").insertAdjacentHTML("afterbegin", `<option value="${esc(m)}" selected>${esc(m)}</option>`);
+  }else if(m){ $("#model").value = m; }
+
+  buildAgentUI();
+  if(!setBulten(EMBEDDED_BULTEN, true)) SAMPLE.forEach(addHorse);
+  updatePromptBadge();
+  $("#n-coord .ic").innerHTML = pix("coord", 40);
+  $("#n-input .ic").innerHTML = pix("input", 40);
+  if(store("ayk_days")) $("#scanDays").value = store("ayk_days");
+  paintKeyBadge();
+  if(!$("#apiKey").value && !store("ayk_guide_seen")) openKeyGuide();
+  dbLoad().then(() => {
+    renderScan(); renderBulten();
+    if(store("ayk_daily") === "1"){ $("#tjkDaily").checked = true; dailyRun(); }
+  });
+  log(`Prompt sürümü ${PROMPT_VERSION}: ${PROMPT_LOG[0].ajan} — ${PROMPT_LOG[0].not}`);
+  if(SAVED_BASE && SAVED_BASE !== PROMPT_VERSION) log(`Kayıtlı özel promptların ${SAVED_BASE} tabanlı; varsayılan ${PROMPT_VERSION}'e güncellendi. 🧠 Promptlar'dan ↺ ile yenileyebilirsin.`, "err");
+  $("#modeBadge").className = "badge demo";
+  log("Arayüz hazır. Demo modu açık — anahtarsız çalıştırabilirsiniz.", "ok");
+  log("Canlı mod için: anahtarı girin → “Modelleri getir” → demo modunu kapatın.");
+  setTimeout(drawWires, 120);
+  new ResizeObserver(() => drawWires()).observe($(".pipe"));
+})();
+</script>
+</body>
+</html>
